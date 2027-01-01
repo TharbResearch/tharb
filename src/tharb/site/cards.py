@@ -4,7 +4,7 @@ import tempfile
 from pathlib import Path
 
 from tharb.site.layout import URL, card_line
-from tharb.site.text import GUIDE, LANGUAGES, STATIC, esc, folder
+from tharb.site.text import GUIDE, LANDING, LANGUAGES, STATIC, esc, folder
 
 BROWSERS = (
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
@@ -33,8 +33,44 @@ h1 { letter-spacing: -0.015em; text-wrap: balance; }
 """
 
 
+LANDING_STYLE = """
+html, body, article { width: 1200px; height: 630px; overflow: hidden; margin: 0; padding: 0; }
+header { display: flex; align-items: center; justify-content: space-between; padding: 0 68px; height: 148px; }
+.brand { font-size: 59px; }
+header span { font: 500 36px/1 Jost; }
+.band { height: 482px; display: flex; align-items: center; padding: 0 68px; }
+.name:lang(ar) { font-size: 94px; line-height: 1.29; font-weight: 600; }
+.name:lang(en) { font-size: 91px; line-height: 1.07; }
+.feather { width: 562px; position: absolute; inset-inline-end: 25px; top: 50%; transform: translateY(-50%); }
+"""
+
+
+def _landing_card(lang: str) -> str:
+    words = LANDING[lang]
+    name = esc(GUIDE["labels"][lang]["lab"])
+    return f"""<!doctype html>
+<html lang="{lang}" dir="{"rtl" if lang == "ar" else "ltr"}">
+<head><meta charset="utf-8"><link rel="stylesheet" href="booklet.css"><style>{LANDING_STYLE}</style></head>
+<body>
+  <article>
+    <header>
+      <div class="brand"><img class="symbol" src="tharb.svg" alt=""><strong>{name}</strong></div>
+      <span dir="ltr">{esc(URL.split("://")[-1].rstrip("/"))}</span>
+    </header>
+    <section class="band">
+      <h1 class="name">{esc(words["headline"])}<br>{esc(words["second"])}<i>.</i></h1>
+      <img class="feather" src="weave.svg" alt="">
+    </section>
+  </article>
+</body>
+</html>
+"""
+
+
 def _card(kind: str, lang: str) -> str:
-    url = URL.split("://")[-1] + ("" if kind == "landing" else f"{kind}/") + folder(lang)
+    if kind == "landing":
+        return _landing_card(lang)
+    url = URL.split("://")[-1] + f"{kind}/" + folder(lang)
     return f"""<!doctype html>
 <html lang="{lang}" dir="{"rtl" if lang == "ar" else "ltr"}">
 <head><meta charset="utf-8"><style>{STYLE}</style></head>
@@ -50,14 +86,14 @@ def _card(kind: str, lang: str) -> str:
 """
 
 
-def render() -> None:
+def render(kinds: tuple[str, ...] = ("landing", "rules", "bench")) -> None:
     browser = next((name for name in BROWSERS if shutil.which(name)), None)
     if browser is None:
         raise SystemExit("rendering the cards needs Chrome, Brave or Chromium")
     with tempfile.TemporaryDirectory() as folder_name:
         work = Path(folder_name)
         shutil.copytree(STATIC, work, dirs_exist_ok=True)
-        for kind in ("landing", "rules", "bench"):
+        for kind in kinds:
             for lang in LANGUAGES:
                 source = work / f"{kind}-{lang}.html"
                 source.write_text(_card(kind, lang), encoding="utf-8")

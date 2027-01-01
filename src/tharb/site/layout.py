@@ -86,6 +86,8 @@ def page(
     up = "../" * (path.count("/") + (lang == "en"))
     filename = path.rpartition("/")[2] or "index.html"
     image = f"{URL}rules/cards/{card}-{lang}.jpg"
+    if card == "landing":
+        image += "?v=2"
     url, tags = metadata(lang, path, title, description, image)
     loads = f'<script defer src="{up}rules/{script}"></script>\n' if script else ""
     fonts = ["alexandria-arabic", "jost"]

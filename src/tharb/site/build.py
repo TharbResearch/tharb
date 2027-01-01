@@ -5,6 +5,7 @@ from tharb.rules import CATEGORIES, acceptable, load
 from tharb.site import landing, numbers, playground, ranking, skill
 from tharb.site.discovery import write_discovery
 from tharb.site.guide import Guide
+from tharb.site.install import write_downloads
 from tharb.site.text import LANGUAGES, STATIC, folder
 
 
@@ -40,5 +41,6 @@ def build(out: Path) -> int:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding="utf-8")
     (out / "bench" / ranking.CSV_NAME).write_text(ranking.ranking_csv(board), encoding="utf-8")
+    write_downloads(out / "skill")
     write_discovery(out, pages, ranking.CSV_NAME)
     return len(pages)

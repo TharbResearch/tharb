@@ -149,15 +149,6 @@
   #panel .change {
     text-align: right;
   }
-  .writing {
-    direction: rtl;
-  }
-  #marks mark {
-    padding: 0;
-  }
-  #marks {
-    pointer-events: none;
-  }
   .decisions {
     flex-wrap: wrap;
   }
@@ -319,20 +310,25 @@
   #clipboard svg {
     width: 16px;
   }
+  /* A single native scroller moves the ink and highlights together. */
   .writing {
-    position: relative;
-    flex: 1;
+    direction: rtl;
+    flex: 1 1 0;
     min-height: 333px;
+    overflow: auto;
+    overflow-anchor: none;
+    contain: size;
+  }
+  .writing-sheet {
+    position: relative;
+    min-height: 100%;
   }
   #marks,
   textarea,
   #preview {
-    position: absolute;
-    inset: 0;
     margin: 0;
     border: none;
     width: 100%;
-    height: 100%;
     padding: 27px 34px;
     resize: none;
     display: block;
@@ -341,19 +337,18 @@
     overflow-wrap: break-word;
     word-break: normal;
     tab-size: 4;
-    overflow-y: auto;
     background: transparent;
     letter-spacing: normal;
   }
   #marks {
     color: transparent;
     pointer-events: none;
-    scrollbar-width: none;
-  }
-  #marks::-webkit-scrollbar {
-    display: none;
   }
   textarea {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    overflow: hidden;
     outline: none;
     caret-color: #27221c;
   }
@@ -361,6 +356,7 @@
     color: #928e84;
   }
   #marks mark {
+    padding: 0;
     color: transparent;
     background: #f5ce5624;
     border-bottom: 2px solid #dfae29;

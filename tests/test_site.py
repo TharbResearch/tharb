@@ -4,6 +4,7 @@ import shutil
 import subprocess
 import xml.etree.ElementTree as ET
 from html import unescape
+from zipfile import ZipFile
 
 import pytest
 
@@ -123,13 +124,26 @@ def test_playground_context_and_hamza(site, lang):
 def test_install_methods_on_landing_and_skill(site, lang, folder):
     for base in (site, site / "skill"):
         page = html(base / folder / "index.html")
-        assert SKILL[lang]["prompt"] + "\n" + SKILL["source"] in page
+        assert SKILL[lang]["chat"] in page
+        for key in ("prompt", "chat_prompt"):
+            assert f'<code lang="en">{SKILL[key]}</code>' in page
+        assert SKILL[lang]["upload"] in page
+        assert page.count('skill/tharb.zip" download') == 2
+        assert '<bdi>Terminal</bdi>' in page
         assert f'>{SKILL["install"]}</code>' in page
         for agent in ("codex", "claude-code"):
             assert f'{SKILL["install"]} --skill tharb -a {agent}</code>' in page
-        for method in ("agent", "cli", "codex", "claude-code"):
+        for method in ("chatgpt", "claude", "agent", "cli"):
             assert f'aria-controls="setup-{method}"' in page
             assert f'id="setup-{method}"' in page
+
+
+def test_skill_archive(site):
+    with ZipFile(site / "skill" / "tharb.zip") as archive:
+        names = set(archive.namelist())
+        assert {"tharb/SKILL.md", "tharb/scripts/tharb.py", "tharb/data/rules.json"} <= names
+        assert all(name.startswith("tharb/") and "/." not in name and "__pycache__" not in name for name in names)
+        assert archive.testzip() is None
 
 
 def test_guide_index_links_each_chapter_as_one_row(site):

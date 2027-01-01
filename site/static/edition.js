@@ -120,19 +120,25 @@
 
   for (const button of document.querySelectorAll(".skill-code button")) {
     const code = button.previousElementSibling;
-    const label = button.textContent;
+    const caption = button.querySelector("span");
+    const label = caption.textContent;
     let reset;
     button.hidden = false;
     button.onclick = async () => {
       try {
         await navigator.clipboard.writeText(code.textContent);
-        button.textContent = button.dataset.copied;
+        button.classList.add("copied");
+        caption.textContent = button.dataset.copied;
       } catch {
         window.getSelection().selectAllChildren(code);
-        button.textContent = button.dataset.fallback;
+        button.classList.remove("copied");
+        caption.textContent = button.dataset.fallback;
       }
       clearTimeout(reset);
-      reset = setTimeout(() => { button.textContent = label; }, 2300);
+      reset = setTimeout(() => {
+        button.classList.remove("copied");
+        caption.textContent = label;
+      }, 2300);
     };
   }
 })();

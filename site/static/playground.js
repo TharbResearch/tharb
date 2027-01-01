@@ -302,6 +302,8 @@
   function mount(rules) {
     const $ = (id) => root.querySelector("#" + id);
     const input = $("source");
+    const sheet = input.parentElement;
+    const scroller = sheet.parentElement;
     const samples = [
       [$("sampleName").textContent, "ui", input.defaultValue],
       [
@@ -392,7 +394,7 @@
       comparing = show;
       $("edit").setAttribute("aria-pressed", String(!show));
       $("compare").setAttribute("aria-pressed", String(show));
-      $("marks").hidden = input.hidden = show;
+      sheet.hidden = show;
       $("preview").hidden = !show;
       $("clipboard").title = show
         ? ar
@@ -427,15 +429,13 @@
       }
       marks.append(input.value.slice(pos) + "\u200b");
       preview.append(input.value.slice(pos));
-      marks.scrollTop = input.scrollTop;
     }
     function locate() {
       const mark = $("marks").querySelector(".selected");
       if (!mark || comparing) return;
       const top = mark.offsetTop;
-      if (top < input.scrollTop + 10 || top + 40 > input.scrollTop + input.clientHeight) {
-        input.scrollTop = Math.max(0, top - input.clientHeight / 3);
-        $("marks").scrollTop = input.scrollTop;
+      if (top < scroller.scrollTop + 10 || top + mark.offsetHeight > scroller.scrollTop + scroller.clientHeight) {
+        scroller.scrollTop = Math.max(0, top - scroller.clientHeight / 3);
       }
     }
     function details(issue) {
@@ -755,7 +755,8 @@
       clearTimeout(debounce);
       updateCounter();
       issues = [];
-      $("marks").replaceChildren();
+      // Keep the sheet at full text height even during the asynchronous check.
+      $("marks").textContent = input.value + "\u200b";
       $("preview").textContent = input.value;
       const sidebar = root.querySelector("aside");
       sidebar.inert = true;
@@ -788,7 +789,7 @@
             : "";
         $("info").hidden = !$("info").textContent;
         draw();
-        if (document.activeElement !== input) locate();
+        if (changed && !delay && document.activeElement !== input) locate();
       };
       const scan = (hits) => {
         onSpelling = undefined;
@@ -812,6 +813,7 @@
     function loadSample() {
       const [, scope, text] = samples[$("samples").selectedIndex];
       activeScope = scope;
+      scroller.scrollTop = 0;
       ignored = [];
       index = 0;
       setText(text);
@@ -871,7 +873,6 @@
       sampleLabel();
       review(90);
     };
-    input.onscroll = () => ($("marks").scrollTop = input.scrollTop);
     input.onclick = () => {
       if (input.selectionStart !== input.selectionEnd) return;
       const hit = issues.findIndex((i) => i.start <= input.selectionStart && i.end >= input.selectionStart);

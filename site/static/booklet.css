@@ -942,19 +942,6 @@ html[dir="rtl"] .skill-steps li {
 .skill-body h2 + p {
   margin-top: 1rem;
 }
-.skill-code {
-  margin-block: 1rem;
-  padding: 0.9rem 1.1rem;
-  background: var(--charcoal);
-  border: 1px solid var(--hairline);
-  font-size: 15px;
-  line-height: 1.7;
-  text-align: left;
-  direction: ltr;
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
-  color: var(--gold-light);
-}
 .tabs {
   display: flex;
   gap: 1.75em;
@@ -1454,9 +1441,6 @@ html[dir="rtl"] .skill-steps li {
   .pager {
     flex-wrap: wrap;
   }
-  .skill-code {
-    font-size: 13px;
-  }
   .col .val,
   .col .yr {
     font-size: 11px;
@@ -1937,60 +1921,148 @@ html[dir="rtl"] .skill-steps li {
 
 .install-tabs {
   display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 4px;
-  margin-block: 1rem;
-  padding-bottom: .75rem;
+  gap: 6px;
+  margin: 1.3rem 0 1.25rem;
   border-bottom: 1px solid var(--hairline);
 }
-.install-tabs button {
-  font: 500 16px/1.6 var(--face-head);
-  padding: .45rem .9rem;
+.install-tabs button,
+.skill-code button,
+.skill-download,
+.install-source {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  font: 500 16px/1.5 var(--face-head);
+  color: var(--ink);
   border: 0;
   background: transparent;
+}
+.install-skill svg {
+  width: 1.25em;
+  height: 1.25em;
+  flex: none;
+}
+.install-tabs button {
+  flex: 1 0 auto;
+  padding: .7rem .45rem;
   color: var(--grey);
+  border-bottom: 3px solid transparent;
 }
-.install-tabs button:hover { background: #eae6dc; }
+.install-tabs button:hover {
+  color: var(--ink);
+  background: var(--wash);
+}
 .install-tabs button[aria-selected="true"] {
-  background: var(--ink);
-  color: var(--paper);
+  color: var(--ink);
+  border-color: var(--ink);
+  background: var(--butter);
 }
-.skill-code code { min-width: 0; user-select: all; }
-#setup-agent .skill-code {
-  text-align: start;
-  white-space: normal;
-  color: var(--paper);
+.install-tabs:not([hidden]) ~ [role="tabpanel"] h3 {
+  display: none;
 }
-#setup-agent code {
-  font: 400 1rem/1.85 var(--face-head);
-  white-space: pre-wrap;
-  unicode-bidi: plaintext;
+.install-skill [role="tabpanel"] > p {
+  margin: 0 0 .9rem;
+  line-height: 1.85;
+  font-size: 1.02rem;
 }
-@media (max-width: 560px) {
-  .install-tabs { display: grid; grid-template-columns: 1fr 1fr; }
-  .install-tabs button { padding: 8px 4px; font-size: 14px; }
-  #setup-agent code { font-size: 15px; }
+.install-skill [role="tabpanel"] h4 {
+  font: 550 1rem var(--face-head);
+  margin-block: 1rem .5rem;
 }
-.install-skill .skill-code {
+.skill-code {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: .8rem;
-  flex-wrap: wrap;
-  padding: .8rem 1rem;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--charcoal);
+  color: var(--paper);
+  text-align: left;
+}
+.skill-code code {
+  flex: 1;
+  align-self: center;
+  min-width: 0;
+  font: 400 .92rem/1.65 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: normal;
+  user-select: all;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
 }
 .skill-code button {
-  font: 500 14px var(--face-head);
+  flex: none;
+  min-width: 6.25rem;
+  padding: .58rem .78rem;
   background: var(--butter);
-  border: 0;
-  padding: .65rem .9rem;
-  color: var(--charcoal);
+  font-size: .9rem;
+  min-height: 42px;
 }
-.skill-code button:hover { background: var(--gold-light); }
-.install-note { margin-top: 1rem; font-size: .9em; color: var(--grey); }
+.skill-code button:hover,
+.skill-download:hover {
+  background: var(--gold-light);
+  color: var(--ink);
+}
+.skill-code button:not(.copied) svg + svg,
+.skill-code button.copied svg:first-child {
+  display: none;
+}
+.skill-code button.copied {
+  background: var(--paper);
+}
+.skill-download {
+  padding: .9rem 1.15rem;
+  background: var(--ink);
+  color: var(--paper);
+  text-decoration: none;
+}
+.skill-download bdi {
+  font: .85em ui-monospace, Menlo, monospace;
+  margin-inline-start: .4em;
+}
+.install-source {
+  margin-top: 1.15rem;
+  color: var(--grey);
+  font-size: .9rem;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+.install-source:hover { color: var(--ink); }
+.install-skill [role="tabpanel"] p.install-note {
+  margin-top: 1rem;
+  font-size: .9rem;
+  color: var(--grey);
+}
+@media (max-width: 630px) {
+  .install-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 1rem;
+    gap: 4px;
+    border: 0;
+  }
+  .install-tabs button {
+    font-size: 14px;
+    padding: .55rem .2rem;
+    background: var(--wash);
+  }
+  .skill-code {
+    padding: .9rem;
+    gap: .75rem;
+    flex-direction: column;
+  }
+  .skill-code code {
+    width: 100%;
+    font-size: .85rem;
+  }
+  .skill-code button {
+    padding: .5rem .95rem;
+    align-self: flex-end;
+  }
+}
 .install-dialog {
-  width: min(720px, 94vw);
+  width: min(820px, 94vw);
+  max-height: 90dvh;
+  overscroll-behavior: contain;
   padding: 0;
   background: var(--paper);
   color: var(--ink);
@@ -2005,10 +2077,6 @@ html[dir="rtl"] .skill-steps li {
     margin: 0;
     height: 54px;
     width: 21%;
-  }
-  .install-dialog .skill-code {
-    padding: .8rem;
-    font-size: clamp(10px, 3.1vw, 13px);
   }
 }
 .install-dialog::backdrop { background: #10100fd9; }

@@ -1,1 +1,1 @@
-Logos from Simple Icons 16.38.0 (OpenAI from 13.21.0, its last release with that mark, GitHub from 15); CC0 1.0, https://simpleicons.org. The marks belong to their owners and are used only to identify each model's maker and to link to GitHub.
+Logos from Simple Icons 16.38.0 (OpenAI from 13.21.0, its last release with that mark, GitHub from 15); CC0 1.0, https://simpleicons.org. The marks belong to their owners and are used only to identify the products, model providers and GitHub.

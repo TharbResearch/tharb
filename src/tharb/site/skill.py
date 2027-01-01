@@ -18,7 +18,7 @@ def render(rules: list[dict], stats: dict, logged: list[dict], lang: str) -> str
 </section>
 <main>
 <div class="page skill-body">
-  {instructions(lang)}
+  {instructions(lang, up)}
   <p class="note">{esc(words["licence"])}</p>
   <section aria-labelledby="skill-carries">
     <h2 id="skill-carries">{esc(words["carries_title"])}</h2>

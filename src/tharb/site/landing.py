@@ -128,7 +128,7 @@ def render(rules: list[dict], stats: dict, logged: list[dict], lang: str) -> str
 </section>
 <dialog class="install-dialog" aria-labelledby="skill-install">
   <form method="dialog"><button aria-label="{esc(words["dismiss"])}">×</button></form>
-  {instructions(lang)}
+  {instructions(lang, up)}
 </dialog>
 <main class="page stage">
   {playground.render(words["editor"], up, lang)}

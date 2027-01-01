@@ -1,5 +1,11 @@
 install: npx skills add TharbResearch/tharb
 source: https://github.com/TharbResearch/tharb/tree/main/skills/tharb
+chat_prompt: >-
+  Install the Tharb skill from https://github.com/TharbResearch/tharb/tree/main/skills/tharb
+  and use it whenever you write or review Arabic.
+prompt: >-
+  Install the Tharb skill from https://github.com/TharbResearch/tharb/tree/main/skills/tharb
+  and verify that its checker runs.
 ar:
   title: مهارة ذرب
   lede: تحمل قواعد ذرب إلى وكيلك البرمجي. يكتب بها العربية ويراجعها قبل أن تصل إلى القارئ.
@@ -28,19 +34,20 @@ ar:
   - - لا يجب عليك إغلاق التطبيق أثناء التحديث
     - لا تُغلق التطبيق أثناء التحديث
   install_title: ثبّت مهارة ذرب
-  method: طريقة التثبيت
-  agent: عبر مساعدك
-  terminal: الطرفية
-  paste: افتح مشروعك في Codex أو Claude Code أو Cursor، والصق هذا الطلب في المحادثة.
-  prompt: ثبّت مهارة ذرب في هذا المشروع من الرابط أدناه، ثم تأكّد من أن بإمكانك قراءة قواعدها وتشغيل مدقّقها.
-  copy_prompt: نسخ الطلب
-  target: 'افتح الطرفية في مجلد مشروعك وشغّل هذا الأمر لتثبيت ذرب في {agent}.'
-  install: افتح الطرفية في مجلد مشروعك، وشغّل الأمر ثم اختر مساعدك البرمجي.
-  copy: نسخ الأمر
-  copied: تم النسخ
-  manual: انسخ النص المحدّد
-  first_use: 'بعد التثبيت، جرّب أن تطلب من مساعدك «راجع نصوص الواجهة بمهارة ذرب واشرح لي ما غيّرت».'
-  requires: تحتاج إلى Node.js 22.20 أو أحدث لأوامر الطرفية وإلى Python 3.9 أو أحدث لتشغيل المدقّق.
+  picker: استخدم ذرب
+  method: اختر مساعدك
+  agent: مساعد برمجي
+  terminal: Terminal
+  chat: الصق الأمر في تطبيق ChatGPT للكمبيوتر لتثبيت مهارة ذرب.
+  upload: إذا ظهر لك تبويب Skills في قائمة Plugins، يمكنك تحميل الملف ورفعه من خيار Add ثم Upload from your computer.
+  claude: حمّل الملف، ثم افتح قسم المهارات في Claude وارفعه كما هو. بعدها اطلب من Claude أن يراجع نصّك بمهارة ذرب.
+  download: تحميل المهارة
+  paste: الصق الأمر في Codex أو Claude Code أو Cursor لتثبيت المهارة.
+  install: شغّل الأمر في مجلّد مشروعك، ثم اختر مساعدك.
+  copy: نسخ
+  copied: نُسخ
+  manual: انسخ المحدّد
+  requires: تحتاج إلى Node.js 22.20 أو أحدث لأوامر Terminal وإلى Python 3.9 أو أحدث لتشغيل المدقّق.
   licence: المهارة مجانية. رخصة برامجها MIT، ورخصة نصوصها وبياناتها CC BY 4.0.
   source: المهارة على GitHub
   close: المهارة تحمل قواعد الدليل. المقياس يعدّ كم تخالفها النماذج.
@@ -74,18 +81,19 @@ en:
   - - لا يجب عليك إغلاق التطبيق أثناء التحديث
     - لا تُغلق التطبيق أثناء التحديث
   install_title: Install the Tharb skill
-  method: Installation method
-  agent: Your agent
+  picker: Use Tharb
+  method: Choose your assistant
+  agent: Coding agent
   terminal: Terminal
-  paste: Open your project in Codex, Claude Code or Cursor and paste this request into the chat.
-  prompt: Install the Tharb skill in this project from the link below. Check that you can read its rules and run its checker.
-  copy_prompt: Copy prompt
-  target: 'Run this command in your project folder to install Tharb for {agent}.'
-  install: Run this command in your project folder, then choose your coding agent.
-  copy: Copy command
+  chat: Paste this command into the ChatGPT desktop app to install Tharb.
+  upload: If you see Skills under Plugins, download the ZIP, then choose Add and Upload from your computer.
+  claude: Download the ZIP and upload it to Skills in Claude without unzipping it. Then ask Claude to review your Arabic with Tharb.
+  download: Download skill
+  paste: Paste this command into Codex, Claude Code or Cursor to install the skill.
+  install: Run this in your project folder, then choose your agent.
+  copy: Copy
   copied: Copied
-  manual: Copy the selection
-  first_use: 'Then ask your agent, “Use Tharb to review the Arabic in my interface and explain your changes.”'
+  manual: Copy selection
   requires: Terminal commands require Node.js 22.20 or later. The checker needs Python 3.9 or later.
   licence: The skill is free. Its scripts are under the MIT license, and its text and data under CC BY 4.0.
   source: The skill on GitHub

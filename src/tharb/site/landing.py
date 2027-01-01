@@ -1,5 +1,5 @@
 from tharb.site import playground
-from tharb.site.install import instructions
+from tharb.site.install import DOWNLOAD_ICON, instructions
 from tharb.site.layout import page
 from tharb.site.text import (
     ARTICLE,
@@ -103,7 +103,7 @@ def story_page(rules: list[dict], stats: dict, logged: list[dict], lang: str) ->
         title=f"{article['title']} | {LANDING[lang]['title']}",
         share_title=article["title"],
         description=article["lede"],
-        card="landing",
+        card="story",
         kind="story-page",
     )
 
@@ -120,7 +120,7 @@ def render(rules: list[dict], stats: dict, logged: list[dict], lang: str) -> str
     <p class="mission">{esc(words["mission"])}</p>
     <div class="skill-links actions">
       <a class="cta install-button" href="{up}skill/{folder(lang)}index.html#skill-install">
-        {esc(SKILL[lang]["install_title"])}{GO}
+        {esc(SKILL[lang]["install_title"])}{DOWNLOAD_ICON}
       </a>
       <a class="cta" href="{guide}">{esc(words["browse"])}{GO}</a>
     </div>

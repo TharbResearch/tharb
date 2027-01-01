@@ -38,6 +38,11 @@
   border-color: var(--butter);
   color: var(--ink);
 }
+.landing .install-button svg {
+  width: 1.1em;
+  height: 1.1em;
+  flex: none;
+}
 .landing .actions .cta:hover {
   color: var(--ink);
   background: var(--paper);

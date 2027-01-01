@@ -1,5 +1,7 @@
+from hashlib import sha256
+
 from tharb.site.discovery import URL, metadata
-from tharb.site.text import GO, GUIDE, LANDING, SITE, SVG_TITLE, esc, folder
+from tharb.site.text import ARTICLE, GO, GUIDE, LANDING, SITE, SKILL, STATIC, SVG_TITLE, esc, folder
 
 GITHUB = SVG_TITLE.sub("", (SITE / "icons" / "github.svg").read_text(encoding="utf-8")).replace(
     'role="img"', 'aria-hidden="true"'
@@ -11,7 +13,17 @@ def card_line(card: str, lang: str) -> str:
         return LANDING[lang]["bench_title"]
     if card == "landing":
         return f"{LANDING[lang]['headline']} {LANDING[lang]['second']}."
+    if card == "story":
+        return ARTICLE[lang]["title"]
+    if card == "skill":
+        return SKILL[lang]["title"]
     return GUIDE["labels"][lang]["title"]
+
+
+def _card_url(card: str, lang: str) -> str:
+    path = f"cards/{card}-{lang}.jpg"
+    version = sha256((STATIC / path).read_bytes()).hexdigest()[:12]
+    return f"{URL}rules/{path}?v={version}"
 
 
 def _social(title: str, description: str, url: str, card: str, lang: str, image: str, kind: str) -> str:
@@ -85,9 +97,7 @@ def page(
 ) -> str:
     up = "../" * (path.count("/") + (lang == "en"))
     filename = path.rpartition("/")[2] or "index.html"
-    image = f"{URL}rules/cards/{card}-{lang}.jpg"
-    if card == "landing":
-        image += "?v=2"
+    image = _card_url(card, lang)
     url, tags = metadata(lang, path, title, description, image)
     loads = f'<script defer src="{up}rules/{script}"></script>\n' if script else ""
     fonts = ["alexandria-arabic", "jost"]

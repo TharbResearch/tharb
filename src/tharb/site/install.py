@@ -25,6 +25,9 @@ def _icon(name: str) -> str:
     )
 
 
+DOWNLOAD_ICON = _icon("download")
+
+
 def write_downloads(out: Path) -> None:
     skill = ROOT / "skills" / "tharb"
     # Package only published skill resources. Keep local files and caches out.
@@ -60,7 +63,7 @@ def instructions(lang: str, up: str) -> str:
     cli += f'<p class="install-note">{esc(words["requires"])}</p>'
     download = (
         f'<a class="skill-download" href="{up}skill/tharb.zip" download>'
-        f'{_icon("download")}{esc(words["download"])}<bdi>tharb.zip</bdi></a>'
+        f'{DOWNLOAD_ICON}{esc(words["download"])}<bdi>tharb.zip</bdi></a>'
     )
     chat = (
         _command(SKILL["chat_prompt"], words)

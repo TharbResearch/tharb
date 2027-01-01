@@ -49,6 +49,6 @@ def render(rules: list[dict], stats: dict, logged: list[dict], lang: str) -> str
         title=f"{words['title']} | {GUIDE['labels'][lang]['lab']}",
         share_title=words["title"],
         description=words["lede"],
-        card="landing",
+        card="skill",
         kind="skill-page",
     )

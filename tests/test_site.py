@@ -3,6 +3,7 @@ import re
 import shutil
 import subprocess
 import xml.etree.ElementTree as ET
+from hashlib import sha256
 from html import unescape
 from zipfile import ZipFile
 
@@ -45,6 +46,19 @@ def test_every_link_leads_somewhere(site):
             found = found / "index.html" if found.is_dir() else found
             assert found.exists(), (page, target)
             assert not anchor or anchor in ids[found], (page, target, anchor)
+
+
+def test_share_images_match_section_and_language(site):
+    for page in site.rglob("*.html"):
+        parts = page.relative_to(site).parts
+        section = parts[0] if parts[0] in {"rules", "bench", "skill", "story"} else "landing"
+        lang = "en" if "en" in parts else "ar"
+        card = f"rules/cards/{section}-{lang}.jpg"
+        version = sha256((site / card).read_bytes()).hexdigest()[:12]
+        url = f"https://tharb.ai/{card}?v={version}"
+        text = html(page)
+        assert f'property="og:image" content="{url}"' in text
+        assert f'name="twitter:image" content="{url}"' in text
 
 
 def test_no_dash_or_dot_separates_words_outside_wrong_examples(site):
@@ -313,6 +327,7 @@ def test_search_discovery(site):
         assert node["url"] == url == pair[node["inLanguage"]]
         if "/story/" in url:
             assert node["@type"] == "Article" and node["datePublished"] == ARTICLE["date"]
+            assert node["image"] == re.search(r'<meta property="og:image" content="([^"]+)"', markup)[1]
     for pair in pairs.values():
         assert pairs[pair["ar"]] == pairs[pair["en"]]
     for name in ("llms.txt", "agents.md"):

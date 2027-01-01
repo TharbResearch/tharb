@@ -138,6 +138,16 @@ def test_install_methods_on_landing_and_skill(site, lang, folder):
             assert f'id="setup-{method}"' in page
 
 
+@pytest.mark.parametrize(("lang", "folder"), [("ar", ""), ("en", "en")])
+def test_benchmark_downloads(site, lang, folder):
+    page = html(site / "bench" / folder / "index.html")
+    links = page.split('class="bench-links">', 1)[1].split("</div>", 1)[0]
+    assert 'tharb-bench.csv" download' in links
+    assert 'href="https://huggingface.co/datasets/TharbResearch/TharbBench"' in links
+    assert BENCH[lang]["dataset"] in links
+    assert '<svg aria-hidden="true" fill="currentColor"' in links
+
+
 def test_skill_archive(site):
     with ZipFile(site / "skill" / "tharb.zip") as archive:
         names = set(archive.namelist())

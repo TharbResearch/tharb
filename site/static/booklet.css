@@ -1511,14 +1511,38 @@ html[dir="rtl"] .skill-steps li {
 .arena {
   margin-block: clamp(36px, 4.5vw, 80px);
 }
+.arena > header,
+.bench-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .8rem 1.5rem;
+}
 .arena > header {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  align-items: baseline;
-  gap: 0 1rem;
+  justify-content: space-between;
+}
+.bench-links .cta {
+  display: inline-flex;
+  align-items: center;
+  gap: .45em;
+  padding-block: .25em;
+}
+.bench-links .cta:hover,
+.bench-links .cta:focus-visible {
+  border-color: var(--gold);
+}
+.bench-links svg:first-child {
+  width: 1.25em;
+  height: 1.25em;
+  flex: none;
+}
+@media (max-width: 480px) {
+  .bench-links {
+    gap: .3rem 1rem;
+    font-size: 1rem;
+  }
 }
 .arena .note {
-  grid-column: 1/-1;
   margin: 0.4em 0 0;
   max-width: 75ch;
 }

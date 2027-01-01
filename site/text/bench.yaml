@@ -6,6 +6,7 @@ ar:
   write: الكتابة
   translate: الترجمة
   csv: تنزيل CSV
+  dataset: البيانات على Hugging Face
   model: النموذج
   rate: المخالفات في كل مئة كلمة
   range: المدى المرجّح
@@ -37,6 +38,7 @@ en:
   write: Writing
   translate: Translation
   csv: Download CSV
+  dataset: Data on Hugging Face
   model: Model
   rate: Breaks per 100 words
   range: Likely range

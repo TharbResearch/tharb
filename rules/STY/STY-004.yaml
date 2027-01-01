@@ -1,0 +1,32 @@
+id: STY-004
+title:
+  ar: تنويع بناء الجمل المتتابعة
+  en: Varied shapes for consecutive sentences
+category: STY
+severity: style
+scope: [editorial, marketing]
+statement:
+  ar: لا تبنِ الجمل المتتابعة على قالب واحد يتكرر آليًا («كذا في دقائق. كذا في دقائق.»). نوّع الجمل واربط بعضها ببعض بأدوات الربط.
+  en: Do not build consecutive sentences on one template repeated mechanically («X in minutes. Y in minutes.»); vary the sentences and join them with connectors.
+rationale:
+  ar: القالب المكرر يقطع الكلام جملًا متساوية لا رابط بينها دون أن يزيد معنى.
+  en: A repeated template adds no meaning and chops the text into equal sentences with nothing joining them.
+detect:
+  kind: judgment
+examples:
+- bad: ارتفعت الأسعار، وتراجعت الأجور. زادت الضرائب، وقلّ الدعم. كثرت الوعود، وغاب التنفيذ.
+  good: ارتفعت الأسعار هذا العام وتراجعت الأجور، فاتسعت الفجوة بينهما، وزاد الأمرَ سوءًا أن الضرائب زادت حين قلّ الدعم.
+- bad: الطلب في دقائق. التوصيل في دقائق. الدفع في دقائق.
+  good: يُسجَّل الطلب في دقيقة، ويصل في ساعة، ويُدفع ثمنه عند الباب.
+exceptions:
+- الازدواج والسجع المقصودان حين يضيف كل شطر معنى جديدًا («قلّ ماله وكثر عياله»).
+related: [STY-003]
+evidence:
+- kind: prose
+  text: وكلّما كثرت النُّقَطُ في الكلام المكتوب، كان أكثر صراحة وأشدّ وضوحا؛ ولكنه يكون في الحقيقة مفكّكا
+  source: أحمد زكي باشا، «الترقيم في اللغة العربية» (1913)، فصل مزايا الترقيم
+  url: https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85_%D9%81%D9%8A_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+  note:
+    ar: كثرة الجمل المقطوعة بالنقط تجعل الكلام مفككًا على نحو ما تحذّر منه القاعدة.
+    en: Zaki Pasha warns that many full stops make the text disjointed, which is what the rule warns against.
+added: '2026-11-06'

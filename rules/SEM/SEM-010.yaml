@@ -1,0 +1,42 @@
+id: SEM-010
+title:
+  ar: «مقابلة شخصية»
+  en: «مقابلة شخصية» for an interview
+category: SEM
+severity: calque
+scope: [all]
+statement:
+  ar: لا تكتب «مقابلة شخصية». تكفي «مقابلة»، واكتب «مقابلة حضورية» إذا أردت تمييزها من المقابلة عن بُعد.
+  en: Do not write «مقابلة شخصية»; «مقابلة» is enough, and «مقابلة حضورية» sets it apart from a remote one when that matters.
+rationale:
+  ar: المقابلة لقاءٌ بين شخصين لا يزيده الوصف بـ«شخصية» شيئًا، لأن «قابله» معناه لقيه وجهًا لوجه. والوصف منقول من «personal interview» في الإنجليزية.
+  en: «قابله» means to meet someone face to face, so an interview is already a meeting between two people and «شخصية» adds nothing. The adjective copies English personal interview.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وفبل]?(?:ال|لل)?مقابل(?:ة|ات|تين|تان)\s+(?:ال)?شخصي(?:ة|تين|تان)?(?!\w)
+  note: Flags «مقابلة» followed by «شخصية» in any number and with or without the article.
+examples:
+- bad: حُدّد موعد المقابلة الشخصية يوم الأحد
+  good: حُدّد موعد المقابلة يوم الأحد
+- bad: يُدعى المتقدمون إلى مقابلة شخصية في مقر الشركة
+  good: يُدعى المتقدمون إلى مقابلة في مقر الشركة
+- bad: تُجرى المقابلات الشخصية بعد الاختبار التحريري
+  good: تُجرى المقابلات بعد الاختبار التحريري
+related: [STY-012]
+evidence:
+- kind: dictionary
+  text: 'المُقابَلة : المُواجهة'
+  source: لسان العرب، مادة قبل
+  url: https://www.maajim.com/dictionary/%D9%82%D8%A7%D8%A8%D9%84
+  note:
+    ar: المقابلة في أصلها المواجهة، لذلك لا يزيدها الوصف بالشخصية معنى.
+    en: مقابلة already means a face-to-face meeting, so «شخصية» adds nothing.
+- kind: dictionary
+  text: 'وقابله مقابلة : واجهه'
+  source: تاج العروس، مادة قبل
+  url: https://www.maajim.com/dictionary/%D9%82%D8%A7%D8%A8%D9%84
+  note:
+    ar: شاهد ثانٍ على أن المقابلة لقاء وجهًا لوجه.
+    en: A second source that مقابلة means meeting face to face.
+added: '2026-11-18'

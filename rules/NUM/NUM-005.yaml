@@ -1,0 +1,32 @@
+id: NUM-005
+title:
+  ar: الصيغ الست للعدد في النصوص البرمجية
+  en: All six plural forms in localised strings
+category: NUM
+severity: error
+report: house
+scope: [ui, technical]
+statement:
+  ar: عرّف كل نص يعرض عددًا متغيرًا بصيغه العربية الست (الصفر والواحد والمثنى والقليل والكثير وما فوقها) ومرّره بقواعد الجمع، ولا تركّبه بلصق الرقم بالاسم.
+  en: Every string with a variable count defines all six Arabic plural forms (zero, one, two, few, many, other) and goes through plural rules; never concatenate the number and the noun.
+rationale:
+  ar: يظهر العدد خطأً عند الاثنين ومن 3 إلى 10 إذا غابت صيغة، لأن مكتبات الترجمة ترجع عندها إلى الصيغة الأخرى.
+  en: i18n libraries silently fall back to the "other" form when one is missing, so counts read wrong for 2 and 3 to 10.
+detect:
+  kind: judgment
+  note: Checkable in locale files by key sets, not by a regex over prose.
+examples:
+- bad: 'files_one: ملف واحد؛ files_other: {{count}} ملفات'
+  good: 'files_zero: لا توجد ملفات؛ files_one: ملف واحد؛ files_two: ملفان؛ files_few: {{count}} ملفات؛ files_many: {{count}} ملفًا؛ files_other: {{count}} ملف'
+- bad: count + ' ملف'
+  good: t('files', { count })
+related: [NUM-001, NUM-002, NUM-003, NUM-004, AGR-002]
+evidence:
+- kind: academy
+  text: 'التعليق: الأعداد من (٣ - ١٠) تخالف المعدود تذكيرًا وتأنيثًا بشرط أن يكون المعدود مذكورًا في الكلام، وأن يكون متأخرًا عن لفظ المعدود.'
+  source: 'معجم الصواب اللغوي، مدخل 709: مُطَابقة الأعداد من (٣ - ١٠) للمعدود تذكيرًا وتأنيثًا'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/970
+  note:
+    ar: تخالف الأعداد من ٣ إلى ١٠ المعدود تذكيرًا وتأنيثًا. فمطابقة المعدود تتغير بتغير العدد.
+    en: Arabic grammar gives numbers 3-10 their own agreement with the counted noun, unlike the other number classes.
+added: '2026-11-06'

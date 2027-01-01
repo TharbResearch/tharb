@@ -1,0 +1,37 @@
+id: LEX-039
+title:
+  ar: «هذا الأخير» للإحالة
+  en: «هذا الأخير» for the latter
+ar: «هذا الأخير» و«هذه الأخيرة» للإحالة إلى آخر المذكورين استعمال أهل اللغة أنفسهم، في «لسان العرب» و«تهذيب التهذيب» و«المزهر».
+en: «هذا الأخير» and «هذه الأخيرة» for the last-mentioned are the usage of the lexicographers themselves, in «لسان العرب», «تهذيب التهذيب» and «المزهر».
+evidence:
+- kind: grammar
+  text: وأظن هذه الأخيرة تصحيفا
+  source: المزهر (السيوطي)
+  note:
+    ar: 'السيوطي يعود إلى آخر لفظة ذكرها بقوله «وأظن هذه الأخيرة تصحيفا»: «هذه الأخيرة» تعود على آخر المذكور.'
+    en: Al-Suyuti turns back to the last term he listed with «هذه الأخيرة» and passes his own judgment on it.
+- kind: dictionary
+  text: وحب؛ هذه الأخيرة إما أن تكون من الجمع العزيز، وإما أن تكون اسما للجمع
+  source: لسان العرب، مادة حبب
+  note:
+    ar: «هذه الأخيرة» في «لسان العرب» تعود على آخر جمع ذكر، وهو «حُبّ».
+    en: 'After the plurals of «الحب», the lexicon says «وحب؛ هذه الأخيرة»: the phrase points to the last plural listed.'
+- kind: prose
+  text: قلت الذي يغلب على ظني أن هذا الأخير علي بن المديني والله سبحانه أعلم
+  source: تهذيب التهذيب (ابن حجر)
+  note:
+    ar: 'ابن حجر يرجّح اسمًا من أسماء مرشحة بقوله «أن هذا الأخير علي بن المديني»: «هذا الأخير» يعود على آخر اسمين ذُكرا.'
+    en: 'Ibn Hajar, weighing the candidate names for a narrator, says «أن هذا الأخير علي بن المديني»: the phrase points to the last name mentioned.'
+- kind: prose
+  text: ولا يستمعون هذا الأخير إلا في الفرط
+  source: كتاب الاعتصام (الشاطبي)
+  note:
+    ar: الشاطبي يذكر «سماع المنظور» ثم يقول «ولا يستمعون هذا الأخير»، فالأخير يعود على آخر السماعات المذكورة.
+    en: 'Al-Shatibi names «سماع المنظور» and then says «ولا يستمعون هذا الأخير»: the phrase points back to the last kind of listening mentioned.'
+- kind: verse
+  text: أب أخ حم كذاك وهن؛ والنقص في هذا الأخير أحسن
+  source: ألفية ابن مالك، في شرح ابن عقيل
+  note:
+    ar: بيت من الألفية يعدد «أب أخ حم كذاك وهن» ثم يحكم على «هذا الأخير» من الأسماء المعدودة.
+    en: A line of the Alfiyya lists «أب أخ حم كذاك وهن» and then judges «هذا الأخير», the last of the counted nouns.

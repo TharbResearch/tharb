@@ -1,0 +1,41 @@
+id: SYN-004
+title:
+  ar: «من قِبَل» و«بواسطة» لذكر الفاعل
+  en: «من قبل» or «بواسطة» to name the agent
+category: SYN
+severity: calque
+scope: [all]
+statement:
+  ar: لا تذكر الفاعل بعد المبني للمجهول بـ«من قِبَل» ولا بـ«بواسطة». ابنِ الفعل للمعلوم واذكر فاعله، أو احذف الفاعل.
+  en: Do not name the agent of a passive with «من قبل» or «بواسطة»; make the verb active with its subject, or drop the agent.
+rationale:
+  ar: «من قِبَل» و«بواسطة» بعد المجهول نقل حرفي لـ «by»، والعربية تحذف الفاعل مع المجهول أو تبني للمعلوم.
+  en: «من قبل» and «بواسطة» after a passive render the English "by"; Arabic either drops the agent or uses the active voice.
+detect:
+  kind: pattern
+  patterns:
+  - (?:(?<!\w)(?:[يت]|س[يت])?تمت?\s[^.،؛\n]{0,40}?|(?<!\w)(?:ال)?م[ء-ي]{2}و[ء-ي](?:ة|ات|ون|ين)?\s+)(?<!\S)من\s+قبل(?:ك|كم|ه|ها|هم|نا|\s+ال)
+  - (?:(?<!\w)(?:[يت]|س[يت])?تمت?\s[^.،؛\n]{0,40}?|(?<!\w)(?:ال)?م[ء-ي]{2}و[ء-ي](?:ة|ات|ون|ين)?\s+)(?<!\S)بواسطة\s+(?:ال|[ء-ي]+(?:ك|كم|ه|ها|هم)(?!\w))
+  note: Flags «من قبل» or «بواسطة» before an agent only when a passive marker comes first in the clause («تم»، «يتم» or a مفعول participle). A plain passive verb cannot be told from the active without vowels, and «من قبل» alone is usually temporal, so those are left to the judge.
+examples:
+- bad: تم التعديل من قبل المشرف
+  good: عدّله المشرف
+- bad: مهام مجدولة تم إنشاؤها من قبلك
+  good: مهامك المجدولة
+- bad: الطلب مرفوض من قبل الإدارة
+  good: رفضت الإدارة الطلب
+- bad: تم تعديل الملف بواسطة المشرف
+  good: عدّل المشرف الملف
+exceptions:
+- «من قبلُ» ظرفًا بمعنى سابقًا («لم أره من قبلُ، من قبلِ الحرب، أُرسل رسل من قبلك»).
+- «من قِبَل» بمعنى من جهة أو ناحية («جاء الخبر من قِبَل الشام»، «أُتي من قِبَل نفسه»).
+- «بواسطة» بمعنى بتوسط شخص أو شيء بين طرفين («بلغه الكتاب بواسطة رسول»).
+related: [SYN-001, SYN-005]
+evidence:
+- kind: quran
+  text: وَخُلِقَ ٱلْإِنسَٰنُ ضَعِيفًا
+  source: سورة النساء 28
+  note:
+    ar: التنزيل يحذف الفاعل مع المبني للمجهول ولا يذكره بأداة.
+    en: The Quran drops the agent with the passive rather than naming it with a particle.
+added: '2026-11-06'

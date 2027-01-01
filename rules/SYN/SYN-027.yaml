@@ -1,0 +1,24 @@
+id: SYN-027
+title:
+  ar: «لا» قبل الدعاء والشكر بلا واو
+  en: «لا» before thanks or a prayer without «و»
+category: SYN
+severity: error
+scope: [all]
+statement:
+  ar: إذا جاء النفي جوابًا ثم تبعه شكر أو دعاء فافصل بينهما بالواو («لا، وشكرًا»، «لا، وعافاك الله»)؛ فبغير الواو ينصرف النفي إلى الشكر أو الدعاء.
+  en: When «لا» answers a question and thanks or a prayer follows, separate them with «و» («لا، وشكرًا», «لا، وعافاك الله»); without it the negation falls on the thanks or the prayer.
+rationale:
+  ar: «لا شكرًا» نقل لـ «No, thanks» يُقرأ بالعربية نفيًا للشكر.
+  en: «لا شكرًا» copies No, thanks, and in Arabic it reads as refusing the thanks.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)لا[\s،,]+شكرا(?!\w)
+  note: Only the thanks form is detected; the prayer forms are left to the judge, since «لا رحمه الله» can be an intended curse.
+examples:
+- bad: لا شكرًا، لا أحتاج إلى مساعدة
+  good: لا، وشكرًا، لا أحتاج إلى مساعدة
+- bad: لا، شكرًا لك
+  good: لا، وشكرًا لك
+added: '2026-11-06'

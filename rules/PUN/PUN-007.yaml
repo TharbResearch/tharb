@@ -1,0 +1,43 @@
+id: PUN-007
+title:
+  ar: كتابة المدى في الجملة
+  en: Writing a range inside a sentence
+category: PUN
+severity: style
+report: house
+scope: [editorial, marketing, ui]
+statement:
+  ar: اكتب المدى في الجملة بـ«من ... إلى ...» أو «بين ... و...»، ولا توصل بين رقمين بشرطة. وأما الشرطة العادية فتبقى للمدى في خانات الواجهة المختصرة والجداول.
+  en: Inside a sentence write a range as «من ... إلى ...» or «بين ... و...», not as two numbers joined by a dash; the plain hyphen stays for ranges in compact interface cells and tables.
+rationale:
+  ar: الشرطة بين رقمين علامة لاتينية تنقلب في السطر العربي، والعربية تعبّر عن المدى بحروفها.
+  en: A dash between numbers is a Latin convention that flips in a right-to-left line; Arabic states a range in words.
+detect:
+  kind: pattern
+  patterns:
+  - '[ء-ي]\s+\d+(?::\d+)?\s*[-–]\s*\d+'
+  note: Flags a number range after an Arabic word, so table cells and labels that hold only the range are not flagged.
+examples:
+- bad: العرض متاح 1-15 مارس
+  good: العرض متاح من الأول إلى الخامس عشر من مارس
+- bad: يعمل الفرع 8:00-22:00
+  good: يعمل الفرع من الثامنة صباحًا إلى العاشرة ليلًا
+- bad: يتراوح السعر 50 - 80 ريالًا
+  good: يتراوح السعر بين 50 و80 ريالًا
+exceptions:
+- خانات الواجهة المختصرة والجداول ومحاور الرسوم، على أن يُكتب المدى فيها داخل عزل اتجاه.
+related: [PUN-005]
+evidence:
+- kind: dictionary
+  text: 'والرهط: عدد يجمع من ثلاثة إلى عشرة، وبعض يقول من سبعة إلى عشرة'
+  source: لسان العرب، مادة رهط
+  note:
+    ar: يجمع لسان العرب عدد الرهط من ثلاثة إلى عشرة بحرفَي «من» و«إلى».
+    en: Lisan al-Arab counts the range from three to ten with the words «من» and «إلى», which is what the rule asks for a range inside a sentence.
+- kind: prose
+  text: والسارية هي التي تخرج نهارا، وهي من مائة إلى خمسمائة
+  source: السيرة الحلبية، الجزء الرابع
+  note:
+    ar: تكتب السيرة الحلبية عدد السارية من مائة إلى خمسمائة بحرفَي «من» و«إلى» في جملة.
+    en: Al-Sira al-Halabiyya writes a number range with «من» and «إلى» in a sentence.
+added: '2026-11-06'

@@ -1,0 +1,25 @@
+id: SYN-039
+title:
+  ar: عطف المنفي بـ«أو»
+  en: «أو» to coordinate under negation
+ar: جمع المنفيّين والمنهيّ عنهما بـ«أو» («لا تُطع ظالمًا أو كاذبًا») قرآني أصيل يعمّ فيه النفي المتعاطفين.
+en: Joining two negated or forbidden things with «أو» is Quranic, and the negation covers both.
+evidence:
+- kind: quran
+  text: وَلَا تُطِعْ مِنْهُمْ ءَاثِمًا أَوْ كَفُورًا
+  source: سورة الإنسان 24
+  note:
+    ar: «آثمًا أو كفورًا» معطوفان بـ«أو» بعد النهي، والنهي عن طاعة كل منهما.
+    en: «آثمًا أو كفورًا» are joined by «أو» after a prohibition, and obeying either one is forbidden.
+- kind: prose
+  text: لا يرده أصل مقطوع به مقدم عليه من كتاب او سنة او إجماع
+  source: المنخول (الغزالي)
+  note:
+    ar: 'الغزالي ينفي ردّ الحكم بأصول معطوفة بـ«أو»: كتاب وسنة وإجماع، والنفي يشملها جميعًا.'
+    en: 'Al-Ghazali denies that it is rejected by sources coordinated with «أو»: a book, a sunna, a consensus, and the negation covers them all.'
+- kind: prose
+  text: لا يسمون كلا منهما الله او رب العالمين
+  source: بيان تلبيس الجهمية (ابن تيمية)
+  note:
+    ar: «لا يسمون» نفي يشمل اسمين معطوفين بـ«أو».
+    en: The negation «لا يسمون» extends over two names coordinated with «أو», one negation for both.

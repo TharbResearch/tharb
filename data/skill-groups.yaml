@@ -1,0 +1,48 @@
+- title: 'The action is a verb, with its doer'
+  question: 'If a noun names the action, write the verb itself and name who does it. No «تم», «قام بـ», «أجرى», «اتخذ», «يعمل على», «جعل», «من قبل», «من شأنه», «خضع», «يتمتع بـ» or «مصدر» wrapped around it.'
+  rules: [SYN-001, SYN-002, SYN-003, SYN-004, SYN-028, SYN-016, STY-023, STY-014, STY-018, LEX-019, LEX-046, SYN-021]
+- title: 'Time: how long, within what, during what'
+  question: 'A length counted in units is accusative for how long («انتظر ساعتين») and takes «في» for the span within which («في 5 دقائق»); «خلال» is for during an event or a named time. The time something lasts, happens in or is paid for is «مدة», «وقت» or «موعد»; «فترة» is a time in which something stops.'
+  rules: [SYN-012, SYN-045, SEM-002, LEX-013, LEX-020, STY-022, STY-019]
+- title: 'Means, manner and relation'
+  question: 'The means or channel takes «بـ», «في» or «من», the manner an adverb or an absolute object, and each verb its own Arabic preposition. No «من خلال», «عبر», «بشكل», «كـ» for a role, «ضد», «على مستوى».'
+  rules: [SYN-005, LEX-002, SYN-007, SYN-015, LEX-044]
+- title: 'Any, one of, many, all'
+  question: 'After a negation, a question or a condition the bare indefinite already means any. One of a group is «أحد» or «من»; many is «كثير»; all is «كله».'
+  rules: [SYN-014, SYN-026, LEX-012, LEX-021, LEX-051, AGR-006]
+- title: 'An Arabic word carrying an English sense'
+  question: 'Before a word that translates an English one (challenge, positive, create, reflect, cover, share, simplify, involved, session), ask what the Arabic word means in Arabic, and use the word Arabic has for the meaning you want.'
+  rules: [LEX-005, LEX-056, SEM-003, SEM-005, SEM-009, SEM-010, SEM-011, SEM-007, SEM-008, LEX-042, LEX-043, LEX-047, LEX-048, LEX-050, LEX-053, LEX-016, LEX-009, STY-012]
+- title: 'An English image, pairing or set phrase'
+  question: 'A phrase that only makes sense once translated back to English is a calque: an English metaphor, the verb English pairs with a noun, or a set phrase of English speech. Write what it means, with Arabic''s own phrase.'
+  rules: [LEX-004, LEX-054, LEX-055, LEX-027, LEX-028, LEX-029, LEX-030, LEX-031, LEX-033, LEX-034, LEX-035, LEX-036, LEX-037, LEX-038, LEX-040, LEX-041, STY-015]
+- title: 'Openers, connectors and reporting'
+  question: 'Go straight into the meaning, join with Arabic''s connectors, and put the speaker and the verb of saying first. No empty opener, no «وبالتالي», «وفقًا لـ», «بكلمات أخرى», «بالنسبة لـ», «على صعيد».'
+  rules: [LEX-003, LEX-007, LEX-008, LEX-045, LEX-011, LEX-017, SYN-036, SYN-037, LEX-026, LEX-032, LEX-014, LEX-018, LEX-015, LEX-049, LEX-010, SYN-022, SYN-042, SYN-030]
+- title: 'Conditions, questions and negation'
+  question: 'A future condition takes «إذا», a general one «مَن»; «whether» is «هل» or the hamza; a prohibition is «لا تفعل» or «يجب ألا»; two particles do not share one verb.'
+  rules: [SYN-043, SYN-044, SYN-018, SYN-019, SYN-034, SYN-023, SYN-027, SEM-001, SYN-032, SYN-033, SYN-031]
+- title: 'The sentence without padding'
+  question: 'Write the sentence with nothing it does not need: no «هناك» opening, no copula, no «الخاص بك», no «سـ» the context already gives, no «يمكنك» where the verb is enough, no word that repeats another.'
+  rules: [SYN-006, SYN-020, SYN-017, SYN-025, SYN-008, SYN-009, SYN-011, SYN-029, LEX-001, STY-001, STY-006, STY-017, STY-020, STY-021]
+- title: 'The shapes of machine writing'
+  question: 'Say the thing itself, specifically and in plain words. No framing by negation, no question with an exclaimed answer, no triad, no colon reveal, no stock story, no line per sentence, no rare word for effect.'
+  rules: [STY-002, STY-003, STY-004, STY-005, STY-007, STY-008, STY-009, STY-010, STY-011, STY-016]
+- title: 'Register and address'
+  question: 'One register and one form of address from start to end, Arabic courtesy formulas, no official-letter phrases.'
+  rules: [REG-001, REG-002, REG-003, LEX-006]
+- title: 'Interface strings and terms'
+  question: 'Buttons are verbal nouns, hints imperatives, results passive without «بنجاح», errors «تعذّر». Arabic terms where Arabic has them, product names as the company writes them.'
+  rules: [MIC-001, MIC-002, MIC-003, MIC-004, TER-001, TER-002, TER-004]
+- title: 'Agreement and case'
+  question: 'Three questions: does a «فعول» adjective meaning a doer, or a «فعيل» meaning a done-to, take no feminine ending («امرأة صبور»)? Does a passive participle of a verb that takes a preposition keep it with a pronoun («مصدر موثوق به»)? Does every adjective, number and verb agree with its noun in gender, number and case?'
+  rules: [AGR-001, AGR-002, AGR-003, AGR-004, AGR-007, AGR-008, AGR-009, AGR-010, AGR-011, AGR-012, AGR-013, AGR-014, AGR-015, AGR-016, AGR-017, AGR-018, AGR-019]
+- title: 'Numbers'
+  question: 'A counted noun takes the number and case its number asks for, and three to ten take the opposite gender.'
+  rules: [NUM-001, NUM-002, NUM-003, NUM-004, NUM-005, NUM-006, NUM-007, NUM-008, NUM-009, NUM-010, NUM-011]
+- title: 'Spelling'
+  question: 'Spell by the dictionary, minding the hamza, the ta marbuta and the final ya.'
+  rules: [ORT-001, ORT-002, ORT-003, ORT-004, ORT-005, SEM-004]
+- title: 'Punctuation'
+  question: 'Arabic marks, fastened to the word before; no dash and no separators between phrases.'
+  rules: [PUN-001, PUN-002, PUN-003, PUN-004, PUN-005, PUN-006, PUN-007, PUN-008, PUN-009]

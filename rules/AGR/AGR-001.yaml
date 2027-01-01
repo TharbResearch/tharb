@@ -1,0 +1,59 @@
+id: AGR-001
+title:
+  ar: مطابقة اسم التفضيل نعتًا
+  en: Agreement of a superlative used as an adjective
+category: AGR
+severity: style
+scope: [all]
+statement:
+  ar: إذا جاء اسم التفضيل المعرّف بـ«أل» نعتًا فاجعله مطابقًا لمنعوته تذكيرًا وتأنيثًا وإفرادًا وتثنيةً وجمعًا، وإذا ندرت صيغة المطابقة فأضفه إلى ما بعده («أهم ميزة»).
+  en: A definite superlative used as an adjective must agree with its noun in gender and number; where the agreeing form is rare, annex the superlative instead («أهم ميزة»).
+rationale:
+  ar: جمّد الكتّاب اسم التفضيل في العربية لأن الصفة الإنجليزية جامدة («the greatest»). والعربية توجب المطابقة مع «أل».
+  en: English adjectives do not inflect (the greatest), and writers freeze the Arabic form; Arabic requires agreement with «أل».
+detect:
+  kind: judgment
+  note: Needs number and gender of the head noun.
+examples:
+- bad: الدولتان الأعظم
+  good: الدولتان العُظميان
+- bad: الأمم الأكبر
+  good: الأمم الكبرى
+- bad: الليالي الأطول
+  good: الليالي الطُّولى
+- bad: البنات الأجمل في الحفل
+  good: أجمل البنات في الحفل
+- bad: الميزة الأهم في التحديث
+  good: أهم ميزة في التحديث
+exceptions:
+- يصحّ اسم التفضيل المعرّف نعتًا لمفرد مذكر، لأنه يطابقه في كل شيء («الحل الأنسب»، «الطريق الأقصر»).
+- '«الميزة الأهم»: ترك المطابقة جائز، والقاعدة تفضيل.'
+related: [SYN-011]
+evidence:
+- kind: quran
+  text: ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ
+  source: سورة الأعراف 180
+  note:
+    ar: جاء اسم التفضيل المعرّف نعتًا مطابقًا لمنعوته الجمع بصيغة «فُعلى».
+    en: The definite superlative used as an adjective takes the agreeing form «الحسنى».
+- kind: quran
+  text: ٱلطَّآمَّةُ ٱلْكُبْرَىٰ
+  source: سورة النازعات 34
+  note:
+    ar: جاء «الكبرى» مؤنثًا مطابقًا لمنعوته المؤنث.
+    en: «الكبرى» agrees in gender with the feminine noun it describes.
+- kind: grammar
+  text: اشترط معظم النحاة في أفعل التفضيل المحلَّى بـ «أل» المطابقة لما قبله في التذكير والتأنيث، والإفراد والتثنية والجمع
+  source: 'معجم الصواب اللغوي، مدخل 868: الأعظم'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/141
+  note:
+    ar: يعد المعجم «الدولتان العظميان» الفصيحة، ناصًّا على أن أكثر النحاة يوجبون المطابقة.
+    en: The dictionary states that most grammarians require agreement and ranks «الدولتان العظميان» as the eloquent form.
+- kind: academy
+  text: ويمكن تصحيح الاستعمال المرفوض اعتمادًا على إجازة مجمع اللغة المصري
+  source: 'معجم الصواب اللغوي، مدخل 868: الأعظم'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/141
+  note:
+    ar: القاعدة تفضيل لا خطأ، لأن الصيغة التي تتركها جائزة.
+    en: The form the rule discourages is accepted, so the rule is a preference.
+added: '2026-11-06'

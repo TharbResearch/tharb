@@ -1,0 +1,86 @@
+id: SYN-014
+title:
+  ar: «أي» و«شخص» للتنكير المنقول
+  en: «أي» and «شخص» as calqued indefinites
+category: SYN
+severity: calque
+scope: [all]
+statement:
+  ar: بعد النفي والاستفهام والشرط تدل النكرة وحدها على العموم. لا تزد قبلها «أي» ولا «أي شخص» محاكاةً لـ «any» و«anyone». اكتب «لا ملفات في المجلد»، «هل من مشكلة؟»، «إذا كانت لديك أسئلة»، «لا نعطي بياناتك أحدًا». وتبقى «أي» للعموم في الإثبات («في أي وقت») وللاستفهام («أي موقع أنسب؟») وللتفسير بمعنى «يعني».
+  en: After a negation, a question or a condition the bare indefinite already means any, so do not add «أي» or «أي شخص» to copy any and anyone. Write «لا ملفات في المجلد», «هل من مشكلة؟», «إذا كانت لديك أسئلة», «لا نعطي بياناتك أحدًا». «أي» stays for whichever in an affirmative sentence («في أي وقت»), as a question («أي موقع أنسب؟»), and for that is.
+rationale:
+  ar: التنوين في العربية يدل على التنكير بذاته، و«هل من» تؤدي معنى «any» في السؤال.
+  en: Arabic tanween already marks indefiniteness, and «هل من» does the work of any in a question.
+detect:
+  kind: judgment
+  note: «أي» as an interrogative (which) is correct, so a regex over-flags. «أي» for generality in an affirmative declarative sentence («في أي وقت»، «لأي شخص»، «أي شهادة تنتهي») and bare «شخص» meaning someone are correct classical Arabic and are never flagged. The rule is about «أي» and «أي شخص» under a question, a negation or a condition («هل تواجه أي مشكلة»، «لا يوجد أي ملف»، «إذا كانت لديك أي أسئلة»).
+examples:
+- bad: هل تواجه أي مشكلة في النظام؟
+  good: هل من مشكلة في النظام؟
+- bad: إذا أراد أي شخص أن يستفسر
+  good: مَن أراد الاستفسار
+- bad: لا يوجد أي ملف في المجلد
+  good: لا ملفات في المجلد
+- bad: إذا كانت لديك أي أسئلة فراسلنا
+  good: إذا كانت لديك أسئلة فراسلنا
+- bad: لا تُرسل أي معلومات شخصية في المحادثة
+  good: لا تُرسل معلومات شخصية في المحادثة
+exceptions:
+- «أي» التفسيرية بمعنى «يعني» («بعد أسبوع، أي في الثامن من الشهر»).
+- «أي» استفهامًا بمعنى أيّها («أي موقع أنسب؟»).
+- «أي» للعموم في الإثبات، بعد حرف جر أو مع «ما» أو في سياق خبري («في أي وقت»، «من أي مكان»، «لأي شخص»، «أي شهادة تنتهي»، «عند أي ارتفاع»)؛ وهي عربية قرآنية. ويغلب النفي والاستفهام والشرط حرفَ الجر. فالمنع باقٍ على «أي» بعدها ولو سبقها حرف جر («لا نشاركها مع أي جهة»)، ومنه («لا يوجد أي ملف»، «هل تواجه أي مشكلة»، «إذا كانت لديك أي أسئلة»).
+- «شخص» نكرةً بمعنى أحد («شخص فقالوا»، «شخص واحد هو أفضل الخلق»). ويبقى المنع على «أي شخص» في مواضع النفي والاستفهام والشرط.
+evidence:
+- kind: quran
+  text: فَهَلْ مِن مُّدَّكِرٍ
+  source: سورة القمر 17
+  note:
+    ar: «هل من» تؤدي معنى «any» في السؤال.
+    en: «هل من» carries the sense of "any" in a question.
+- kind: quran
+  text: هَلْ مِنْ خَٰلِقٍ غَيْرُ ٱللَّهِ
+  source: سورة فاطر 3
+  note:
+    ar: شاهد ثانٍ على «هل من» للاستغراق في السؤال.
+    en: A second instance of «هل من» for "any" in a question.
+- kind: quran
+  text: قُلِ ٱدْعُوا۟ ٱللَّهَ أَوِ ٱدْعُوا۟ ٱلرَّحْمَٰنَ أَيًّا مَّا تَدْعُوا۟ فَلَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ وَلَا تَجْهَرْ بِصَلَاتِكَ وَلَا تُخَافِتْ بِهَا وَٱبْتَغِ بَيْنَ ذَٰلِكَ سَبِيلًا
+  source: سورة الإسراء 110
+  note:
+    ar: «أي» الشرطية للعموم في سياق خبري.
+    en: Conditional «أي» for generality in a declarative context.
+- kind: quran
+  text: فِىٓ أَىِّ صُورَةٍ مَّا شَآءَ رَكَّبَكَ
+  source: سورة الانفطار 8
+  note:
+    ar: «أي» للعموم مع «ما» في سياق خبري.
+    en: «أي» for generality with «ما» in a declarative context.
+- kind: academy
+  text: اشتر أي كتاب
+  source: معجم الصواب اللغوي، مدخل «اشتر أي كتاب»
+  note:
+    ar: «أي» للعموم عربية وردت في الشعر.
+    en: «أي» for generality is sound Arabic; it occurs in classical poetry.
+acceptable_arabic:
+  ar: «أي» للعموم في الإثبات («في أي وقت») عربية قرآنية، و«شخص» نكرةً بمعنى أحد عربي أصيل.
+  en: «أي» for generality in an affirmative sentence («في أي وقت») is Quranic Arabic, and bare «شخص» for someone is classical.
+  evidence:
+  - kind: prose
+    text: ولا يجب أن يكون في كل زمان شخص واحد هو أفضل الخلق عند الله مطلقا
+    source: مجموعة الرسائل والمسائل
+    note:
+      ar: '«شخص واحد» نكرة بمعنى «أحد»: فرد من الناس غير معيَّن.'
+      en: '«شخص واحد» is an indefinite meaning «أحد»: an unspecified person.'
+  - kind: verse
+    text: شخص فقالوا الشرك في القرآن
+    source: القصيدة النونية (ابن القيم)
+    note:
+      ar: '«شخص» نكرة بمعنى «أحد»: أحدٌ حاجَّهم بالكتاب.'
+      en: Bare «شخص» is an unnamed someone who argued with them from the Book.
+  - kind: verse
+    text: ما قال منهم قط شخص واحد
+    source: النونية (ابن القيم)
+    note:
+      ar: «شخص واحد» نكرة مطلقة في «ما قال منهم قط شخص واحد» التي تنفي كل فردٍ.
+      en: The line denies that any single person ever said it, with «شخص واحد» as a bare indefinite.
+added: '2026-11-06'

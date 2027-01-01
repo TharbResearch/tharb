@@ -1,0 +1,53 @@
+id: MIC-003
+title:
+  ar: رسائل النتيجة بالمبني للمجهول دون «بنجاح»
+  en: Outcome messages in the passive, without «بنجاح»
+category: MIC
+severity: style
+report: house
+scope: [ui]
+statement:
+  ar: اكتب شارات الحالة باسم الفاعل أو المفعول («مكتمل»، «معلّق»)، ورسائل النتيجة بالفعل المبني للمجهول («أُرسلت الرسالة»)، ولا تلحق بها «بنجاح».
+  en: Status badges use a participle («مكتمل», «معلّق») and outcome messages a past passive («أُرسلت الرسالة»), without «بنجاح».
+rationale:
+  ar: كلمة «بنجاح» حشو يكرر ما تخبر به الرسالة نفسها.
+  en: The message already reports success, so «بنجاح» repeats what it has said.
+detect:
+  kind: lexical
+  patterns:
+  - بنجاح
+examples:
+- bad: تم الحفظ بنجاح
+  good: حُفظت التغييرات
+- bad: حُذف الملف بنجاح
+  good: حُذف الملف
+- bad: اكتمل الدفع بنجاح
+  good: اكتمل الدفع
+- bad: عملية التحويل الخاصة بكم قد تمت بنجاح
+  good: أُرسل المبلغ
+exceptions:
+- «بنجاح» ظرف عربي أصيل («بنجاح الوعد»)، وإنما نتركه في رسائل النجاح لأنه حشو.
+related: [SYN-001]
+acceptable_arabic:
+  ar: «بنجاح» ظرف بمعنى الظفر («بنجاح الوعد») عربي أصيل. وفي رسائل النجاح حشو.
+  en: «بنجاح» as an adverb of success («بنجاح الوعد») is classical; the rule is about appending it to a success message as padding.
+  evidence:
+  - kind: dictionary
+    text: 'النجح والنجاح: من الظفر بالحوائج'
+    source: معجم العين، مادة النجح
+    note:
+      ar: معنى التوفيق أصيل في اللفظ بدليل أن المعجم يُعرِّف «النجح والنجاح» بالظفر بالحوائج.
+      en: The lexicon defines «النجح والنجاح» as attaining one's needs, so the sense of success is native to the word.
+  - kind: verse
+    text: فاصبر لها بنجاح الوعد إن الخلف ذم
+    source: بيت ينقله ابن جني في الخصائص
+    note:
+      ar: ينقل ابن جني هذا البيت، و«بنجاح» فيه متعلقة بـ«اصبر» بمعنى الظفر.
+      en: Ibn Jinni transmits the line; «بنجاح» hangs on «اصبر» in the sense of success.
+  - kind: verse
+    text: قرنت عواقب سعيهم بنجاح
+    source: شعر قديم، مطلع القصيدة «حي الرفاق وطف بكأس الراح»
+    note:
+      ar: «قرنت» فعل مبني للمجهول، و«بنجاح» متعلق به، أي قُرنت عواقب سعيهم بالنجاح.
+      en: 'The passive «قرنت» takes «بنجاح» as its complement: the outcome of their striving was joined to success.'
+added: '2026-11-06'

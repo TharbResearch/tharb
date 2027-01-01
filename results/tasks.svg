@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 622" width="760" height="622" role="img" aria-label="Writing and translation">
+<title>Writing and translation</title>
+<style>
+  svg { --surface: #fcfcfb; --ink: #0b0b0b; --ink-2: #52514e; --grid: #e4e3df;
+        --s1: #2a78d6; --s2: #eb6834; font-family: -apple-system, 'Segoe UI', system-ui, sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    svg { --surface: #1a1a19; --ink: #f0efec; --ink-2: #c3c2b7; --grid: #34332f; --s1: #3987e5; --s2: #d95926; }
+  }
+  .bg { fill: var(--surface); } .t { fill: var(--ink); font-size: 15px; font-weight: 600; }
+  .lab { fill: var(--ink); font-size: 12px; } .sub { fill: var(--ink-2); font-size: 11px; }
+  .grid { stroke: var(--grid); stroke-width: 1; } .ci { stroke: var(--ink-2); stroke-width: 2; stroke-linecap: round; }
+  .s1 { fill: var(--s1); } .s2 { fill: var(--s2); }
+  .link { stroke: var(--grid); stroke-width: 2; } .ring { stroke: var(--surface); stroke-width: 2; }
+</style>
+<rect class="bg" width="760" height="622" rx="8"/>
+<text class="t" x="20" y="28">Writing and translation</text>
+<text class="sub" x="20" y="46">the same models, in leaderboard order</text>
+<line class="grid" x1="190.0" y1="82" x2="190.0" y2="572"/>
+<text class="sub" x="190.0" y="588" text-anchor="middle">0</text>
+<line class="grid" x1="366.7" y1="82" x2="366.7" y2="572"/>
+<text class="sub" x="366.7" y="588" text-anchor="middle">1</text>
+<line class="grid" x1="543.3" y1="82" x2="543.3" y2="572"/>
+<text class="sub" x="543.3" y="588" text-anchor="middle">2</text>
+<line class="grid" x1="720.0" y1="82" x2="720.0" y2="572"/>
+<text class="sub" x="720.0" y="588" text-anchor="middle">3</text>
+<text class="sub" x="455" y="606" text-anchor="middle">breaks per 100 words, lower is better</text>
+<circle class="s1" cx="26" cy="62" r="5"/><text class="lab" x="36" y="66">Writing in Arabic</text>
+<circle class="s2" cx="170" cy="62" r="5"/><text class="lab" x="180" y="66">Translating from English</text>
+<text class="lab" x="180" y="100" text-anchor="end">gpt-6.2-sol</text>
+<line class="link" x1="308.7" y1="96" x2="408.7" y2="96"/>
+<circle class="s1 ring" cx="308.7" cy="96" r="5"/>
+<circle class="s2 ring" cx="408.7" cy="96" r="5"/>
+<text class="lab" x="180" y="124" text-anchor="end">claude-sonnet-5.6</text>
+<line class="link" x1="309.1" y1="120" x2="421.6" y2="120"/>
+<circle class="s1 ring" cx="309.1" cy="120" r="5"/>
+<circle class="s2 ring" cx="421.6" cy="120" r="5"/>
+<text class="lab" x="180" y="148" text-anchor="end">gpt-6-luna</text>
+<line class="link" x1="334.2" y1="144" x2="426.6" y2="144"/>
+<circle class="s1 ring" cx="334.2" cy="144" r="5"/>
+<circle class="s2 ring" cx="426.6" cy="144" r="5"/>
+<text class="lab" x="180" y="172" text-anchor="end">claude-opus-5.6</text>
+<line class="link" x1="319.9" y1="168" x2="441.8" y2="168"/>
+<circle class="s1 ring" cx="319.9" cy="168" r="5"/>
+<circle class="s2 ring" cx="441.8" cy="168" r="5"/>
+<text class="lab" x="180" y="196" text-anchor="end">kimi-k3.1-pro</text>
+<line class="link" x1="335.4" y1="192" x2="454.1" y2="192"/>
+<circle class="s1 ring" cx="335.4" cy="192" r="5"/>
+<circle class="s2 ring" cx="454.1" cy="192" r="5"/>
+<text class="lab" x="180" y="220" text-anchor="end">gpt-6.3-astra</text>
+<line class="link" x1="336.1" y1="216" x2="461.2" y2="216"/>
+<circle class="s1 ring" cx="336.1" cy="216" r="5"/>
+<circle class="s2 ring" cx="461.2" cy="216" r="5"/>
+<text class="lab" x="180" y="244" text-anchor="end">claude-fable-5.2</text>
+<line class="link" x1="355.0" y1="240" x2="447.6" y2="240"/>
+<circle class="s1 ring" cx="355.0" cy="240" r="5"/>
+<circle class="s2 ring" cx="447.6" cy="240" r="5"/>
+<text class="lab" x="180" y="268" text-anchor="end">qwen4-max</text>
+<line class="link" x1="343.5" y1="264" x2="482.7" y2="264"/>
+<circle class="s1 ring" cx="343.5" cy="264" r="5"/>
+<circle class="s2 ring" cx="482.7" cy="264" r="5"/>
+<text class="lab" x="180" y="292" text-anchor="end">grok-4.7</text>
+<line class="link" x1="333.1" y1="288" x2="509.2" y2="288"/>
+<circle class="s1 ring" cx="333.1" cy="288" r="5"/>
+<circle class="s2 ring" cx="509.2" cy="288" r="5"/>
+<text class="lab" x="180" y="316" text-anchor="end">mistral-5-flash</text>
+<line class="link" x1="367.5" y1="312" x2="485.7" y2="312"/>
+<circle class="s1 ring" cx="367.5" cy="312" r="5"/>
+<circle class="s2 ring" cx="485.7" cy="312" r="5"/>
+<text class="lab" x="180" y="340" text-anchor="end">muse-wonder</text>
+<line class="link" x1="361.9" y1="336" x2="508.7" y2="336"/>
+<circle class="s1 ring" cx="361.9" cy="336" r="5"/>
+<circle class="s2 ring" cx="508.7" cy="336" r="5"/>
+<text class="lab" x="180" y="364" text-anchor="end">claude-haiku-5.5</text>
+<line class="link" x1="360.8" y1="360" x2="543.0" y2="360"/>
+<circle class="s1 ring" cx="360.8" cy="360" r="5"/>
+<circle class="s2 ring" cx="543.0" cy="360" r="5"/>
+<text class="lab" x="180" y="388" text-anchor="end">glm-5.4</text>
+<line class="link" x1="383.3" y1="384" x2="527.1" y2="384"/>
+<circle class="s1 ring" cx="383.3" cy="384" r="5"/>
+<circle class="s2 ring" cx="527.1" cy="384" r="5"/>
+<text class="lab" x="180" y="412" text-anchor="end">deepseek-v4.1-flash-1214</text>
+<line class="link" x1="415.1" y1="408" x2="521.2" y2="408"/>
+<circle class="s1 ring" cx="415.1" cy="408" r="5"/>
+<circle class="s2 ring" cx="521.2" cy="408" r="5"/>
+<text class="lab" x="180" y="436" text-anchor="end">qwen4-35b-a3b</text>
+<line class="link" x1="365.8" y1="432" x2="570.9" y2="432"/>
+<circle class="s1 ring" cx="365.8" cy="432" r="5"/>
+<circle class="s2 ring" cx="570.9" cy="432" r="5"/>
+<text class="lab" x="180" y="460" text-anchor="end">gemini-helium</text>
+<line class="link" x1="427.8" y1="456" x2="513.8" y2="456"/>
+<circle class="s1 ring" cx="427.8" cy="456" r="5"/>
+<circle class="s2 ring" cx="513.8" cy="456" r="5"/>
+<text class="lab" x="180" y="484" text-anchor="end">deepseek-v4-pro-0813</text>
+<line class="link" x1="441.0" y1="480" x2="552.7" y2="480"/>
+<circle class="s1 ring" cx="441.0" cy="480" r="5"/>
+<circle class="s2 ring" cx="552.7" cy="480" r="5"/>
+<text class="lab" x="180" y="508" text-anchor="end">gemini-4-carbon</text>
+<line class="link" x1="437.2" y1="504" x2="642.1" y2="504"/>
+<circle class="s1 ring" cx="437.2" cy="504" r="5"/>
+<circle class="s2 ring" cx="642.1" cy="504" r="5"/>
+<text class="lab" x="180" y="532" text-anchor="end">mistral-large-4-0</text>
+<line class="link" x1="488.4" y1="528" x2="647.9" y2="528"/>
+<circle class="s1 ring" cx="488.4" cy="528" r="5"/>
+<circle class="s2 ring" cx="647.9" cy="528" r="5"/>
+<text class="lab" x="180" y="556" text-anchor="end">gemma-4-31b-it</text>
+<line class="link" x1="578.1" y1="552" x2="686.3" y2="552"/>
+<circle class="s1 ring" cx="578.1" cy="552" r="5"/>
+<circle class="s2 ring" cx="686.3" cy="552" r="5"/>
+</svg>

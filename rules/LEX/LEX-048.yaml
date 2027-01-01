@@ -1,0 +1,23 @@
+id: LEX-048
+title:
+  ar: «التصفية» بمعنى القتل
+  en: «التصفية» for killing
+category: LEX
+severity: calque
+scope: [editorial]
+statement:
+  ar: اكتب «قُتل» و«اغتيل»، لا «صُفّي» و«تمت تصفيته».
+  en: Write «قُتل» or «اغتيل», not «صُفّي» or «تمت تصفيته».
+rationale:
+  ar: «التصفية» بمعنى القتل نقل لـ «liquidate» يُخفي القتل وراء لفظ إداري.
+  en: «التصفية» for killing copies «liquidate» and hides a killing behind an administrative word.
+detect:
+  kind: judgment
+examples:
+- bad: صُفّي المشتبه به في الاشتباك
+  good: قُتل المشتبه به في الاشتباك
+- bad: تمت تصفية القيادي في غارة
+  good: قُتل القيادي في غارة
+exceptions:
+- تصفية الحسابات والشركات والسوائل.
+added: '2026-11-19'

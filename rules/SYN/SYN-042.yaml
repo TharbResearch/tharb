@@ -1,0 +1,31 @@
+id: SYN-042
+title:
+  ar: تأخير القائل بعد القول المنقول
+  en: The speaker after the quotation
+category: SYN
+severity: calque
+scope: [editorial, marketing]
+statement:
+  ar: 'قدّم فعل القول وقائله على القول المنقول: «قال المدير: …»، ولا تختم الاقتباس بـ«، قال المدير».'
+  en: 'Put the verb of saying and the speaker before the quotation: «قال المدير: …», not the quotation followed by «، قال المدير».'
+rationale:
+  ar: ختم الاقتباس بـ«، قال فلان» قالب الصحافة الإنجليزية («…», said the manager)، والعربية تبدأ بالقول ثم تحكيه.
+  en: Closing the quote with «، قال فلان» is the English news template («…», said the manager); Arabic opens with the verb of saying and then reports.
+detect:
+  kind: judgment
+  note: Flags a quotation closed by its attribution («…، قال المدير») in news and reports. The citation form of old books (a verse or hadith quoted, then «قال» opening the next quotation or the explanation), dialogue, and a verb of saying that opens a new sentence after a quotation are not flagged.
+examples:
+- bad: «سنفتتح الفرع الشهر القادم»، قال المدير التنفيذي.
+  good: 'قال المدير التنفيذي: «سنفتتح الفرع الشهر القادم».'
+- bad: «الأسعار لن ترتفع هذا العام»، أكدت الوزارة.
+  good: 'أكدت الوزارة: «الأسعار لن ترتفع هذا العام».'
+exceptions:
+- الحوار في القصص والروايات.
+evidence:
+- kind: hadith
+  text: 'قال رسول الله ﷺ: (بعثت أنا والساعة كهذه من هذه، أو كهاتين)'
+  source: صحيح البخاري، كتاب الطلاق
+  note:
+    ar: قدَّم الحديث لفظ «قال رسول الله» على الكلام المنقول.
+    en: The hadith puts the verb of saying and the speaker before the quoted speech.
+added: '2026-11-19'

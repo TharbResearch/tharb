@@ -1,0 +1,57 @@
+id: LEX-002
+title:
+  ar: «بشكل» و«بصورة» مع الصفة بدل الحال
+  en: «بشكل» or «بصورة» plus an adjective instead of an adverb
+category: LEX
+severity: style
+scope: [all]
+statement:
+  ar: عبِّر عن الكيفية بالحال أو المفعول المطلق أو المصدر المجرور («تلقائيًا»، «باستمرار»)، ولا تكتب «بشكل» و«بصورة» مع صفة.
+  en: Express manner with a circumstantial accusative, an absolute object or a verbal noun («تلقائيًا», «باستمرار»); do not use «بشكل» or «بصورة» plus an adjective.
+rationale:
+  ar: التركيب نقل لـ «in a ... way» ولاحقة «ly».
+  en: The construction copies English "in a ... way" and the -ly suffix.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?(?:بشكل|بصورة)\s+(?:تلقائي|يدوي|نهائي|جذري|رسمي|فوري|دوري|تدريجي|أساسي|جزئي|كلي|عشوائي|آلي|طبيعي|عملي|فعلي|إيجابي|سلبي|مثالي|يومي|مستمر|ملحوظ|كامل|كبير|جيد|دائم|صحيح|مباشر|سريع|واضح|فعال|منتظم|مؤقت|عام|خاص|أفضل|أكبر|أسرع)(?:ة|ا)?(?!\w)
+  note: Flags «بشكل» or «بصورة» before a closed list of manner adjectives. «بصورة» or «بشكل» meaning the visible form of something is not flagged.
+examples:
+- bad: يُحدَّث بشكل تلقائي
+  good: يُحدَّث تلقائيًا
+- bad: يعمل بشكل مستمر في الخلفية
+  good: يعمل باستمرار في الخلفية
+- bad: يرتفع الطلب بصورة ملحوظة
+  good: يرتفع الطلب ارتفاعًا ملحوظًا
+exceptions:
+- «بشكل» و«بصورة» بمعنى الهيئة الحسية («رُسم بشكل دائرة»، «ظهر له بصورة رجل»).
+- «بشكل حسن» و«بصورة خاصة»؛ «بشكل» و«بصورة» مع الصفة جائزتان، لأنهما تبيّنان هيئة الحدث.
+evidence:
+- kind: quran
+  text: وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا
+  source: سورة المزمل 4
+  note:
+    ar: الكيفية في الشاهد بالمفعول المطلق، لا بعبارة «بشكل» مع صفة.
+    en: Manner is expressed with an absolute object, not with «بشكل» plus an adjective.
+- kind: academy
+  text: المشهور في مثل هذا التعبير أن يؤتى بالمفعول المطلق
+  source: معجم الصواب اللغوي، مدخل «بشكل حسن»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/194
+  note:
+    ar: يقرر المعجم أن المفعول المطلق هو المشهور في التعبير عن الكيفية.
+    en: The dictionary says the absolute object is the usual way to express manner.
+- kind: academy
+  text: ولكن أجاز مجمع اللغة المصري استعمال الأسلوب الثاني أيضا لأنه يتضمّن بيانًا لهيئة الحدث أو صاحبه
+  source: معجم الصواب اللغوي، مدخل «بشكل حسن»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/194
+  note:
+    ar: القاعدة تفضيل لا خطأ، لأن الصيغة التي تتركها جائزة.
+    en: The form the rule discourages is accepted, so the rule is a preference.
+- kind: academy
+  text: مَشَى بصورة جيِّدة [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «بصورة جيدة»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/194
+  note:
+    ar: ومعجم الصواب يعد «مشى بصورة جيدة» فصيحة.
+    en: The dictionary rates «مشى بصورة جيدة» as eloquent.
+added: '2026-11-06'

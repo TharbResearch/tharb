@@ -1,0 +1,228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Rule",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "category",
+    "severity",
+    "scope",
+    "statement",
+    "detect",
+    "examples",
+    "added"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(SYN|LEX|AGR|NUM|PUN|REG|MIC|STY|TER|SEM|ORT)-[0-9]{3}$"
+    },
+    "title": {
+      "$ref": "#/$defs/bilingual"
+    },
+    "category": {
+      "enum": [
+        "SYN",
+        "LEX",
+        "AGR",
+        "NUM",
+        "PUN",
+        "REG",
+        "MIC",
+        "STY",
+        "TER",
+        "SEM",
+        "ORT"
+      ]
+    },
+    "severity": {
+      "enum": [
+        "error",
+        "calque",
+        "style"
+      ]
+    },
+    "report": {
+      "enum": [
+        "headline",
+        "style",
+        "house"
+      ],
+      "description": "Where a break is counted. Default: style for style rules, headline for the rest. house: a convention of typography or interfaces, reported apart from the score."
+    },
+    "scope": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "all",
+          "ui",
+          "editorial",
+          "marketing",
+          "spoken",
+          "technical"
+        ]
+      }
+    },
+    "statement": {
+      "$ref": "#/$defs/bilingual"
+    },
+    "rationale": {
+      "$ref": "#/$defs/bilingual"
+    },
+    "detect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "lexical",
+            "pattern",
+            "judgment"
+          ]
+        },
+        "patterns": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "examples": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "bad",
+          "good"
+        ],
+        "properties": {
+          "bad": {
+            "type": "string"
+          },
+          "good": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "exceptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "related": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "added": {
+      "type": "string",
+      "format": "date",
+      "description": "A rule is measured only in texts judged on or after this date."
+    },
+    "evidence": {
+      "$ref": "#/$defs/evidence"
+    },
+    "acceptable_arabic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ar",
+        "en",
+        "evidence"
+      ],
+      "description": "A usage near this rule that is correct Arabic, with its evidence. Nothing is scored against it. Acceptable is not preferred: the rule may still recommend another form.",
+      "properties": {
+        "ar": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "bilingual": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ar",
+        "en"
+      ],
+      "properties": {
+        "ar": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "text",
+          "source",
+          "note"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "quran",
+              "hadith",
+              "dictionary",
+              "grammar",
+              "rhetoric",
+              "verse",
+              "prose",
+              "academy"
+            ]
+          },
+          "text": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "note": {
+            "$ref": "#/$defs/bilingual"
+          }
+        }
+      },
+      "description": "quran: verbatim from data/quran/quran-uthmani.txt. hadith: from the canonical collections. academy: a ruling of a language academy or of معجم الصواب اللغوي."
+    }
+  }
+}

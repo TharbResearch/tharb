@@ -1,0 +1,27 @@
+id: SYN-045
+title:
+  ar: «خلال» قبل مدة معدودة
+  en: «خلال» before a counted length
+category: SYN
+severity: style
+scope: [all]
+statement:
+  ar: للمهلة التي يقع فيها الشيء اكتب «في» قبل المدة المعدودة («يصلك الرمز في 5 دقائق»، «نرد في يوم عمل») لأنها أقرب من «خلال». وتبقى «خلال» بمعنى «أثناء» قبل حدث أو زمن مسمّى («خلال الاجتماع»، «خلال يوم التداول»).
+  en: For the span within which something happens write «في» before a counted length («يصلك الرمز في 5 دقائق», «نرد في يوم عمل»); it is closer than «خلال». «خلال» stays for during, before an event or a named time («خلال الاجتماع», «خلال يوم التداول»).
+rationale:
+  ar: «خلال» في الأصل ما بين الشيئين من فُرَج، و«في» تكفي للظرف. القاعدة تفضيل لأن «خلال» قبل المدة شائعة في الكتابة الحديثة.
+  en: '«خلال» at root is the gaps between things, and «في» is enough for a time span. The rule is a preference: «خلال» before a length is common in modern writing.'
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?خلال\s+(?:\d|[٠-٩]|(?:ساعة|ساعات|ساعتين|دقيقة|دقائق|دقيقتين|يوم|يومين|أيام|أسبوع|أسبوعين|أسابيع|شهر|شهرين|أشهر|شهور)(?!\w)(?!\s+ال)|ال(?:ساعات|أيام|دقائق|أسابيع|أشهر|شهور|سنوات|ساعتين|يومين|أسبوعين|شهرين)\s+(?:ال)?(?:\d|[٠-٩]|ثلاث|أربع|خمس|ست|سبع|ثمان|تسع|عشر|بضع)|(?:بضع|بضعة|عدة|ثلاث|أربع|خمس|ست|سبع|ثمان|تسع|عشر)\S*\s+(?:ساعات|دقائق|أيام|أسابيع|أشهر|شهور))
+  note: Flags «خلال» before a counted length (a number, a bare unit, or a definite unit with its count); never before a unit followed by a definite noun («خلال يوم التداول») or an event.
+examples:
+- bad: يصلك الرمز خلال 5 دقائق
+  good: يصلك الرمز في 5 دقائق
+- bad: نرد على طلبك خلال يومين
+  good: نرد على طلبك في يومين
+exceptions:
+- «خلال» بمعنى أثناء قبل حدث أو زمن مسمّى («خلال الاجتماع»، «خلال النهار»، «خلال الربع الثالث»، «خلال يوم التداول»).
+related: [SYN-012]
+added: '2026-12-18'

@@ -1,0 +1,86 @@
+date: '2027-01-01'
+ar:
+  title: لماذا أسّسنا ذرب؟
+  lede: ذرب معملٌ بحثي غايته أن تكتب الآلة العربية كما يكتبها أهلها.
+  date: 1 يناير 2027
+  chart_caption: نسبة ما يحمل بصمة الكتابة الآلية من المنشورات العربية على الويب
+  chart_marker: إطلاق ChatGPT، نوفمبر 2022
+  sections:
+  - blocks:
+    - quote: «كانت القبيلةُ من العرب إذا نبغ فيها شاعرٌ أتت القبائلُ فهنّأتها، وصنعت الأطعمة… وكانوا لا يهنّئون إلا بغلامٍ يولد، أو شاعرٍ ينبغ فيهم، أو فرسٍ تُنتج.»
+      cite: ابن رشيق القيرواني، «العمدة في محاسن الشعر وآدابه»
+    - p: 'كان البيت الواحد يرفع قبيلةً ويضع أخرى. ظلّ بنو أنف الناقة يغضبون من لقبهم حتى قال فيهم الحطيئة:'
+    - verse:
+      - قومٌ هُمُ الأنفُ والأذنابُ غيرُهمُ
+      - ومَن يُسوّي بأنفِ الناقةِ الذَّنَبا
+    - p: فصار لقبهم مفخرة.
+    - p: 'وهجا جريرٌ بني نُمير ببيتٍ واحد:'
+    - verse:
+      - فغُضَّ الطَّرفَ إنّك من نُميرٍ
+      - فلا كعبًا بلغتَ ولا كِلابا
+    - p: 'فصار النميريّ إذا سُئل عن نسبه قال: من بني عامر.'
+    - p: هكذا كان وزن الكلمة عند العرب. أما اليوم فنكتب «في نهاية اليوم، القرار قرارك» ونحن نقصد «في نهاية المطاف»، ولا ننتبه إلى أننا ترجمنا «at the end of the day» حرفيًا.
+    - p: وهذا ما سمّاه المترجم أحمد الغامدي «العرنجية» في كتابه «العرنجية بلسان عربي هجين». تتبّع الغامدي في كتابه أثر الترجمة في كلامنا، وكيف نستعير من الإنجليزية معنى العبارة أو تركيبها وإن كانت كل كلمة فيها عربية. وقد انتشرت «في نهاية اليوم» وأمثالها في الكتب والمقالات والمنشورات على مدى سنوات. ثم ظهرت نماذج الذكاء الاصطناعي وتعلّمت العربية من هذا المحتوى نفسه، فأخذت عنه عباراته المترجمة. وهذه النماذج تكتب في دقائق ما كان يستغرق كاتبه أيامًا، فزاد المحتوى الذي يحمل هذه العبارات زيادة كبيرة، ومنه تتعلّم النماذج التي تأتي بعدها. فكم من المنشورات التي نقرؤها اليوم كتبتها الآلة؟
+  - band: true
+    blocks:
+    - p: حلّلنا في ذرب نحو 15 ألف منشور بالعربية على الويب بين عامي 2011 و2026 بحثًا عن بصمة الكتابة الآلية.
+    - chart: true
+  - blocks:
+    - danger: ما يقلقنا أن يكبر أبناؤنا وهم يظنون «في نهاية اليوم» من كلام العرب، وأن ينشأ جيل لا يعرف من العربية المكتوبة إلا ما تكتبه له الآلة.
+    - p: 'ولعلّ أمتع ما في كتاب «العرنجية» أن تقرأ فيه عبارةً مثل «هو تحت الدراسة»، ثم ترى بجانبها «under study»، فتتساءل كيف فاتك الشبه بينهما. إلّا أننا وجدنا في بعض توصيات الكتاب تشدّدًا. ففي حاشية الصفحة 147 يقترح الكاتب أن نكتب «أي» بدل «بعبارة أخرى»، ويقول عن «بعبارة أخرى» وأمثالها: «فإذا كتبت بها تفرنجت».'
+    - p: 'ونحن في ذرب نحذر من التشدّد في تخطئة العبارات لمجرّد أنّ لها نظيرًا في الإنجليزية. خذ مثلًا «هل هناك» التي تقابل «Is there…?». فهل يخطئ من يسأل «هل هناك سبيل آخر؟» وقد قال ابن القيّم في «الصواعق المرسلة» قبل قرون: «هل هناك شيء أعماها سوى الجهل والهوى؟»'
+    - p: تسارعت وتيرة تحسّن نماذج الذكاء الاصطناعي في الكتابة بالإنجليزية، لكننا لم نرَ تسارعًا مماثلًا في كتابتها بالعربية. جرّب أن تطلب من أحدها أن يشرح لك بالإنجليزية فكرة تعرفها جيدًا، ثم اطلب منه في محادثة جديدة أن يشرحها بالعربية. سترى الفرق جليًّا. أحيانًا يصعب عليك أن تصدّق أن من كتب النصّين برنامج واحد.
+    - founding: لهذا أسّسنا ذرب، معملًا بحثيًا غايتنا فيه أن تكتب الآلة العربية كما يكتبها أهلها.
+    - p: إنَّ هدفنا في ذرب أن نرفع جودة الكتابة العربية بتوفير أدوات لقياسها ومعاونة الكتّاب ومطوّري نماذج الذكاء الاصطناعي على معرفة ما يلزم تحسينه. بدأنا بدليل ذرب لسلامة الكتابة العربية ووثّقنا فيه {rules}، أوردنا شواهد وأدلّة على {with_evidence} منها من كلام العرب وكتب اللغة وقرارات المجامع اللغوية. وفيه أيضًا اختيارات تحريرية تخصّ الترقيم ونصوص الواجهات. ثم اختبرنا {models} في 120 مهمة، نصفها كتابة ونصفها ترجمة من الإنجليزية إلى العربية، لنقيس مخالفات كل نموذج للدليل.
+en:
+  title: Why we founded Tharb
+  lede: 'Tharb is a research lab with one aim: that machines write Arabic the way its own people do.'
+  date: 1 January 2027
+  chart_caption: Share of Arabic posts on the web showing signs of machine writing
+  chart_marker: ChatGPT launch, November 2022
+  sections:
+  - blocks:
+    - quote: “When a poet rose in an Arab tribe, the other tribes came to congratulate it, and feasts were made… They gave congratulations only for a boy born, a poet rising among them, or a mare foaling.”
+      cite: Ibn Rashiq al-Qayrawani, al-ʿUmda
+    - p: A single line of verse could raise one tribe and bring down another. The Banu Anf al-Naqa, “the sons of the camel’s nose”, resented their name until al-Hutayʾa said of them that they are the nose and others are the tail, and who would hold a camel’s tail equal to its nose?
+    - verse:
+      - قومٌ هُمُ الأنفُ والأذنابُ غيرُهمُ
+      - ومَن يُسوّي بأنفِ الناقةِ الذَّنَبا
+    - p: The name became their pride.
+    - p: 'Jarir mocked the Banu Numayr in one line: lower your eyes, for you are of Numayr, and you have reached neither Kaʿb nor Kilab.'
+    - verse:
+      - فغُضَّ الطَّرفَ إنّك من نُميرٍ
+      - فلا كعبًا بلغتَ ولا كِلابا
+    - p: 'After that, a man of Numayr who was asked about his lineage would answer: of Banu ʿAmir.'
+    - p: That is how much a word weighed among the Arabs. Today we write «في نهاية اليوم، القرار قرارك» when we mean «في نهاية المطاف», “in the end”, and do not notice that we have translated “at the end of the day” word for word.
+    - p: The translator Ahmad al-Ghamdi named this «العرنجية» in his book «العرنجية بلسان عربي هجين». He traces what translation has done to our speech, and how we borrow the meaning of an English phrase, or its structure, while every word in it is Arabic. Over the years «في نهاية اليوم» and phrases like it spread through books, articles and posts. Then AI models appeared and learned their Arabic from that same content, translated phrases included. These models write in minutes what used to take a writer days, so the content that carries these phrases has grown enormously, and the models that come next learn from it. So how many of the posts we read today were written by a machine?
+  - band: true
+    blocks:
+    - p: At Tharb we analysed about 15,000 posts written in Arabic and published online between 2011 and 2026 for signs of machine writing.
+    - chart: true
+  - blocks:
+    - danger: What worries us is that our children will grow up believing «في نهاية اليوم» to be the Arabs’ own phrase, and that a generation will know no written Arabic but what the machine writes for it.
+    - p: 'One of the pleasures of reading «العرنجية» is coming across a familiar phrase like «هو تحت الدراسة», seeing “under study” beside it and wondering how you missed the resemblance. We did, however, find some of the book’s recommendations too strict. In a footnote on page 147, the author suggests writing «أي» (that is) instead of «بعبارة أخرى» (in other words). Of this phrase and others like it, he writes, “If you use them in your writing, you’ve gone European.”'
+    - p: 'At Tharb, we’re wary of calling an Arabic expression a mistake just because it has an English equivalent. Take «هل هناك», the Arabic counterpart of “Is there…?” Is it wrong to ask «هل هناك سبيل آخر؟» (Is there another way?) Centuries ago, Ibn al-Qayyim asked in «الصواعق المرسلة»: «هل هناك شيء أعماها سوى الجهل والهوى؟» (Has anything blinded her other than ignorance and desire?)'
+    - p: AI models are getting better at writing in English at an ever faster rate. We haven’t seen the same acceleration in Arabic. Ask a model to explain an idea you know well in English. Then start a new chat and ask it to explain the same idea in Arabic. You’ll see the difference. Sometimes it’s hard to believe the same program wrote both texts.
+    - founding: That is why we founded Tharb, a research lab whose aim is that machines write Arabic the way its own people do.
+    - p: At Tharb, our goal is to improve Arabic writing by giving writers and AI developers the tools to assess its quality and see what needs improvement. We began with the Tharb Guide to Writing Arabic. It sets out {rules}. For {with_evidence} of them, we cite examples and evidence from Arab usage, language reference works and the rulings of Arabic language academies. The guide also includes editorial choices about punctuation and interface text.
+    - p: We then tested {models} on 120 tasks, half of them writing tasks and the other half translations from English into Arabic, to measure how often each model broke the rules in the guide.
+chart:
+- - 2019
+  - 0
+- - 2020
+  - 0
+- - 2021
+  - 0
+- - 2022
+  - 0
+- - 2023
+  - 0
+- - 2024
+  - 1.5
+- - 2025
+  - 2.7
+- - 2026
+  - 19.2
+marker_after: 2022

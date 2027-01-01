@@ -1,0 +1,30 @@
+id: LEX-015
+title:
+  ar: «وأضاف قائلًا»
+  en: «وأضاف قائلًا» (he added, saying)
+category: LEX
+severity: style
+scope: [all]
+statement:
+  ar: قل «وقال» أو «ثم قال» أو «وزاد»، لا «وأضاف قائلًا» و«وتابع قائلًا». الإضافة قول، و«قائلًا» تكرار له.
+  en: Write «وقال», «ثم قال» or «وزاد», not «وأضاف قائلًا» or «وتابع قائلًا»; adding is already saying, so «قائلًا» repeats it.
+rationale:
+  ar: القالب منقول عن لغة الوكالات الإنجليزية «he added, saying».
+  en: The frame comes from English wire copy, he added, saying.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?(?:أضاف|أضافت|يضيف|تضيف|تابع|تابعت|استطرد|استطردت)\s+(?:\S+\s+){0,3}?قائل(?:ا|ة|ين)(?!\w)
+examples:
+- bad: وأضاف قائلًا إن الأسعار ستنخفض
+  good: وزاد أن الأسعار ستنخفض
+- bad: وتابع المتحدث قائلًا إن الفرع الجديد سيفتتح قريبًا
+  good: ثم قال المتحدث إن الفرع الجديد سيفتتح قريبًا
+evidence:
+- kind: quran
+  text: وَنَادَىٰ نُوحٌ رَّبَّهُۥ فَقَالَ
+  source: سورة هود 45
+  note:
+    ar: عطف الشاهد القول بالفاء بعد فعل النداء دون «قائلًا».
+    en: The speech follows the verb of calling with «فقال», not «قائلًا».
+added: '2026-11-06'

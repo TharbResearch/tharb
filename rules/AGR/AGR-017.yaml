@@ -1,0 +1,45 @@
+id: AGR-017
+title:
+  ar: الفاعل المثنى بالعطف
+  en: Two coordinated subjects
+category: AGR
+severity: style
+scope: [all]
+statement:
+  ar: الاسمان المعطوفان يعود إليهما ضمير المثنى («الزوج والزوجة اتفقا»، «الشريكان وقّعا»)، لا ضمير الجمع إلا إذا أردت جماعتين.
+  en: Two coordinated nouns take a dual verb and pronoun («الزوج والزوجة اتفقا», «الشريكان وقّعا»); the plural is right only when two groups are meant.
+rationale:
+  ar: تنتقل إلى الفصحى عادةُ العامية في ترك المثنى في الأفعال والضمائر.
+  en: The dialects have no dual in verbs and pronouns, and the habit carries into fusha.
+detect:
+  kind: judgment
+examples:
+- bad: الزوج والزوجة اتفقوا على الموعد
+  good: الزوج والزوجة اتفقا على الموعد
+- bad: الشريكان وقّعوا العقد
+  good: الشريكان وقّعا العقد
+exceptions:
+- 'الجماعتان (﴿هَٰذَانِ خَصْمَانِ ٱخْتَصَمُوا۟﴾ [الحج: 19]).'
+- «محمد وعليّ حضروا» فصيحة عند معجم الصواب.
+evidence:
+- kind: quran
+  text: قَالَا رَبَّنَا ظَلَمْنَآ أَنفُسَنَا
+  source: سورة الأعراف 23
+  note:
+    ar: عاد ضمير المثنى على اثنين في «قالا».
+    en: A dual verb refers to two persons in «قالا».
+- kind: dictionary
+  text: مُحَمَّدٌ وعليّ حضرا [فصيحة]-مُحَمَّدٌ وعليّ حضروا [فصيحة]
+  source: 'معجم الصواب اللغوي، مدخل 380: تغليب الجمع على المثنى'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/901
+  note:
+    ar: ومعجم الصواب يعد «محمد وعليّ حضروا» فصيحة كما يعد «حضرا».
+    en: The dictionary rates «محمد وعليّ حضروا» as eloquent alongside «حضرا».
+- kind: grammar
+  text: الأصل المطابقة، ولكن معاملة المثنى معاملة الجمع قد وردت لها أمثلة كثيرة في كلام الفصحاء
+  source: 'معجم الصواب اللغوي، مدخل 380: تغليب الجمع على المثنى'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/901
+  note:
+    ar: ويقول المعجم إن الأصل المطابقة، لكن معاملة المثنى معاملة الجمع وردت كثيرًا في كلام الفصحاء.
+    en: The dictionary says agreement is the norm, yet treating the dual as a plural is widely attested in eloquent speech.
+added: '2026-11-06'

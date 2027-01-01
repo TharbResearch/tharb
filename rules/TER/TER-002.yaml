@@ -1,0 +1,31 @@
+id: TER-002
+title:
+  ar: «الإرشادات» لا «التعليمات» للخطوات
+  en: «الإرشادات» for steps the user follows
+category: TER
+severity: calque
+scope: [ui, technical]
+statement:
+  ar: سمِّ الخطوات التي يتبعها المستخدم «الإرشادات» أو «التوجيهات»، لا «التعليمات».
+  en: Call steps the user follows «الإرشادات» or «التوجيهات», not «التعليمات».
+rationale:
+  ar: «التعليمات» توحي بالأوامر، و«الإرشادات» أدق وألطف في الواجهة.
+  en: «التعليمات» sounds like orders; «الإرشادات» is more precise and gentler.
+detect:
+  kind: judgment
+examples:
+- bad: اتبع التعليمات التالية
+  good: اتبع الإرشادات التالية
+- bad: تعليمات الاستخدام
+  good: إرشادات الاستخدام
+exceptions:
+- «التعليمات» في السياق التقني بمعنى أوامر الآلة («تعليمات المعالج»).
+evidence:
+- kind: dictionary
+  text: وإِرشاد الضال أَي هدايته الطريقَ وتعريفه
+  source: لسان العرب، مادة رشد
+  url: https://www.maajim.com/dictionary/%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF
+  note:
+    ar: يجعل المعجم «الإرشاد» هداية الطريق وتعريفه.
+    en: The lexicon makes إرشاد showing someone the way and identifying it.
+added: '2026-11-06'

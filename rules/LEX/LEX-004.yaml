@@ -1,0 +1,59 @@
+id: LEX-004
+title:
+  ar: الاستعارات الإنجليزية المنقولة
+  en: English metaphors carried over word for word
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب بلفظ عربي معنى الصورة الإنجليزية التي نُقلت كلمةً كلمة («يسلط الضوء»، «أرضية مشتركة»، «كسر الجليد»، «خارج الصندوق»، «المربع الأول»، «الضوء الأخضر»، «عنق الزجاجة»). والمحكّ أن قارئًا لا يعرف الإنجليزية لا يفهم الصورة إلا إذا ترجمها.
+  en: 'When a phrase is an English image carried over word for word (a light shed, common ground, ice broken, a box, square one, a green light, a bottleneck), write in Arabic words the thing it means. The test: a reader who knows no English cannot understand the image without translating it.'
+rationale:
+  ar: هذه الاستعارات التي لا أصل لها في العربية أوضح علامات النص المترجم.
+  en: These metaphors have no Arabic origin and are the clearest marks of translated text.
+detect:
+  kind: lexical
+  patterns:
+  - '[يت]سل?ط\s+(?:\S+\s+){0,3}الضوء'
+  - أرضية\s+مشتركة
+  - الدائرة\s+الداخلية
+  - الحلقة\s+الضيقة
+  - (?<!\w)[وف]?(?:يقتل|تقتل|نقتل|قتل|لقتل)\s+الوقت
+  - دموع\s+التماسيح
+  - (?<!\w)(?:صنعت|صنع|صنعتم|صنعتي)\s+يومي
+  - (?<!\w)[وفل]?(?:كسر|كسرنا|يكسر|تكسر|نكسر)\s+الجليد
+  - (?<!\w)[وف]?(?:يصنع|تصنع|نصنع|صنع|صنعت|يحدث|تحدث|أحدث|أحدثت|نحدث|ستحدث|سيحدث|ستصنع|سيصنع)\s+(?:\S+\s+){0,3}?فرقا(?!\w)
+  - (?:المربع|مربع)\s+(?:الأول|صفر|رقم\s+واحد)(?!\w)
+  - خارج\s+الصندوق
+  - الضوء\s+الأخضر
+  - عاصفة\s+من\s+التصفيق
+  - البرج\s+العاجي
+  - عنق\s+الزجاجة
+  note: Flags the English images listed. «بكل معنى الكلمة» is LEX-030's; set phrases of speech are LEX-055's and verbs paired by English usage are LEX-054's.
+examples:
+- bad: يسلط التقرير الضوء على المبيعات
+  good: يُبيّن التقرير المبيعات
+- bad: نبحث عن أرضية مشتركة
+  good: نبحث عن قدر مشترك
+- bad: الدائرة الداخلية للمدير
+  good: المقرّبون من المدير
+- bad: يقتل الوقت بالألعاب
+  good: يقضي وقت فراغه بالألعاب
+- bad: يذرف دموع التماسيح
+  good: يتباكى
+- bad: رسالتك صنعت يومي
+  good: أسعدتني رسالتك
+- bad: بدأنا الاجتماع بسؤال لكسر الجليد
+  good: بدأنا الاجتماع بسؤال يؤنس الحاضرين
+- bad: سيصنع هذا الكتاب فرقًا في حياتك
+  good: سيكون لهذا الكتاب أثر بالغ في حياتك
+- bad: عدنا إلى المربع الأول
+  good: عدنا من حيث بدأنا
+- bad: فكّر خارج الصندوق
+  good: فكّر تفكيرًا غير مألوف
+- bad: أعطت الإدارة الضوء الأخضر للمشروع
+  good: أذنت الإدارة في المشروع
+- bad: هذا الطريق عنق الزجاجة في المدينة
+  good: هذا الطريق أضيق منافذ المدينة
+related: [LEX-054, LEX-055, LEX-005]
+added: '2026-11-06'

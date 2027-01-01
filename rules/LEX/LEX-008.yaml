@@ -1,0 +1,49 @@
+id: LEX-008
+title:
+  ar: روابط الكلام المترجمة
+  en: Calqued connectors
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: استعمل روابط العربية («وفي المقابل»، «كذلك»، «في هذا الشأن»، «ومن ثمّ»، «حتى»، «مع أن... فإن») بدل الروابط المنقولة («من ناحية أخرى»، «في هذا الإطار»، «نتيجة لذلك»، «بالرغم من... إلا أن»).
+  en: Use Arabic connectors («وفي المقابل», «كذلك», «في هذا الشأن», «ومن ثمّ», «حتى», «مع أن... فإن») instead of calqued ones («من ناحية أخرى», «في هذا الإطار», «نتيجة لذلك», «بالرغم من... إلا أن»).
+rationale:
+  ar: هذه الروابط ترجمة لـ «on the other hand» و«in this framework» و«as a result» و«although ... however».
+  en: They translate on the other hand, in this framework, as a result, and although ... however.
+detect:
+  kind: pattern
+  patterns:
+  - (?:^|[.،؛:]\s*)و?من\s+ناحية\s+أخرى
+  - في\s+هذا\s+الإطار
+  - نتيجة\s+لذلك
+  - (?:بالرغم|على\s+الرغم)\s+من[^.؟!\n]*إلا\s+أن
+  note: «بالرغم من» alone is fine; only its pairing with «إلا أن» is flagged. «من ناحية أخرى» is flagged only at the start of a clause, so «جاء من ناحية أخرى» (from another side) is not.
+examples:
+- bad: من ناحية أخرى، يجب الانتباه للتكاليف
+  good: وفي المقابل، تجب مراعاة التكاليف
+- bad: في هذا الإطار، أصدرت الوزارة قرارًا
+  good: وفي هذا الشأن أصدرت الوزارة قرارًا
+- bad: نتيجة لذلك، ارتفعت المبيعات
+  good: فارتفعت المبيعات
+- bad: بالرغم من انتهاء الفترة التجريبية إلا أنه يمكنك التصدير
+  good: ومع أن مدة التجربة انتهت، فإنك تستطيع التصدير
+exceptions:
+- «في هذا الصدد» بمعنى في هذا الأمر المقصود.
+- «بالإضافة إلى ذلك» بمعنى الزيادة و«لدرجة أن»؛ عدّ معجم الصواب الأولى فصيحة والثانية مقبولة.
+evidence:
+- kind: academy
+  text: مع أنه سيئ الصوت فإنَّه يُغَنِّي [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «مع أنه ... إلا أنه»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/702
+  note:
+    ar: الفصيح في جواب «مع أنّ» الفاء مع «إنّ»، لا «إلا أنّ».
+    en: The eloquent answer to «مع أنّ» is «فإنّ», not «إلا أنّ».
+- kind: academy
+  text: بالرَّغم من خطورة الموقف فإنه ما زال من الممكن تجنب الحرب [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «رغم .. إلا أنه .»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/413
+  note:
+    ar: يصحح المعجم «رغم... إلا أنه» إلى «بالرغم من... فإنه».
+    en: The dictionary corrects «رغم... إلا أنه» to «بالرغم من... فإنه».
+added: '2026-11-06'

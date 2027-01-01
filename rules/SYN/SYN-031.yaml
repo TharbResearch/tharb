@@ -1,0 +1,30 @@
+id: SYN-031
+title:
+  ar: «هكذا» صفةً للاسم
+  en: «هكذا» as a demonstrative adjective
+category: SYN
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب «في ظروف كهذه» و«بقرار كهذا»، لا «في هكذا ظروف» و«بهكذا قرار».
+  en: Write «في ظروف كهذه» and «بقرار كهذا», not «في هكذا ظروف» or «بهكذا قرار».
+rationale:
+  ar: «هكذا» تصف الحال والطريقة. أما تقديمها على الاسم نعتًا له فنقل لـ «such» الإنجليزية.
+  en: «هكذا» describes manner and never precedes a noun as its qualifier; that use copies English such.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)(?:في|ب)\s*هكذا\s+[ء-ي]{3,}
+examples:
+- bad: لا يُتخذ القرار في هكذا ظروف
+  good: لا يُتخذ القرار في ظروف كهذه
+- bad: لا نقبل بهكذا قرار
+  good: لا نقبل بقرار كهذا
+evidence:
+- kind: verse
+  text: ما سمعنا من قبل ندبا كهذا
+  source: بلد في مجاهل الأبعاد
+  note:
+    ar: ينعت الشاعر «ندبا» بـ«كهذا»، فيتأخر النعت عن الاسم.
+    en: 'The poet qualifies his noun with «كهذا» placed after it: «ندبا كهذا».'
+added: '2026-11-06'

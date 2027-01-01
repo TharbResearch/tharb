@@ -1,0 +1,31 @@
+id: PUN-004
+title:
+  ar: واو العطف متصلة
+  en: The conjunction «و» attached
+category: PUN
+severity: error
+scope: [all]
+statement:
+  ar: تتصل واو العطف بالكلمة التي بعدها دون فراغ.
+  en: The conjunction «و» attaches to the following word with no space.
+rationale:
+  ar: الواو حرف واحد لا يُكتب منفصلًا، وفصلها أثر من «and» الإنجليزية.
+  en: «و» is a one-letter prefix; writing it apart copies the English word "and".
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)و\s+[ء-ي]
+examples:
+- bad: الملفات و المجلدات
+  good: الملفات والمجلدات
+- bad: العلم و المعرفة و العمل
+  good: العلم والمعرفة والعمل
+evidence:
+- kind: grammar
+  text: 'ومما لا يصح الوقف عليه: ١- الحرف المفرد أي: المكون من حرف واحد'
+  source: عبد العليم إبراهيم، «الإملاء والترقيم في الكتابة العربية»
+  url: https://usul.ai/t/alimlaa-waltrqym-fy-alktabh-alarbyh/83
+  note:
+    ar: الحرف المفرد يوصل بما بعده في الكتابة، ومثّل له بفاء العطف، والواو مثلها.
+    en: A one-letter particle is joined to the next word; the book gives the conjunction «ف» as an example, and «و» is the same case.
+added: '2026-11-06'

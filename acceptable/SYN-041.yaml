@@ -1,0 +1,37 @@
+id: SYN-041
+title:
+  ar: «كان» و«ليس» على خبر واحد
+  en: «كان» and «ليس» on one predicate
+ar: اجتماع «كان» و«ليس» على خبر واحد لنفي الماضي («إن كان ليس لها ذنب»، «كانت ليست تختلف») تركيب عربي أصيل في الشعر القديم والنثر.
+en: «كان» and «ليس» sharing one predicate to negate the past («إن كان ليس لها ذنب») is classical Arabic, in old verse and prose.
+evidence:
+- kind: prose
+  text: وإن كان ليس بالبين فيه جدا
+  source: كتاب الأم (الشافعي)
+  note:
+    ar: الشافعي يقول «وإن كان ليس بالبين فيه جدا»، فـ«كان» و«ليس» على خبر واحد لنفي الماضي.
+    en: 'Al-Shafi''i writes «وإن كان ليس بالبين فيه جدا»: «كان» and «ليس» share one predicate to negate the past.'
+- kind: prose
+  text: فلما كانت ليست تختلف كل الاختلاف
+  source: بداية المجتهد (ابن رشد)، كتاب البيوع
+  note:
+    ar: 'ابن رشد يقول «فلما كانت ليست تختلف كل الاختلاف»: «كان» و«ليس» على خبر واحد.'
+    en: Ibn Rushd writes «فلما كانت ليست تختلف كل الاختلاف», with «كانت» and «ليست» over one predicate.
+- kind: verse
+  text: إلا على من كان ليس بعابد
+  source: النونية (ابن القيم)
+  note:
+    ar: 'ابن القيم في النونية: «كان ليس بعابد»، فعلان ناقصان يجتمعان على نفي واحد.'
+    en: In Ibn al-Qayyim's Nooniyya, «كان ليس بعابد» joins two defective verbs, «كان» and «ليس», in one past negation.
+- kind: verse
+  text: ولا ذنب لي إن كان ليس لها ذنب
+  source: شعر قديم، مطلع القصيدة «فيا بعل ليلى كيف سلمها»
+  note:
+    ar: 'بيت قديم: «إن كان ليس لها ذنب» شرط ينفي ماضي الذنب بفعلين ناقصين وخبر واحد.'
+    en: In an old verse, the condition «إن كان ليس لها ذنب» denies a past guilt with «كان» and «ليس» over one predicate.
+- kind: verse
+  text: إلى أهله إن كان ليس بآيب
+  source: بيت ينقله الطبري في تاريخه
+  note:
+    ar: 'بيت ينقله الطبري: «إن كان ليس بآيب» (أي لم يكن عائدًا)، و«كان» و«ليس» على خبر واحد.'
+    en: 'Al-Tabari transmits the verse «إن كان ليس بآيب» (that is: he was not one to return), with «كان» and «ليس» over one predicate.'

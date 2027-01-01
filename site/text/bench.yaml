@@ -1,0 +1,62 @@
+ar:
+  title: ترتيب النماذج
+  unit: عدد المخالفات في كل مئة كلمة. الأقل أفضل.
+  task: المهمة
+  all: الكل
+  write: الكتابة
+  translate: الترجمة
+  csv: تنزيل CSV
+  model: النموذج
+  rate: المخالفات في كل مئة كلمة
+  range: المدى المرجّح
+  range_short: المدى
+  to: إلى
+  clean: نصوص بلا مخالفة
+  clean_short: بلا مخالفة
+  range_note: يقع معدل النموذج داخل المدى المرجّح بثقة 95%. إذا تداخل مدى نموذجين فقد يكون الفرق بينهما مصادفة.
+  best: أفضل النماذج في كل مهمة
+  best_note: النماذج الخمسة الأولى في كل مهمة.
+  write_note: نصوص كُتبت من وصف عربي. الأقل أفضل.
+  translate_note: نصوص تُرجمت من الإنجليزية. الأقل أفضل.
+  clean_note: نسبة النصوص الخالية من المخالفات. الأعلى أفضل.
+  behind: توزيع المخالفات
+  behind_note: مخالفات كل نموذج في كل مئة كلمة، موزّعة على أبواب الدليل. تشمل هذه الأعداد قواعد الأسلوب والاختيار، وهي لا تدخل في الترتيب.
+  method: منهج القياس
+  judge: المحكّم نموذج من Google، وفي القائمة نماذج أخرى من الشركة نفسها.
+  groups:
+    - [التراكيب, SYN]
+    - [العبارات والمصطلحات, LEX TER]
+    - [النحو والإملاء والترقيم, AGR NUM ORT PUN]
+    - [الأسلوب ومستوى الكلام, STY REG MIC]
+    - [المعنى, SEM]
+en:
+  title: Model ranking
+  unit: Rule breaks per 100 words. Lower is better.
+  task: Task
+  all: Overall
+  write: Writing
+  translate: Translation
+  csv: Download CSV
+  model: Model
+  rate: Breaks per 100 words
+  range: Likely range
+  range_short: Range
+  to: to
+  clean: Texts with no breaks
+  clean_short: No breaks
+  range_note: A model's rate falls inside its likely range with 95% confidence. Where two ranges overlap, the difference may be chance.
+  best: Top models by task
+  best_note: The top five models in each task.
+  write_note: Texts written from an Arabic brief. Lower is better.
+  translate_note: Texts translated from English. Lower is better.
+  clean_note: Share of texts with no breaks. Higher is better.
+  behind: Breaks by category
+  behind_note: Each model's breaks per 100 words, by part of the guide. This includes style and house rules, which the ranking leaves out.
+  method: Methodology
+  judge: The judge is a Google model, and other models from the same company are on the list.
+  groups:
+    - [Sentence structure, SYN]
+    - [Phrases and terms, LEX TER]
+    - ["Grammar, spelling and punctuation", AGR NUM ORT PUN]
+    - [Style and register, STY REG MIC]
+    - [Meaning, SEM]

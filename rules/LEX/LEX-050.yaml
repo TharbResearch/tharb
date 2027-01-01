@@ -1,0 +1,31 @@
+id: LEX-050
+title:
+  ar: «اعتنق الإسلام»
+  en: «اعتنق الإسلام» for became Muslim
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب «أسلم»، و«دخل في الإسلام».
+  en: Write «أسلم» or «دخل في الإسلام».
+rationale:
+  ar: '«اعتنق الإسلام» نقل لـ «embraced Islam»، والفعل العربي «أسلم» أوجز، وفي التنزيل ﴿يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًا﴾ [النصر: 2].'
+  en: «اعتنق الإسلام» copies «embraced Islam»; the Arabic verb «أسلم» is shorter, and the Qur'an says ﴿يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًا﴾ [Qur'an 110:2].
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?(?:اعتنق|اعتنقت|اعتنقوا|يعتنق|تعتنق|يعتنقون)\s+(?:ال)?إسلام(?!\w)
+  note: Flags a form of «اعتنق» with «الإسلام».
+examples:
+- bad: اعتنق الإسلام في شبابه
+  good: أسلم في شبابه
+- bad: يعتنق الإسلام كل عام آلاف
+  good: يُسلم كل عام آلاف
+evidence:
+- kind: hadith
+  text: قد أفلح من أسلم ورزق كفافا وقنعه الله بما آتاه
+  source: صحيح مسلم/كتاب الزكاة
+  note:
+    ar: يدخل «أسلم» في الحديث لمن دخل الإسلام.
+    en: The hadith uses أسلم for entering Islam.
+added: '2026-11-19'

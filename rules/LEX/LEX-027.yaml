@@ -1,0 +1,34 @@
+id: LEX-027
+title:
+  ar: «تحت انطباع» و«يعطي انطباعًا بأن»
+  en: «تحت انطباع» and «يعطي انطباعًا بأن»
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: قل «ظننتُ» و«يوهم»، لا «كنت تحت انطباع أن» ولا «يعطي انطباعًا بأن».
+  en: Write «ظننتُ» and «يوهم», not «كنت تحت انطباع أن» or «يعطي انطباعًا بأن».
+rationale:
+  ar: العبارتان نقل لـ «under the impression» و«give the impression»، والعربية تعبّر بأفعال الظن والإيهام.
+  en: Both copy «under the impression» and «give the impression»; Arabic uses verbs of supposing and misleading.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)تحت\s+انطباع(?!\w)
+  - (?<!\w)(?:يعطي|تعطي|أعطى|أعطت|يترك|تترك|ترك|تركت)\s+(?:\S+\s+)?انطباعا\s+ب(?:أن|ان)(?!\w)
+  note: Flags «تحت انطباع», and a verb of giving or leaving with «انطباعًا بأن»; the noun «انطباع» alone is not flagged.
+examples:
+- bad: كنت تحت انطباع أن الشحن مجاني
+  good: كنت أظن الشحن مجانيًا
+- bad: يعطي التصميم انطباعًا بأن الموقع قديم
+  good: يوهم التصميم أن الموقع قديم
+exceptions:
+- «انطباع» اسمًا للأثر في النفس («انطباعي عن الرحلة حسن»).
+evidence:
+- kind: hadith
+  text: فنظر إليه النبي ﷺ، فظننت أن له بها حاجة
+  source: صحيح البخاري/كتاب المغازي
+  note:
+    ar: 'عائشة تقول في حديث البخاري: «فظننت أن له بها حاجة». العربية تعبر عن الانطباع بفعل الظن.'
+    en: 'In al-Bukhari Aisha says «فظننت أن له بها حاجة»: Arabic expresses an impression with the verb ظنّ.'
+added: '2026-11-19'

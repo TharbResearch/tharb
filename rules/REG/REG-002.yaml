@@ -1,0 +1,35 @@
+id: REG-002
+title:
+  ar: مخاطبة واحدة في النص
+  en: One form of address per text
+category: REG
+severity: style
+scope: [ui, marketing, editorial]
+statement:
+  ar: 'يخاطب النص قارئه بصيغة واحدة من أوله إلى آخره: المفرد («أنت») أو الجمع («أنتم») أو الغائب («المستخدم»). لا تنتقل بينها انتقالًا عاريًا بلا قصد. والالتفات لغرض بلاغي خارج الحكم.'
+  en: A text addresses its reader in one form from start to end, the singular («أنت»), the plural («أنتم») or the third person («المستخدم»), and does not drift between them by accident; a deliberate switch for effect (الالتفات) is fine.
+rationale:
+  ar: التنقل بين المخاطبات يُشكل على القارئ فلا يدري أهو المقصود بالكلام. هذا التنقل علامة أيضًا على نص جُمع من قطع كُتبت متفرقة.
+  en: Switching leaves readers unsure whether they are the one addressed, and shows the text was assembled from pieces written apart.
+detect:
+  kind: judgment
+examples:
+- bad: يمكن للمستخدم تعديل ملفه الشخصي، واضغط على زر التعديل لتغيير صورتك.
+  good: يمكنك تعديل ملفك الشخصي، واضغط على زر التعديل لتغيير صورتك.
+- bad: سجّل دخولك لمتابعة طلبك، ونرجو منكم الانتظار حتى تصلكم الرسالة.
+  good: سجّل دخولك لمتابعة طلبك، وانتظر حتى تصلك الرسالة.
+- bad: أهلًا بك في المتجر، ونتمنى أن تجدوا ما تبحثون عنه.
+  good: أهلًا بك في المتجر. نرجو أن تجد ما تبحث عنه.
+exceptions:
+- تغيّر المخاطَب فعلًا، كأن يأتي سطر للمشرفين بعد سطر للأعضاء.
+- صيغة الغائب في الشروط والنصوص القانونية حين تُعرَّف الأطراف بأسمائها.
+related: [REG-001]
+evidence:
+- kind: rhetoric
+  text: وأما الخروج من ضمير الغائب إلى ضمير المتكلم المعظم نفسه فهو من باب الالتفات
+  source: تفسير البحر المحيط (أبي حيان)، سورة فاطر
+  url: https://ar.wikisource.org/wiki/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A3%D8%A8%D9%8A_%D8%AD%D9%8A%D8%A7%D9%86_%D8%A7%D9%84%D8%BA%D8%B1%D9%86%D8%A7%D8%B7%D9%8A/%D8%B3%D9%88%D8%B1%D8%A9_%D9%81%D8%A7%D8%B7%D8%B1
+  note:
+    ar: يسمي أبو حيان الخروج من ضمير إلى ضمير باب «الالتفات». فالانتقال بين الصيغ صنعة قصدية لا انزلاق.
+    en: Abu Hayyan names a deliberate switch of pronoun «الالتفات», a rhetorical figure rather than a slip.
+added: '2026-11-17'

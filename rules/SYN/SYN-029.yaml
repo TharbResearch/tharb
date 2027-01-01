@@ -1,0 +1,36 @@
+id: SYN-029
+title:
+  ar: العطف بواو واحدة قبل آخر المعطوفات
+  en: One «و» before the last item of a list
+category: SYN
+severity: style
+scope: [all]
+statement:
+  ar: كرّر الواو قبل كل معطوف («يدعم النظام الملفات النصية والجداول والصور») بدل واو واحدة قبل الأخير مع فواصل بين الباقي.
+  en: Repeat «و» before every item in a list («يدعم النظام الملفات النصية والجداول والصور»); do not use commas and a single «و» before the last item.
+rationale:
+  ar: الفواصل مع واو أخيرة طريقة الإنجليزية في سرد المعطوفات، والعربية تعطف كل اسم على ما قبله.
+  en: Commas with a final and is how English lists items; Arabic links each item to the one before.
+detect:
+  kind: judgment
+  note: Interface lists and tables may use separators; this rule is for running sentences.
+examples:
+- bad: يدعم النظام الملفات النصية، الجداول، الصور والفيديو
+  good: يدعم النظام الملفات النصية والجداول والصور والفيديو
+- bad: نخدم الرياض، جدة، الدمام والخبر
+  good: نخدم الرياض وجدة والدمام والخبر
+evidence:
+- kind: academy
+  text: أمّا حذف حرف العطف من جميع المعطوفات المتعدّدة وإبقاؤه مع المعطوف الأخير وحده فغير جائز، وهو أسلوب مستحدث
+  source: معجم الصواب اللغوي، مدخل «استعمال واو العطف مع المعطوف الأخير وحده»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/864
+  note:
+    ar: يمنع الواو مع الأخير وحده ويعدّه أسلوبًا مستحدثًا.
+    en: Forbids a lone «و» before the last item and calls it a modern style.
+- kind: quran
+  text: وَٱلْمَلَٰٓئِكَةِ وَٱلْكِتَٰبِ وَٱلنَّبِيِّـۧنَ
+  source: سورة البقرة 177
+  note:
+    ar: التنزيل يكرر الواو قبل كل معطوف.
+    en: The Quran repeats «و» before every item.
+added: '2026-11-06'

@@ -1,0 +1,34 @@
+id: SYN-020
+title:
+  ar: رابط مقحم في الجملة الاسمية
+  en: A copula inserted into a nominal sentence
+category: SYN
+severity: calque
+scope: [all]
+statement:
+  ar: الجملة الاسمية في الحاضر لا تحتاج إلى رابط بين المبتدأ والخبر. اكتب «الخيار مجاني» لا «الخيار يكون مجانيًا» ولا «الخيار هو مجاني».
+  en: A present-tense nominal sentence needs no link between subject and predicate; write «الخيار مجاني», not «الخيار يكون مجانيًا» or «الخيار هو مجاني».
+rationale:
+  ar: «يكون» و«هو» هنا ترجمة لـ «is»، والعربية تُسند الخبر إلى المبتدأ بلا فعل.
+  en: «يكون» and «هو» here translate is; Arabic predicates without a verb.
+detect:
+  kind: judgment
+  note: «يكون» is correct for the future, for habit, and after particles («حين يكون»، «يجب أن يكون»), and «هو» as a separating pronoun before a definite predicate; only the bare present copula is flagged.
+examples:
+- bad: محمد يكون مهندسًا في الشركة
+  good: محمد مهندس في الشركة
+- bad: هذا الخيار هو مجاني
+  good: هذا الخيار مجاني
+- bad: الكتاب هو جميل جدًا
+  good: الكتاب جميل جدًا
+exceptions:
+- «يكون» للاستقبال أو العادة أو بعد الأدوات («حين يكون الخادم مشغولًا»، «يجب أن يكون الرمز صحيحًا»).
+- ضمير الفصل قبل الخبر المعرّف لرفع اللبس («الله هو الغني»).
+evidence:
+- kind: quran
+  text: مُّحَمَّدٌ رَّسُولُ ٱللَّهِ
+  source: سورة الفتح 29
+  note:
+    ar: الجملة الاسمية في التنزيل بلا رابط بين المبتدأ والخبر.
+    en: The Quranic nominal sentence has no copula between subject and predicate.
+added: '2026-11-06'

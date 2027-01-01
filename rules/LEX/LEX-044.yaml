@@ -1,0 +1,23 @@
+id: LEX-044
+title:
+  ar: «على مستوى» لبيان المجال
+  en: «على مستوى» for a domain
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: 'اذكر المجال بـ«في» والقدر بـ«بقدر»: «تفوقنا في الجودة»، لا «على مستوى الجودة».'
+  en: 'Name a domain with «في» and a measure with «بقدر»: «تفوقنا في الجودة», not «على مستوى الجودة».'
+rationale:
+  ar: «على مستوى كذا» نقل لـ «at the level of».
+  en: «على مستوى كذا» copies «at the level of».
+detect:
+  kind: judgment
+examples:
+- bad: تفوقنا على مستوى الجودة
+  good: تفوقنا في الجودة
+- bad: لم تكن المكافأة على مستوى الجهد
+  good: لم تكن المكافأة بقدر الجهد
+exceptions:
+- المستوى المقيس («مستوى سطح البحر»، «مستوى المعيشة»).
+added: '2026-11-19'

@@ -1,0 +1,37 @@
+id: REG-001
+title:
+  ar: مستوى لغوي واحد في الجملة الواحدة
+  en: One register per sentence
+category: REG
+severity: style
+scope: [all]
+statement:
+  ar: التزم مستوى لغويًا واحدًا في الجملة الواحدة، وفي النص الواحد ما أمكن. لا تخلط قواعد الفصحى وأدواتها (الإعراب، «سوف»، «لم»، «الذي») بألفاظ اللهجة في جملة واحدة. واللهجة نفسها ليست خطأ. الخطأ في الخلط.
+  en: A sentence, and a text as far as possible, keeps one register; do not mix fusha grammar and particles (case endings, «سوف», «لم», «الذي») with dialect words in the same sentence. Dialect itself is not an error; mixing is.
+rationale:
+  ar: يتعثر القارئ في الجملة المخلوطة بين نظامين في سطر واحد، لأنها لا هي فصحى سليمة ولا عامية طبيعية.
+  en: A mixed sentence is neither sound fusha nor natural dialect, and the reader stumbles between two systems in one line.
+detect:
+  kind: judgment
+  note: Most dialect words here have written-Arabic homographs once vowels are stripped («نبعث» we send or resurrect, «اللي» twisting, «الحين», a word for time that is also a dialect «now»), and the fusha side is often only a case ending, so a judge decides.
+examples:
+- bad: اطلب عرضًا توضيحيًا الحين
+  good: اطلب الآن عرضًا يوضّح الخدمة
+- bad: سوف نبعث لك الرابط الحين
+  good: سنبعث إليك الرابط الآن
+- bad: لم يعد في شيء نسويه
+  good: لم يبقَ شيء نفعله
+- bad: لم يعد في شيء نسويه
+  good: ما عاد فيه شي نسويه
+  note: الجملة كلها باللهجة بلا خلط.
+exceptions:
+- النقل الحرفي لكلام قائل بلفظه داخل نص فصيح، إذا مُيّز بعلامات التنصيص.
+evidence:
+- kind: rhetoric
+  text: فاياك وأن تستعمل فيها الاعراب أو ان تتخير لها لفظا حسنا
+  source: الجاحظ، «البيان والتبيين»
+  url: https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86_%D9%88%D8%A7%D9%84%D8%AA%D8%A8%D9%8A%D9%8A%D9%86
+  note:
+    ar: ينهى الجاحظ عن إلباس نادرة العامة إعراب الفصحى. يدل نهيه على أن لكل مستوى نظامًا لا يُخلط بغيره.
+    en: 'Al-Jahiz forbids dressing a colloquial anecdote in classical case endings: each register keeps its own system.'
+added: '2026-11-06'

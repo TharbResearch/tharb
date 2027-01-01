@@ -1,0 +1,37 @@
+id: LEX-022
+title:
+  ar: «فقط» في ذيل الكلام للحصر
+  en: Trailing «فقط» for "only"
+ar: «فقط» في آخر الكلام للحصر («في هذا الحرف فقط»، «عن الأزواج فقط») استعمال قديم في النثر العلمي والفقه.
+en: «فقط» at the end of a clause for restriction («في هذا الحرف فقط») is classical usage in scholarly and legal prose.
+evidence:
+- kind: dictionary
+  text: قال الأصمعي لم أسمع فعلى في مذكر إلا في هذا الحرف فقط
+  source: لسان العرب، مادة صعق
+  note:
+    ar: 'الأصمعي يقفل جملته بـ«فقط»: «إلا في هذا الحرف فقط»، حصر تام في آخر الكلام.'
+    en: 'Al-Asma''i closes his sentence with a trailing «فقط»: he heard the pattern «فعلى» for a masculine in this word only.'
+- kind: dictionary
+  text: ليست مما تطلع عليها الشمس في وقت شروقها فقط أو في وقت غروبها فقط
+  source: لسان العرب، مادة شنظ
+  note:
+    ar: جملتان يختم كل واحدة منهما بـ«فقط» للحصر، والثانية معطوفة على الأولى.
+    en: Two clauses each end with a restrictive «فقط», the second joined to the first by «أو».
+- kind: prose
+  text: فكان ظاهر الآية أن تمسك المعتدة في العدة عن الأزواج فقط
+  source: رسالة الشافعي
+  note:
+    ar: الشافعي يضع «فقط» في آخر الجملة فيحصر ما تمسك عنه المعتدة في الأزواج وحدهم.
+    en: Al-Shafi'i ends the sentence with «فقط», restricting what the woman in her waiting period abstains from to husbands alone.
+- kind: prose
+  text: وأما عند إرادة المذكر فقط فالتذكير وإثبات الهاء هو الأصل
+  source: كتاب الأم (الشافعي)
+  note:
+    ar: «عند إرادة المذكر فقط» فـ«فقط» في ذيل الجملة المحدودة ثم يأتي جواب «وأما».
+    en: In «عند إرادة المذكر فقط» the trailing «فقط» closes the restricted clause before the «فـ» clause answers it.
+- kind: verse
+  text: وقل غريب ما روى راو فقط
+  source: المنظومة البيقونية (البيقوني)
+  note:
+    ar: «وقل غريب ما روى راو فقط» في منظومة تعليمية، و«فقط» للحصر في آخر البيت.
+    en: In the didactic poem, «فقط» closes the line at rhyme, restricting the report to what a single narrator told.

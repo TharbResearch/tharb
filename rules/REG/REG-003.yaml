@@ -1,0 +1,34 @@
+id: REG-003
+title:
+  ar: لغة المراسلات الرسمية في النص اليومي
+  en: Official-letter formulas in everyday text
+category: REG
+severity: style
+scope: [ui, marketing, editorial]
+statement:
+  ar: لا تكتب عبارات المراسلات الرسمية («نحيطكم علمًا»، «نفيدكم بأن»، «وتفضلوا بقبول فائق الاحترام») في نصوص الواجهات والإعلان والتحرير، وقل الخبر كما هو.
+  en: Do not use the formulas of official correspondence («نحيطكم علمًا», «نفيدكم بأن», «وتفضلوا بقبول فائق الاحترام») in interface, advertising or editorial text; give the news as it is.
+rationale:
+  ar: هذه العبارات تباعد بين الكاتب والقارئ وتؤخر الخبر، وموضعها الخطابات الرسمية بين الجهات، لا إشعار تطبيق ولا رسالة متجر.
+  en: These formulas distance writer from reader and delay the news; they belong in official letters between institutions, not in an app notice or a shop's email.
+detect:
+  kind: judgment
+examples:
+- bad: نحيطكم علمًا بأنه تم تحديث التطبيق.
+  good: حدّثنا التطبيق.
+- bad: نفيدكم بأن طلبكم قيد المعالجة.
+  good: نجهّز طلبك الآن.
+- bad: شاكرين لكم حسن تعاونكم، وتفضلوا بقبول فائق الاحترام.
+  good: شكرًا لك.
+exceptions:
+- المراسلات الرسمية بين الجهات، والخطابات الحكومية والقضائية.
+related: [LEX-003, MIC-002]
+evidence:
+- kind: rhetoric
+  text: لا يكلم سيد الأمة بكلام الأمة ولا الملوك بكلام السوقة
+  source: الجاحظ، «البيان والتبيين»، نقلًا عن صحيفة البلاغة عند أهل الهند
+  url: https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86_%D9%88%D8%A7%D9%84%D8%AA%D8%A8%D9%8A%D9%8A%D9%86
+  note:
+    ar: في صحيفة البلاغة التي ينقلها الجاحظ أن يوافق الكلام منزلة المخاطَب، ومن ذلك ألا تُخاطب العامة بلغة الدواوين.
+    en: The treatise Al-Jahiz quotes asks that speech fit the addressee, which also means not writing to ordinary readers in chancery language.
+added: '2026-11-17'

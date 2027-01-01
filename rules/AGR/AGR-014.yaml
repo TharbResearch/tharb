@@ -1,0 +1,82 @@
+id: AGR-014
+title:
+  ar: صيغ مشتقة من أفعال غير مستعملة
+  en: Forms derived from verbs that are not used
+category: AGR
+severity: style
+scope: [all]
+statement:
+  ar: 'اشتق اسم الفاعل والمفعول من الفعل المستعمل في العربية: «مَصون» لأن الفعل «صان»، و«مَبيع» لأن الفعل «باع»، و«المُرسِل» لأن الفعل «أرسل»، و«المشتريات» لأن الفعل «اشترى».'
+  en: Participles come from the verb actually in use («مصون» from «صان», «مبيع» from «باع», «المرسل» from «أرسل», «المشتريات» from «اشترى»).
+rationale:
+  ar: «مُصان» و«مُباع» تفترضان فعلين لم يُستعملا، و«الراسل» من «رسل» بمعنى غير الإرسال.
+  en: «مصان» and «مباع» assume verbs nobody uses, and «الراسل» comes from a root sense that is not sending.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)[وفلب]?(?:ال)?(?:مصانة|مصانون|مصانين|مصانات|مباعة|مباعون|مباعين|مباعات)(?!\w)
+  - (?<!\w)[وفلب]?الراسل(?!\w)
+  - (?<!\w)[وفلب]?(?:ال)?مشتروات(?!\w)
+examples:
+- bad: بياناتك مصانة لدينا
+  good: بياناتك مصونة لدينا
+- bad: البضاعة المباعة لا ترد
+  good: البضاعة المبيعة لا ترد
+- bad: اسم الراسل
+  good: اسم المرسل
+- bad: قسم المشتروات
+  good: قسم المشتريات
+exceptions:
+- «مصان» بمعنى اللئيم و«مباع» عند ابن جني كلمتان قديمتان، و«مصان» جائزة في الاستعمال.
+evidence:
+- kind: dictionary
+  text: أوردت المعاجم الفعل الثلاثي المجرَّد ومشتقاته للسياق المذكور «صانَ»
+  source: 'معجم الصواب اللغوي، مدخل 4666: مصان'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/697
+  note:
+    ar: يعد المعجم «حقك مصون» الفصيحة.
+    en: The dictionary ranks «حقك مصون» as the eloquent form.
+- kind: dictionary
+  text: 'الوارد في المعاجم لهذا المعنى: «أرسل» المزيد، واسم الفاعل منه «مُرْسِل».'
+  source: 'معجم الصواب اللغوي، مدخل 2595: راسل'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/396
+  note:
+    ar: يعد المعجم «مرسل الخطاب» الفصيحة.
+    en: The dictionary ranks «مرسل الخطاب» as the eloquent form.
+- kind: academy
+  text: ويمكن تصحيح الاستعمال المرفوض اعتمادًا على إجازة مجمع اللغة المصري
+  source: 'معجم الصواب اللغوي، مدخل 4666: مصان'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/697
+  note:
+    ar: القاعدة تفضيل لا خطأ، لأن الصيغة التي تتركها جائزة.
+    en: The form the rule discourages is accepted, so the rule is a preference.
+- kind: dictionary
+  text: ذكر ابن القطَّاع أن أباعه الشيء لغة في «باعه»
+  source: 'معجم الصواب اللغوي، مدخل 4337: مباعة'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/647
+  note:
+    ar: وينقل المعجم عن ابن القطّاع أن «أباعه الشيء» لغة في «باعه».
+    en: The dictionary cites Ibn al-Qatta' that «أباعه الشيء» is a dialect form of «باعه».
+acceptable_arabic:
+  ar: «مصان» بمعنى اللئيم و«مباع» من «باع» كلمتان قديمتان، والقاعدة في «مصانة» و«مباعة» بمعنى المصون والمبيع.
+  en: «مصان» meaning a mean man and «مباع» from «باع» are old words; the rule is about «مصانة» and «مباعة» for «مصون» and «مبيع».
+  evidence:
+  - kind: grammar
+    text: وفي مباع مبايع لأنه من البيع
+    source: المقتضب (ابن جني)
+    note:
+      ar: 'ابن جني يثبت الكلمة وجمعها: «وفي مباع مبايع لأنه من البيع».'
+      en: Ibn Jinni treats «مباع» as a living word with its plural «مبايع», derived from «البيع».
+  - kind: grammar
+    text: 'وقشوان: القليل اللحم ومصان: اللئيم'
+    source: المزهر (السيوطي)
+    note:
+      ar: '«المزهر» يسرد صفات الرجال: «وقشوان: القليل اللحم ومصان: اللئيم»، و«مصان» وصف قديم بمعنى اللئيم.'
+      en: 'In a list of epithets: «مصان: اللئيم», so «مصان» is an old word in the sense of a mean man.'
+  - kind: dictionary
+    text: 'ورجل مكان: مثل مصان وملجان'
+    source: لسان العرب، مادة مهق
+    note:
+      ar: 'في اللسان: «ورجل مكان: مثل مصان وملجان»، فمصان لفظ قديم مستعمل في كلام العرب.'
+      en: 'Lisan al-Arab likens the name «مكان» to «مصان وملجان»: «مصان» an old word of the language.'
+added: '2026-11-06'

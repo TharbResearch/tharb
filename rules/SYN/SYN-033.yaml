@@ -1,0 +1,41 @@
+id: SYN-033
+title:
+  ar: الضمير بعد «سوى»
+  en: The pronoun after «سوى»
+category: SYN
+severity: error
+scope: [all]
+statement:
+  ar: الضمير بعد «سوى» متصل («سوانا»، «سواه») لا ضمير رفع منفصل، لأن ما بعدها مجرور بالإضافة.
+  en: What follows «سوى» is in the genitive, so the pronoun attaches («سوانا», «سواه»); no separate nominative pronoun follows it.
+rationale:
+  ar: «سوى» اسم مضاف إلى ما بعده، والضمير المضاف إليه متصل.
+  en: «سوى» is a noun annexed to what follows, and an annexed pronoun is attached.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)سوى\s+(?:نحن|هو|هي)(?!\w)
+  note: «سوى هم» is left out because «هم» is also «همّ», worry.
+examples:
+- bad: لا يعرف الرمز سوى نحن
+  good: لا يعرف الرمز سوانا
+- bad: لم يحضر الاجتماع سوى هو
+  good: لم يحضر الاجتماع سواه
+exceptions:
+- ضمير الرفع بعد «سوى»؛ يقبله بعض النحاة على نيابة ضمير الرفع عن ضمير الجر.
+evidence:
+- kind: academy
+  text: لن يقوم بتحقيق طموحاتنا سوانا [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «سوى نحن»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/463
+  note:
+    ar: معجم الصواب يجعل الضمير المتصل بعد «سوى» هو الفصيح.
+    en: Ranks the attached pronoun after «سوى» as eloquent.
+- kind: academy
+  text: الاسم بعد «سوى» مجرور بالإضافة، وعلى هذا لا يصح إيقاع ضمير الرفع بعدها
+  source: معجم الصواب اللغوي، مدخل «سوى نحن»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/463
+  note:
+    ar: معجم الصواب ينص على أن ما بعد «سوى» مجرور فلا يليها ضمير رفع.
+    en: States that the noun after «سوى» is genitive, so a nominative pronoun cannot follow.
+added: '2026-11-06'

@@ -1,0 +1,29 @@
+id: STY-012
+title:
+  ar: «بشري» وصفًا لعمل الناس
+  en: «بشري» for work people always do
+category: STY
+severity: style
+scope: [all]
+statement:
+  ar: لا تصف العمل بأنه «بشري» إن لم يُنتظر أن يتولاه غير إنسان. اترك الوصف، أو سمِّ من يتولاه إن احتجت إليه («أحد موظفينا»)، أو قل «حضورية» إن أردت اللقاء في مكان واحد.
+  en: Do not mark as «بشري» work nobody would expect anyone but a person to do; drop the word, name who does it if that matters («أحد موظفينا»), or say «حضورية» when the point is meeting in person.
+rationale:
+  ar: الكاتب لا يصف عمله وعمل من حوله بأنه بشري، لأنه لا يتصور غير ذلك. يدلّ الوصف على أن النص كتبته آلة، لأنه يأتي من نظرها حين تفرّق بين ما تتولاه هي وما يتولاه الناس. ومنه ما يأتي من ترجمة «in-person interview» إلى «مقابلة بشرية»، وصوابها «مقابلة»، أو «مقابلة حضورية» إن أُريد تمييزها من المقابلة عن بُعد (SEM-010).
+  en: People do not call their own work or their colleagues' work human, because nothing else comes to mind. The word comes from the machine's point of view, which separates what it handles from what people handle, so it gives the text away as machine-written. Some of it also comes from rendering «in-person interview» as «مقابلة بشرية», where Arabic says «مقابلة», or «مقابلة حضورية» to set it apart from a remote one (SEM-010).
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وفبل]?(?:ال|لل)?(?:مقابل|مراجع|تدقيق|دعم|مساعد|محادث|إشراف|تدخل|لمس|وكيل|موظف|ممثل|رد|ردود|تفاعل|مترجم|كاتب|محتوى)(?:ة|ات|ا|ين|ون|ان)?\s+(?:ال)?بشري(?:ة|ا|ون|ين|ان|تين)?(?!\w)
+  note: Flags the listed service and interaction nouns followed by «بشري»; established terms such as «الموارد البشرية» and «العنصر البشري» are not on the list.
+examples:
+- bad: ندعوك إلى مقابلة بشرية في مكتبنا
+  good: ندعوك إلى مقابلة في مكتبنا
+- bad: يخضع طلبك لمراجعة بشرية
+  good: يراجع طلبك أحد موظفينا
+- bad: تحدّث إلى وكيل بشري
+  good: تحدّث إلى أحد موظفينا
+exceptions:
+- المصطلح البحثي حين يقابل النص صراحةً بين حكم الإنسان وحكم الآلة («التقييم البشري» في تقرير تقني).
+related: [SEM-010]
+added: '2026-11-17'

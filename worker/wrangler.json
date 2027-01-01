@@ -1,0 +1,56 @@
+{
+  "name": "tharb-review",
+  "vars": { "FIREWORKS_MODEL": "accounts/fireworks/models/deepseek-v4p1-flash-1214" },
+  "secrets": {
+    "required": ["FIREWORKS_API_KEY", "TURNSTILE_SITE_KEY", "TURNSTILE_SECRET", "QUOTA_SALT"]
+  },
+  "main": "index.js",
+  "compatibility_date": "2026-08-01",
+  "compatibility_flags": ["fetch_redirect_error"],
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "tharb.ai/api/review",
+      "zone_name": "tharb.ai"
+    },
+    {
+      "pattern": "www.tharb.ai/api/review",
+      "zone_name": "tharb.ai"
+    }
+  ],
+  "rules": [
+    {
+      "type": "Text",
+      "globs": ["**/*.md"],
+      "fallthrough": true
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "ATTEMPTS",
+      "namespace_id": "53271",
+      "simple": {
+        "limit": 6,
+        "period": 60
+      }
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "QUOTA",
+        "class_name": "ReviewQuota"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["ReviewQuota"]
+    }
+  ],
+  "observability": {
+    "enabled": false
+  }
+}

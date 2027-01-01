@@ -1,0 +1,31 @@
+id: PUN-005
+title:
+  ar: لا شرطة طويلة ولا متوسطة
+  en: No em dash or en dash
+category: PUN
+severity: style
+report: house
+scope: [all]
+statement:
+  ar: لا تستعمل الشرطة الطويلة ولا المتوسطة ولا الخط الأفقي علامةَ ترقيم. تجنّب كذلك الشرطة العادية بين مسافتين («ملاحظة - مهمة»). اكتب الفاصلة أو النقطتين أو النقطة، أو قسّم الجملة جملتين.
+  en: Do not use the em dash, the en dash or the horizontal bar as punctuation. Avoid the plain hyphen between two spaces too («ملاحظة - مهمة»). Use a comma, a colon, a period, or split the sentence in two.
+rationale:
+  ar: الشرطة الطويلة (U+2014) ليست من الترقيم العربي الأصيل. وجودها علامة على النص المولَّد آليًا.
+  en: The em dash is a tell of machine-written text, and it is not native Arabic punctuation.
+detect:
+  kind: pattern
+  patterns:
+  - '[\u2014\u2013\u2015]'
+  - '[ء-ي][،.؟!]?[ \t]+-[ \t]+[ء-ي]'
+examples:
+- bad: مقهى الحي — قائمة الطعام
+  good: قائمة طعام مقهى الحي
+- bad: احجز رحلتك – بلا انتظار
+  good: احجز رحلتك دون انتظار
+- bad: التقرير جاهز ― نزّله الآن
+  good: التقرير جاهز. نزّله الآن
+exceptions:
+- تعليقات الشيفرة البرمجية.
+- الشرطة القصيرة (-) في الكلمات اللاتينية المركبة.
+related: [PUN-006]
+added: '2026-11-06'

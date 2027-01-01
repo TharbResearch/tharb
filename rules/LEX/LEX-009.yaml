@@ -1,0 +1,56 @@
+id: LEX-009
+title:
+  ar: «طلب يدها» بدل «خطبها»
+  en: «طلب يدها» instead of «خطبها»
+category: LEX
+severity: style
+scope: [all]
+statement:
+  ar: قل لمن سأل امرأة للزواج «خطبها» و«تقدّم لخطبتها»، ولا تقل «طلب يدها».
+  en: Say «خطبها» or «تقدّم لخطبتها» for asking a woman to marry, not «طلب يدها».
+rationale:
+  ar: «طلب يدها» ترجمة حرفية لـ «asked for her hand»، وللعربية فعلها الخاص «خطب».
+  en: «طلب يدها» translates "asked for her hand" word for word; Arabic has its own verb, خطب.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)[وفلس]?(?:[يتنأ]?طلب(?:ت|وا|نا)?)\s+يد(?:ها|\s+(?:ال)?[ء-ي]+)
+examples:
+- bad: طلب يد ابنة جاره
+  good: خطب ابنة جاره
+- bad: تقدّم لطلب يدها
+  good: تقدّم لخطبتها
+- bad: سيطلب يد زميلته
+  good: سيخطب زميلته
+exceptions:
+- «طلب يدها»؛ عدّها معجم الصواب مقبولة («طَلَبَ يدها من والدها»).
+related: [LEX-004]
+evidence:
+- kind: quran
+  text: فِيمَا عَرَّضْتُم بِهِۦ مِنْ خِطْبَةِ ٱلنِّسَآءِ
+  source: سورة البقرة 235
+  note:
+    ar: لفظ القرآن لطلب الزواج «الخطبة».
+    en: The Quran's word for seeking a woman in marriage is خطبة.
+- kind: dictionary
+  text: وخَطَب المرأَةَ يَخْطُبها خَطْباً وخِطْبة
+  source: لسان العرب، مادة خطب
+  url: https://www.maajim.com/dictionary/%D8%AE%D8%B7%D8%A8
+  note:
+    ar: الفعل العربي لهذا المعنى «خطب».
+    en: The Arabic verb for this meaning is خطب.
+- kind: academy
+  text: لأنه من التعبيرات التي استحدثت نتيجة الترجمة
+  source: معجم الصواب اللغوي، مدخل «طلب يدها»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/508
+  note:
+    ar: ينص المعجم على أن «طلب يدها» مستحدث بالترجمة.
+    en: The dictionary states that «طلب يدها» arose through translation.
+- kind: academy
+  text: طَلَبَ يدها من والدها [مقبولة]
+  source: معجم الصواب اللغوي، مدخل «طلب يدها»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/508
+  note:
+    ar: ومعجم الصواب يعد «طلب يدها» مقبولة. فالقاعدة تفضيل لا خطأ.
+    en: The dictionary rates «طلب يدها» as acceptable, so the rule is a preference.
+added: '2026-11-06'

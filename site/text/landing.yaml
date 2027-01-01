@@ -1,0 +1,108 @@
+ar:
+  title: ذرب
+  headline: العربية
+  second: بلسان أهلها
+  mission: ندرس كتابة الآلة بالعربية لنبني أدوات تُعينها على إجادة التعبير.
+  browse: تصفّح الدليل
+  dismiss: إغلاق
+  editor:
+    title: جرّب ذرب
+    hint: اختر مثالًا أو الصق نصّك. اضغط على عبارة تحتها خط لترى الاقتراح.
+    first_example: رسالة إلى عميلة
+    example: اختر مثالًا
+    undo: تراجع
+    clear: مسح النصّ
+    copy: نسخ
+    text: النصّ
+    placeholder: اكتب بالعربية أو الصق نصّك هنا…
+    edit: تحرير
+    preview: بعد التعديل
+    review: المراجعة
+    prev: السابق
+    next: التالي
+    accept_all: قبول كلّ الاقتراحات
+    method: كيف يراجع ذرب نصّي؟
+    spelling: الإملاء فقط
+    agent_review: راجع بمهارة ذرب
+    about: يراجع ذرب الإملاء على جهازك بمعجم «آيسبل»، ويقارن العبارات بقواعد الدليل وأمثلته. وقد ينبّهك إلى اسم أو مصطلح لا يعرفه المعجم، فلك أن تُبقيه. تبقى التصحيحات المحتملة لك وحدك، فلا يشملها زر «قبول كلّ الاقتراحات». يتجاوز الآيات والاقتباسات المحصورة بين علامتَي تنصيص عربيتين. وحين يحتاج إلى فهم السياق، يترك لك صياغة البديل.
+    guide: اقرأ دليل ذرب
+  nav_bench: المقياس
+  nav_skill: المهارة
+  gloss_word: «ذَرِبُ اللسان»
+  gloss: فصيحٌ بليغ.
+  description: راجع إملاء نصّك العربي وأسلوبه مع ذرب. اقرأ القواعد وشواهدها، وثبّت المهارة في وكيلك البرمجي، وقارن كتابة نماذج الذكاء الاصطناعي بالعربية.
+  lede: نُعيد البيان العربي إلى ما يُكتب كل يوم.
+  build_title: أدوات ذرب
+  nav_articles: قصّتنا
+  read_story: اقرأ المقال
+  products:
+  - key: rules
+    name: دليل ذرب
+    text: '{rules} للكتابة العربية، لكل منها مثال على الخطأ وصوابه.'
+    action: اقرأ الدليل
+  - key: bench
+    name: مقياس ذرب
+    text: يعدّ ما تخالفه نماذج الذكاء الاصطناعي من قواعد العربية حين تكتب بها أو تترجم إليها.
+    action: النتائج
+  - key: skill
+    name: مهارة ذرب
+    text: تُعين وكيلك البرمجي على كتابة العربية ومراجعتها وفق قواعد ذرب.
+    action: عن المهارة
+  bench_title: مقياس ذرب
+  cta: اقرأ دليل القواعد
+  nav_rules: الدليل
+  cta_note: في الدليل {rules}، لكل منها مثال على الخطأ وصوابه.
+en:
+  title: Tharb
+  headline: Arabic in
+  second: its own voice
+  mission: We study how AI writes Arabic to build tools that help it write more naturally.
+  browse: Read the guide
+  dismiss: Close
+  editor:
+    title: Try Tharb
+    hint: Pick an example or paste Arabic text. Select an underlined phrase to review it.
+    first_example: Customer email
+    example: Choose an example
+    undo: Undo
+    clear: Clear text
+    copy: Copy
+    text: Arabic text
+    placeholder: اكتب بالعربية أو الصق نصّك هنا…
+    edit: Edit
+    preview: Preview edits
+    review: Review
+    prev: Previous
+    next: Next
+    accept_all: Accept all suggestions
+    method: How does Tharb review my text?
+    spelling: Spelling only
+    agent_review: Review with the Tharb skill
+    about: Tharb checks spelling in your browser with the Ayaspell dictionary and compares phrases with the guide. You can keep names or terms missing from the dictionary. It skips marked verses and quotations in Arabic guillemets. Accept all excludes uncertain suggestions. When a phrase needs context, you can write your own alternative.
+    guide: Read the guide
+  nav_bench: Bench
+  nav_skill: Skill
+  gloss_word: Tharb
+  gloss: from the Arabic for a fluent, eloquent tongue.
+  description: Check Arabic spelling and style with Tharb. Explore the writing guide, install the agent skill and compare how language models write and translate Arabic.
+  lede: We bring Arabic eloquence back into everyday writing.
+  build_title: Tharb tools
+  nav_articles: Our story
+  read_story: Read the story
+  products:
+  - key: rules
+    name: Tharb Guide
+    text: '{rules} for writing Arabic, each with an example of the mistake and its correction.'
+    action: Read the guide
+  - key: bench
+    name: Tharb Bench
+    text: Counts how often AI models break the rules of good Arabic when they write it or translate into it.
+    action: See the results
+  - key: skill
+    name: Tharb Skill
+    text: Give your coding agent the guide so it can review its Arabic before you publish.
+    action: About the skill
+  bench_title: Tharb Bench
+  cta: Read the rules
+  nav_rules: Guide
+  cta_note: '{rules}, each with an example of the mistake and its correction.'

@@ -1,0 +1,24 @@
+id: LEX-035
+title:
+  ar: «مدعوم بدليل»
+  en: «مدعوم بدليل»
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب «لا دليل عليه» و«تشهد له الأدلة»، لا «غير مدعوم بأي دليل».
+  en: Write «لا دليل عليه» or «تشهد له الأدلة», not «غير مدعوم بأي دليل».
+rationale:
+  ar: العبارة نقل لـ «supported by evidence»، والعربية تقول «عليه دليل».
+  en: The phrase copies «supported by evidence»; Arabic says «عليه دليل».
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)(?:غير\s+)?مدعوم(?:ة|ين)?\s+ب(?:ال)?(?:أي\s+)?(?:دليل|أدلة|برهان|براهين)
+  note: Flags «مدعوم» followed by «دليل» or «أدلة».
+examples:
+- bad: هذا الادعاء غير مدعوم بأي دليل
+  good: هذا ادعاء لا دليل عليه
+- bad: رأي مدعوم بالأدلة
+  good: رأي تشهد له الأدلة
+added: '2026-11-19'

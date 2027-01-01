@@ -1,0 +1,42 @@
+id: NUM-011
+title:
+  ar: العدد الترتيبي بالحروف
+  en: Ordinal numbers in words
+category: NUM
+severity: error
+scope: [all]
+statement:
+  ar: العدد الترتيبي نعت يطابق موصوفه في التذكير والتأنيث في كل أجزائه («الدورة الحادية عشرة»، «المركز الثالث عشر»). اكتب «الحادي» لا «الواحد» في المركب والمعطوف («الذكرى الحادية والعشرون»)، واذكر المرتبة بالترتيبي لا بالعدد الأصلي («الفصل الثالث»).
+  en: An ordinal is an adjective that agrees with its noun in gender in every part («الدورة الحادية عشرة», «المركز الثالث عشر»); compounds use «الحادي», not «الواحد» («الذكرى الحادية والعشرون»); rank takes the ordinal, not the cardinal («الفصل الثالث»).
+rationale:
+  ar: يخطئ من يجري على العدد الترتيبي حكم الأصلي، لأن الترتيبي لا مخالفة فيه.
+  en: Ordinals never take the opposite gender, so applying cardinal rules to them goes wrong.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)[وفلب]?ال(?:دورة|نسخة|ذكرى|مرة|سنة|مرحلة|جلسة|حلقة|طبعة)\s+ال(?:حادي|ثاني|ثالث|رابع|خامس|سادس|سابع|ثامن|تاسع)\s+عشر(?!\w)
+  - (?<!\w)[وفلب]?ال(?:مركز|فصل|يوم|باب|مؤتمر|عام|قرن|موسم|إصدار|دور|طابق)\s+ال(?:حادية|ثانية|ثالثة|رابعة|خامسة|سادسة|سابعة|ثامنة|تاسعة)\s+عشرة?(?!\w)
+  - (?<!\w)[وفلب]?الواحد(?:ة)?\s+وال(?:عشر|ثلاث|أربع|خمس|ست|سبع|ثمان|تسع)(?:ين|ون)(?!\w)
+  note: Flags a compound ordinal whose gender differs from a common noun before it, and «الواحد/الواحدة» in compound ordinals.
+examples:
+- bad: انطلقت الدورة الحادي عشر
+  good: انطلقت الدورة الحادية عشرة
+- bad: احتفلنا بالذكرى الواحدة والعشرين
+  good: احتفلنا بالذكرى الحادية والعشرين
+- bad: حلّ الفريق في المركز الثالثة عشر
+  good: حلّ الفريق في المركز الثالث عشر
+evidence:
+- kind: quran
+  text: وَمَنَوٰةَ ٱلثَّالِثَةَ ٱلْأُخْرَىٰٓ
+  source: سورة النجم 20
+  note:
+    ar: طابق العدد الترتيبي موصوفه المؤنث.
+    en: The ordinal agrees with its feminine noun.
+- kind: grammar
+  text: القاعدة في الأوصاف المشتقة من عدد مركب أن تطابق في جزأيها الموصوف من حيث التذكير والتأنيث.
+  source: 'معجم الصواب اللغوي، مدخل 941: الحادية عشر'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/154
+  note:
+    ar: يعد المعجم «الساعة الحادية عشرة» الفصيحة.
+    en: The dictionary ranks «الساعة الحادية عشرة» as the eloquent form.
+added: '2026-11-06'

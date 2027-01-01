@@ -1,0 +1,34 @@
+id: STY-015
+title:
+  ar: «قرأ على وجهه» للشعور الظاهر
+  en: «قرأ على وجهه» for a visible feeling
+category: STY
+severity: style
+scope: [all]
+statement:
+  ar: قل «عرفتُ في وجهه الغضب» و«رأيتُ الغضب في وجهه» بدل «قرأتُ على وجهه الغضب».
+  en: Write «عرفتُ في وجهه الغضب» or «رأيتُ الغضب في وجهه», rather than «قرأتُ على وجهه الغضب».
+rationale:
+  ar: «قرأ على وجهه» غير مثبت في القديم، والمعرفة في الوجه تعبير عربي قديم.
+  en: «قرأ على وجهه» is not attested in old Arabic; knowing something in a face is an old Arabic expression.
+detect:
+  kind: judgment
+examples:
+- bad: قرأت على وجه العميل خيبة الأمل
+  good: عرفت في وجه العميل خيبة الأمل
+- bad: قرأنا على وجوههم الرضا
+  good: رأينا الرضا في وجوههم
+evidence:
+- kind: hadith
+  text: وكان إذا رأى غيما أو ريحا عرف في وجهه
+  source: صحيح البخاري/كتاب تفسير القرآن
+  note:
+    ar: يجري في الحديث «عرف في وجهه» على ما ظهر في وجه الرسول من الكراهية.
+    en: The hadith carries «عرف في وجهه» for the dislike that showed in the face.
+- kind: prose
+  text: فجاء النبي يعرف في وجهه الغضب
+  source: ابن حزم - الإحكام في أصول الأحكام/المجلد الثاني/الجزء الأول/الباب الخامس والعشرون
+  note:
+    ar: يجري في كلام الأوائل «يعرف في وجهه الغضب» لغضب ظاهر.
+    en: Old prose carries «يعرف في وجهه الغضب» for a visible anger.
+added: '2026-11-19'

@@ -1,0 +1,19 @@
+id: SEM-006
+title:
+  ar: الإجماع مع لفظ التبعيض
+  en: Unanimity with a partial quantifier
+ar: '«إجماع أكثر أهل العلم» و«أجمع جمهور الفقهاء»: جمع الإجماع بألفاظ التبعيض استعمله الشافعي وابن عبد البر.'
+en: Pairing «إجماع» with a partial quantifier («إجماع أكثر أهل العلم», «أجمع جمهور الفقهاء») is the usage of al-Shafi'i and Ibn Abd al-Barr.
+evidence:
+- kind: prose
+  text: إجماع أكثر أهل العلم
+  source: أحكام القرآن للشافعي
+  note:
+    ar: 'الشافعي يذكر «إجماع أكثر أهل العلم» في استدلاله: لفظ الإجماع مع لفظ التبعيض.'
+    en: Al-Shafi'i pairs «إجماع» with the partial quantifier «أكثر أهل العلم», citing the Sunna and this agreement together.
+- kind: prose
+  text: أجمع جمهور الفقهاء أيضا على أن لا يستلحق أحد غير الأب
+  source: التمهيد لما في الموطأ من المعاني والأسانيد (ابن عبد البر)
+  note:
+    ar: 'يقرن ابنُ عبد البر الاتفاقَ بالجمهور: «أجمع جمهور الفقهاء أيضا»، فلفظ الاتفاق مسند إلى الجمهور، وهم أكثر الفقهاء.'
+    en: Ibn Abd al-Barr writes «أجمع جمهور الفقهاء أيضا على أن لا يستلحق أحد غير الأب», joining «أجمع» to the majority of the jurists.

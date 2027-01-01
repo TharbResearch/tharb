@@ -1,0 +1,59 @@
+id: AGR-006
+title:
+  ar: «أحد» و«إحدى» مع الجمع بالألف والتاء
+  en: «أحد» and «إحدى» before a plural in -ات
+category: AGR
+severity: error
+scope: [all]
+statement:
+  ar: 'اجعل «أحد» مذكرًا و«إحدى» مؤنثة بحسب مفرد المضاف إليه لا بحسب جمعه: «أحد المؤتمرات» لأن مفردها «مؤتمر»، و«إحدى الجهات» لأن مفردها «جهة».'
+  en: «أحد» or «إحدى» follows the gender of the singular of the noun after it, not of its plural; «أحد المؤتمرات» because the singular is «مؤتمر», «إحدى الجهات» because it is «جهة».
+rationale:
+  ar: الجمع بالألف والتاء كثير في المذكر غير العاقل مع أن علامته توهم أن المفرد مؤنث.
+  en: Masculine non-human nouns often take the -ات plural, whose ending suggests a feminine singular.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)[وفلب]?إحدى\s+(?:ال)?(?:مؤتمرات|مستشفيات|موضوعات|مشروعات|اجتماعات|مطارات|مستندات|ملفات|تطبيقات|حسابات|طلبات|امتحانات|اختبارات|مستويات|منتجات|تقارير|مواقع|برامج)(?!\w)
+  - (?<!\w)[وفلب]?أحد\s+(?:ال)?(?:جهات|نتائج|شركات|منصات|خدمات|ميزات|مدن|دول|وسائل|فرص|لغات|صفحات|رسائل|سيارات|جامعات|مؤسسات|وزارات)(?!\w)
+  note: A closed list of nouns whose singular gender differs from what the plural suggests, or is simply mismatched in common use.
+examples:
+- bad: شاركنا في إحدى المؤتمرات
+  good: شاركنا في أحد المؤتمرات
+- bad: تواصلت معنا أحد الجهات الحكومية
+  good: تواصلت معنا إحدى الجهات الحكومية
+- bad: جرّب إحدى التطبيقات المجانية
+  good: جرّب أحد التطبيقات المجانية
+exceptions:
+- «إحدى الحسنيين» صحيحة على القاعدة، لأن «الحسنيين» مثنى «الحسنى» وهي مؤنثة.
+evidence:
+- kind: grammar
+  text: الفصيح في المثال تذكير العدد «أحد»؛ لأن المعدود «لقاءات» وإن كان مؤنثًا إلا أن مفرده مذكر
+  source: 'معجم الصواب اللغوي، مدخل 118: إحدى اللقاءات'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/28
+  note:
+    ar: الفصيح عند المعجم «أحد اللقاءات»، لأن العبرة بمفرد المعدود لا بجمعه.
+    en: The dictionary goes by the singular, not the plural, so «أحد اللقاءات» is the eloquent form.
+- kind: quran
+  text: إِنَّهَا لَإِحْدَى ٱلْكُبَرِ
+  source: سورة المدثر 35
+  note:
+    ar: «إحدى» مؤنثة لأن مفرد «الكُبَر» مؤنث، وهو «الكبرى».
+    en: «إحدى» is feminine because the singular of «الكبر» is the feminine «الكبرى».
+acceptable_arabic:
+  ar: «إحدى الحسنيين» قرآنية وجارية على القاعدة. «الحسنيين» مثنى «الحسنى» وهي مؤنثة. لا تُصحَّح إلى «أحد الحسنيين».
+  en: «إحدى الحسنيين» is Quranic and follows the rule. «الحسنيين» is the dual of the feminine «الحسنى», so it is not corrected to «أحد الحسنيين».
+  evidence:
+  - kind: quran
+    text: قُلْ هَلْ تَرَبَّصُونَ بِنَآ إِلَّآ إِحْدَى ٱلْحُسْنَيَيْنِ
+    source: سورة التوبة 52
+    note:
+      ar: جاءت «إِحْدَى» قبل «ٱلْحُسْنَيَيْنِ»، ومفردها «الحسنى» مؤنث.
+      en: The Quran reads «إِحْدَى» before «ٱلْحُسْنَيَيْنِ», whose singular «الحسنى» is feminine.
+  - kind: prose
+    text: والقائم به من الشخص والأمة بين إحدى الحسنيين دائما إما النصر والظفر وإما الشهادة والجنة
+    source: السياسة الشرعية في إصلاح الراعي والرعية (ابن تيمية)
+    note:
+      ar: ابن تيمية يكتب «إحدى الحسنيين» كما في الآية، ومفردها «الحسنى» مؤنث.
+      en: 'Ibn Taymiyya writes «إحدى الحسنيين» in his own prose: the Quranic usage, with the feminine singular «الحسنى».'
+added: '2026-11-06'

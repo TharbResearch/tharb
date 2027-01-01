@@ -1,0 +1,23 @@
+id: LEX-046
+title:
+  ar: «يتمتع بـ» بمعنى «له»
+  en: «يتمتع بـ» for has
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب «للحساب صلاحيات» و«حظي بمكانة»، لا «يتمتع بصلاحيات» و«يتمتع بمكانة».
+  en: Write «للحساب صلاحيات» or «حظي بمكانة», not «يتمتع بصلاحيات» or «يتمتع بمكانة».
+rationale:
+  ar: التمتع الانتفاع واللذة، ونسبة الصلاحيات والمكانة إليه نقل لـ «enjoys».
+  en: «تمتّع» means delight and benefit; using it for powers and standing copies «enjoys».
+detect:
+  kind: judgment
+examples:
+- bad: يتمتع الحساب المميز بصلاحيات إضافية
+  good: للحساب المميز صلاحيات إضافية
+- bad: يتمتع الكاتب بمكانة عالية بين النقاد
+  good: للكاتب مكانة عالية بين النقاد
+exceptions:
+- التمتع بما يُستلذّ ويُنتفع به («تمتّع بإجازته»).
+added: '2026-11-19'

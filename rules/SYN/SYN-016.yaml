@@ -1,0 +1,35 @@
+id: SYN-016
+title:
+  ar: تقديم الاسم على الفعل في السرد
+  en: Noun-first sentences in narrative prose
+category: SYN
+severity: style
+scope: [editorial, technical]
+statement:
+  ar: ابدأ جملة السرد والخبر بالفعل (جملة فعلية) إذا كان الحدث هو المقصود، ولا تبدأها بمبتدأ جامد تليه أفعال مساعدة.
+  en: Start narrative and news sentences with the verb when the event is the point; do not build them on a fronted noun followed by auxiliaries.
+rationale:
+  ar: الجملة الفعلية تدفع المعنى، والبدء بالاسم في كل جملة محاكاة لترتيب «subject-verb» الإنجليزي.
+  en: The verbal sentence drives meaning forward; fronting the subject every time copies English subject-verb order.
+detect:
+  kind: judgment
+examples:
+- bad: الشركة قامت بإطلاق تحديث جديد للمنصة
+  good: أطلقت الشركة تحديثًا جديدًا للمنصة
+- bad: العديد من المستخدمين وجدوا صعوبة في الاستخدام
+  good: استصعب كثير من المستخدمين التطبيق
+- bad: هذا القرار سوف يؤدي إلى خلق فرص عمل جديدة
+  good: يُتيح هذا القرار فرص عمل جديدة
+- bad: الفريق يعمل على بذل جهود كبيرة من أجل تحسين الأداء
+  good: يبذل الفريق وسعه لتحسين الأداء
+exceptions:
+- الجملة الاسمية إذا كان المسند إليه محل الاهتمام أو في العناوين والتسميات.
+related: [SYN-002, SYN-003]
+evidence:
+- kind: quran
+  text: وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌ يَسْعَىٰ
+  source: سورة يس 20
+  note:
+    ar: السرد القرآني يبدأ بالفعل إذا كان الحدث هو المقصود.
+    en: Quranic narrative opens with the verb when the event is the point.
+added: '2026-11-06'

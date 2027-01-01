@@ -1,0 +1,98 @@
+{
+  "order_fa": {
+    "rule": "TELL-ORDER",
+    "title": {
+      "ar": "أمر، ثم «، فـ»، ثم نتيجته",
+      "en": "An order, then «، فـ», then its result"
+    },
+    "statement": {
+      "ar": "اجعل النتيجة غرض الأمر: «اضغط «تفعيل» لإظهار الزر في متجرك.» احذفها إذا أظهرتها الشاشة. الخبر الذي لا يتوقعه القارئ جملة وحده: «اضغط «إرسال». يصلك رقم البلاغ في رسالة نصية.»",
+      "en": "Put the result in the order as its purpose: «اضغط «تفعيل» لإظهار الزر في متجرك.» Leave it out when the screen shows it. Only news the reader could not guess is a sentence of its own: «اضغط «إرسال». يصلك رقم البلاغ في رسالة نصية.»"
+    },
+    "where": "in every text",
+    "why": "73 sentences in a help center written by a machine, none in 5,397 help sentences people wrote."
+  },
+  "fa_result": {
+    "rule": "TELL-FA",
+    "title": {
+      "ar": "نتيجة موصولة بـ«، فـ» ولا شرط قبلها",
+      "en": "A result joined by «، فـ» with no condition before it"
+    },
+    "statement": {
+      "ar": "أدخل النتيجة في الجملة نفسها: «يبقي الرابط الأسعار محدّثة.» أو صلها بـ«لذلك»: «يعرض المتجر سعر التوصيل قبل الدفع، لذلك لا يفاجأ عميلك.»",
+      "en": "Fold the result into the sentence itself: «يبقي الرابط الأسعار محدّثة.» Or join it with «لذلك»: «يعرض المتجر سعر التوصيل قبل الدفع، لذلك لا يفاجأ عميلك.»"
+    },
+    "where": "in interface and technical text, where it is not an order's result",
+    "why": "162 sentences in a help center written by a machine, 3 in 5,397 help sentences people wrote."
+  },
+  "chain": {
+    "rule": "TELL-JOIN",
+    "title": {
+      "ar": "جمل متتابعة، كل واحدة بفاعل آخر",
+      "en": "Clauses in a chain, each with another subject"
+    },
+    "statement": {
+      "ar": "اكتب جملتين، أو افصل بينهما بفاصلة بلا واو ولا فاء.",
+      "en": "Write two sentences, or separate them with a bare comma: no «و», no «فـ»."
+    },
+    "where": "in interface and technical text",
+    "why": "18 sentences in a help center written by a machine, 1 in 5,397 help sentences people wrote.",
+    "note": "A list of the reader's own actions is Arabic and stays."
+  },
+  "turn": {
+    "rule": "TELL-TURN",
+    "title": {
+      "ar": "التفات إلى القارئ بعد «، و»",
+      "en": "A turn to the reader after «، و»"
+    },
+    "statement": {
+      "ar": "ابدأ جملة جديدة.",
+      "en": "Start a new sentence."
+    },
+    "where": "in interface and technical text",
+    "why": "23 sentences in a help center written by a machine, 1 in 5,397 help sentences people wrote.",
+    "note": "A matter of voice: read the sentence."
+  },
+  "halves": {
+    "rule": "TELL-HALVES",
+    "title": {
+      "ar": "جمل من شطرين بينهما «، و»، تتكرر في النص",
+      "en": "Sentences of two halves joined by «، و», over and over"
+    },
+    "statement": {
+      "ar": "اكتب العلاقة بين الشطرين: غرض باللام، أو زمن بـ«بعد» و«عند»، أو سبب بـ«لأن»، أو وصف يدخل في الشطر الأول. والفكرة المستقلة جملة وحدها بلا واو.",
+      "en": "Write how the halves relate: a purpose with «لـ», a time with «بعد» or «عند», a cause with «لأن», a description folded into the first half. A separate idea is its own sentence, with no «و»."
+    },
+    "where": "in every text that holds three or more, when they are one sentence in ten",
+    "why": "9 to 10 of every hundred sentences models write; 1.4 in help pages people wrote, 1.5 in the news, 3.3 in a magazine's articles.",
+    "note": "One is Arabic; the number is the mark. Fix by the relation, vary the fixes, and count again."
+  },
+  "tour_open": {
+    "rule": "TELL-TOUR",
+    "title": {
+      "ar": "المقال يفتتح بالشاشة",
+      "en": "A text that opens on the screen"
+    },
+    "statement": {
+      "ar": "ابدأ بالهدف ثم مكان فعله: «لتخصيص خيارات الشحن في متجرك، فعّل الطرق التي تناسبك من اللوجستيات.»",
+      "en": "Open with the goal, then where to do it: «لتخصيص خيارات الشحن في متجرك، فعّل الطرق التي تناسبك من اللوجستيات.»"
+    },
+    "where": "in technical text, for the opening sentence",
+    "why": "A reader comes with a goal, and a tour of the screen makes them look for it. Not measured.",
+    "note": "The goal comes first, then where to do it."
+  },
+  "actor_doer": {
+    "rule": "TELL-ACTOR",
+    "title": {
+      "ar": "اسم فاعلًا للفعل",
+      "en": "A named actor as the doer of a verb"
+    },
+    "statement": {
+      "ar": "في نص المعونة الفاعل المعتاد هو القارئ. سمِّ المتجر أو طرفًا آخر حيث يحتاج القارئ أن يعرف من يعمل فقط.",
+      "en": "In help text the usual subject is the reader. Name the store or a third party only where the reader needs to know who acts."
+    },
+    "where": "when --actor names the actor",
+    "why": "A writer told to name the doer names the store in every sentence, and that reads like a machine too.",
+    "note": "A name is right where money, data sent out or a decision is meant."
+  }
+}

@@ -1,0 +1,23 @@
+id: LEX-051
+title:
+  ar: «الآخرين» المقحمة
+  en: «الآخرين» padded after a group
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: 'لا تزد «الآخرين» بعد اسم يدل على عموم الناس: «احترم خصوصية الناس»، لا «الأشخاص الآخرين».'
+  en: 'Do not add «الآخرين» after a word for people in general: «احترم خصوصية الناس», not «الأشخاص الآخرين».'
+rationale:
+  ar: «الأشخاص الآخرين» نقل لـ «other people»، و«الناس» تكفي.
+  en: «الأشخاص الآخرين» copies «other people»; «الناس» is enough.
+detect:
+  kind: judgment
+examples:
+- bad: احترم خصوصية الأشخاص الآخرين
+  good: احترم خصوصية الناس
+- bad: لا تشارك بيانات المستخدمين الآخرين
+  good: لا تشارك بيانات غيرك من المستخدمين
+exceptions:
+- المقابلة بين فريقين («بعضهم أيّد، والآخرون عارضوا»).
+added: '2026-11-19'

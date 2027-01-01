@@ -1,0 +1,41 @@
+id: SYN-008
+title:
+  ar: عطف المضافين على مضاف إليه واحد
+  en: Two nouns annexed to one genitive
+category: SYN
+severity: style
+scope: [all]
+statement:
+  ar: لا تعطف مضافين على مضاف إليه واحد. أضف الأول إلى الاسم والثاني إلى ضميره.
+  en: Do not coordinate two construct nouns over one genitive; annex the first to the noun and give the second its pronoun.
+rationale:
+  ar: «عرض وتعديل البيانات» نقل لـ «view and edit data». والفصل بين المتضايفين بمعطوف وارد في الشعر القديم لكنه قليل، والأوضح أن تضيف الأول وتعيد الضمير على الثاني.
+  en: «عرض وتعديل البيانات» mirrors "view and edit data". Separating a construct from its genitive by a coordinated noun is attested in classical verse but rare; annexing the first noun and giving the second a pronoun is clearer.
+detect:
+  kind: judgment
+  note: 'Needs parsing: a noun, «و» + noun, then a definite noun also matches ordinary coordination.'
+examples:
+- bad: عرض وتعديل البيانات
+  good: عرض البيانات وتعديلها
+- bad: تحديد وتأكيد الموقع
+  good: تحديد الموقع وتأكيده
+- bad: قراءة وكتابة الملفات
+  good: قراءة الملفات وكتابتها
+exceptions:
+- الفصل بين المتضايفين بمعطوف في الشعر، حيث يحتمله الوزن («بين جناحَي وصدرِ الطائر»).
+evidence:
+- kind: academy
+  text: إنتاج الطاقة الكهربائية ونقلها وتوزيعها [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «الفصل بين المضاف والمضاف إليه بالعطف»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/877
+  note:
+    ar: معجم الصواب يجعل إضافة الأول وإعادة الضمير على الثاني هو الأفصح.
+    en: Ranks annexing the first noun and using a pronoun for the rest as most eloquent.
+- kind: academy
+  text: الأصل في اللغة عدم الفصل بين المضاف والمضاف إليه
+  source: معجم الصواب اللغوي، مدخل «الفصل بين المضاف والمضاف إليه بالعطف»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/877
+  note:
+    ar: معجم الصواب ينص على أن الأصل منع الفصل بين المتضايفين.
+    en: States that the base rule forbids separating the two terms of an annexation.
+added: '2026-11-06'

@@ -1,0 +1,44 @@
+id: NUM-002
+title:
+  ar: المعدود من 11 إلى 99 مفردٌ منصوب
+  en: Nouns counted 11 to 99 are accusative singular
+category: NUM
+severity: error
+scope: [all]
+statement:
+  ar: المعدود بعد الأعداد من 11 إلى 99 وبعد ما انتهى بها من الأعداد الكبيرة مفردٌ منصوب على التمييز («15 عنصرًا»، «115 ملفًا»).
+  en: After 11 to 99 the counted noun is an accusative singular («15 عنصرًا»), as it is when a larger number ends in 11 to 99 («115 ملفًا»).
+rationale:
+  ar: الجمع بعد هذه الأعداد نقل لقاعدة الإنجليزية في جمع ما فوق الواحد.
+  en: A plural after these numbers copies the English rule of pluralising everything above one.
+detect:
+  kind: judgment
+examples:
+- bad: 15 عناصر
+  good: 15 عنصرًا
+- bad: 25 دقائق
+  good: 25 دقيقةً
+- bad: 11 مستخدمين
+  good: 11 مستخدمًا
+related: [NUM-001, NUM-003]
+evidence:
+- kind: quran
+  text: إِنِّى رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا
+  source: سورة يوسف 4
+  note:
+    ar: جاء معدود أحد عشر مفردًا منصوبًا.
+    en: The noun counted by eleven is an accusative singular.
+- kind: quran
+  text: لَهُۥ تِسْعٌ وَتِسْعُونَ نَعْجَةً
+  source: سورة ص 23
+  note:
+    ar: جاء معدود تسعة وتسعين مفردًا منصوبًا.
+    en: The noun counted by ninety-nine is an accusative singular.
+- kind: grammar
+  text: توجب القاعدة أن يكون تمييز ألفاظ العقود منصوبًا دائمًا.
+  source: 'معجم الصواب اللغوي، مدخل 1530: تسعين جندي'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/240
+  note:
+    ar: يعد المعجم «تسعين جنديًّا» الفصيحة.
+    en: The dictionary ranks «تسعين جنديًّا» as the eloquent form.
+added: '2026-11-06'

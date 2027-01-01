@@ -1,0 +1,43 @@
+id: MIC-004
+title:
+  ar: رسائل الخطأ بـ«تعذّر» لا «فشل»
+  en: Error messages with «تعذّر», not «فشل»
+category: MIC
+severity: calque
+report: house
+scope: [ui, technical]
+statement:
+  ar: اكتب رسائل الخطأ بصيغة العجز («تعذّر الاتصال»، «لم نتمكن من الحفظ»)، لا بـ«فشل» و«فشل في».
+  en: Error messages state incapacity («تعذّر الاتصال», «لم نتمكن من الحفظ»), not «فشل» or «فشل في».
+rationale:
+  ar: «فشل في» نقل لـ «failed to»، و«تعذّر» أفصح وألطف بالمستخدم.
+  en: «فشل في» translates failed to; «تعذّر» is more idiomatic and gentler on the user.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)[وف]?فشل(?:ت)?(?!\w)
+examples:
+- bad: فشل في الاتصال بالخادم
+  good: تعذّر الاتصال بالخادم
+- bad: فشلت عملية الحفظ
+  good: لم نتمكن من الحفظ
+- bad: قد فشل البناء
+  good: تعذّر البناء
+exceptions:
+- «فشل» اسمًا في سياق تحليلي («نسبة الفشل في الدفع»).
+evidence:
+- kind: dictionary
+  text: وتَعَذَّر عليه الأَمر لم يستقم وتَعَذَّر عليه الأَمر إِذا صعب وتعسر
+  source: ابن منظور، «لسان العرب»، مادة «عذر»
+  url: https://www.maajim.com/dictionary/%D8%AA%D8%B9%D8%B0%D8%B1
+  note:
+    ar: تريد رسالة الخطأ معنى «تعذّر» في المعاجم القديمة، أي امتناع الأمر وصعوبته.
+    en: In the classical lexicon «تعذّر» means a thing could not be done, the exact sense an error message needs.
+- kind: dictionary
+  text: فَشِل الرجل فَشَلاً فهو فَشِل كَسِلَ وضعُف وتراخَى وجَبُن
+  source: ابن منظور، «لسان العرب»، مادة «فشل»
+  url: https://www.maajim.com/dictionary/%D9%81%D8%B4%D9%84
+  note:
+    ar: أصل «فشل» الضعف والجبن، لا الإخفاق في عمل.
+    en: The root sense of «فشل» is weakness and cowardice, not failing at a task.
+added: '2026-11-06'

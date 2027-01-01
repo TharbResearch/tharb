@@ -1,0 +1,19 @@
+id: SYN-035
+title:
+  ar: «ينبغي على»
+  en: «ينبغي» with «على»
+ar: تعدية «ينبغي» بـ«على» وردت عند ابن القيم والسيوطي، و«ينبغي لك» أكثرها.
+en: «ينبغي» governed with «على» occurs in Ibn al-Qayyim and al-Suyuti; «ينبغي لك» is the more common form.
+evidence:
+- kind: grammar
+  text: وقدم واحدا وهو مفعول ينبغي عليه
+  source: إعراب القرآن للسيوطي
+  note:
+    ar: السيوطي يجعل الاسم المتقدم مفعول «ينبغي»، وتعدّيته بـ«على» كما في «ينبغي عليه».
+    en: Al-Suyuti takes the fronted noun as the object of «ينبغي», the verb being made transitive by «على», as in «ينبغي عليه».
+- kind: prose
+  text: على قولين ينبغي عليهما
+  source: زاد المعاد (ابن القيم)
+  note:
+    ar: ابن القيم يقول «على قولين ينبغي عليهما»، أي يليق بكل واحد منهما، فالفعل يتعدى بـ«على».
+    en: 'Ibn al-Qayyim writes «على قولين ينبغي عليهما», meaning both opinions are fitting: the verb takes whom it befits with «على».'

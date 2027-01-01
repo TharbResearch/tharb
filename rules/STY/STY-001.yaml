@@ -1,0 +1,53 @@
+id: STY-001
+title:
+  ar: الإيجاز
+  en: Concision
+category: STY
+severity: style
+scope: [all]
+statement:
+  ar: احذف كل كلمة يبقى المعنى بدونها تامًا («هنا» في الزر، «من أجل»، «لقد»، تكرار الضمير والصفة).
+  en: Remove every word whose removal leaves the meaning intact («هنا» on a button, «من أجل», «لقد», repeated pronouns and adjectives).
+rationale:
+  ar: الكلمة الزائدة في الواجهة تكلفة إدراكية على المستخدم، والإيجاز كفاءة لا زينة.
+  en: An extra word in an interface is cognitive cost; brevity is usability, not ornament.
+detect:
+  kind: judgment
+examples:
+- bad: يرجى القيام بالنقر هنا لمشاهدة التفاصيل
+  good: اضغط لعرض التفاصيل
+- bad: اضغط هنا من أجل مشاهدة السجلات
+  good: عرض السجلات
+- bad: لقد وصلتك الآن رسالة جديدة من أجلك
+  good: وصلتك رسالة جديدة
+- bad: اختر أحد الخيارات المتاحة من القائمة التالية
+  good: اختر ما يناسبك
+- bad: مدرب محترف في مجال الترجمة
+  good: مدرب ترجمة محترف
+exceptions:
+- «هنا» في جملة تشير إلى رابط مجاور يحمل النص.
+- الإطناب الذي يقتضيه المقام، كتكرار التحذير وتفصيل الشروط في النص القانوني.
+related: [LEX-003, LEX-007]
+evidence:
+- kind: rhetoric
+  text: هو إدخالك فى الكلام لفظا لو أسقطته لكان الكلام تاما
+  source: أبو هلال العسكري، «الصناعتين»، باب حدود البلاغة (الحشو)
+  url: https://usul.ai/t/sinacatayn/48
+  note:
+    ar: تأخذ القاعدة بقول العسكري إن من الحشو المذموم كلَّ لفظ يتم الكلام بإسقاطه.
+    en: Al-Askari defines blameworthy padding as any word whose removal leaves the sentence complete, which is the rule itself.
+- kind: rhetoric
+  text: وما تجاوز مقدار الحاجة فهو فضل داخل فى باب الهذر والخطل
+  source: أبو هلال العسكري، «الصناعتين»، الباب الخامس في الإيجاز
+  url: https://usul.ai/t/sinacatayn/173
+  note:
+    ar: ينقل العسكري عن أصحاب الإيجاز أن ما زاد على قدر الحاجة هذر.
+    en: Al-Askari reports the partisans of concision counting whatever exceeds the need as idle verbiage.
+- kind: rhetoric
+  text: ما الايجاز عندك قال حذف الفضول وتقريب البعيد
+  source: الجاحظ، «البيان والتبيين»، عن المفضل الضبي
+  url: https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86_%D9%88%D8%A7%D9%84%D8%AA%D8%A8%D9%8A%D9%8A%D9%86
+  note:
+    ar: ينقل الجاحظ تعريف الإيجاز بحذف الفضول، كما تطلب القاعدة.
+    en: Al-Jahiz records concision defined as cutting the superfluous, which is what the rule asks.
+added: '2026-11-06'

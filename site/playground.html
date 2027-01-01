@@ -1,0 +1,101 @@
+<section id="playground" aria-labelledby="play-title" data-rules="{data}" inert>
+  <svg xmlns="http://www.w3.org/2000/svg" hidden aria-hidden="true">
+    <symbol id="copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="13" height="13" rx="2" />
+      <path d="M15 5V4q0-2-2-2H4Q2 2 2 4v9q0 2 2 2h1" />
+    </symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6" /></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6" /></symbol>
+    <symbol id="undo" viewBox="0 0 24 24"><path d="M4 10h10a6 6 0 1 1 0 12h-3M4 10l6-6m-6 6 6 6" /></symbol>
+    <symbol id="book" viewBox="0 0 24 24">
+      <path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14" />
+    </symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+    <symbol id="doc" viewBox="0 0 24 24">
+      <path d="M14 2H5q-1 0-1 2v16q0 2 2 2h12q2 0 2-2V8l-6-6v6h6M8 13h8m-8 4h6" />
+    </symbol>
+
+    <symbol id="external" viewBox="0 0 24 24"><path d="M18 18 5 5M5 16V5h11" /></symbol>
+    <symbol id="erase" viewBox="0 0 24 24">
+      <path d="M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7" />
+    </symbol>
+  </svg>
+  <div class="play-intro">
+    <h2 id="play-title">{title}</h2>
+    <p>{hint}</p>
+  </div>
+  <div class="work">
+    <div class="paper">
+      <div class="toolbar">
+        <label class="sample"
+          ><svg><use href="#doc" /></svg><span id="sampleName">{first_example}</span><svg><use href="#down" /></svg>
+          <select aria-label="{example}" id="samples"></select
+        ></label>
+        <div class="icons">
+          <button id="back" title="{undo}" aria-label="{undo}" disabled>
+            <svg class="mirror"><use href="#undo" /></svg>
+          </button>
+          <button id="clear" title="{clear}" aria-label="{clear}">
+            <svg><use href="#erase" /></svg>
+          </button>
+          <button id="clipboard" aria-label="{copy}">
+            <svg><use href="#copy" /></svg><span>{copy}</span>
+          </button>
+        </div>
+      </div>
+      <div class="writing" lang="ar" dir="rtl">
+        <div id="marks" aria-hidden="true"></div>
+        <textarea
+          id="source"
+          maxlength="6000"
+          aria-label="{text}"
+          spellcheck="false"
+          placeholder="{placeholder}"
+        >مرحبًا سارة،
+
+تم حفظ التغييرات بنجاح. في المرّة المقبلة التي تسجّلين فيها الدخول، سيتم إرسال الرمز إلى بريدك الإلكتروني الجديد.
+
+في حالة حدوث خطأ، راسلينا من صفحة المساعدة وسنردّ عليك خلال ساعة واحدة.</textarea>
+        <div id="preview" hidden></div>
+      </div>
+      <div class="paperFoot">
+        <div class="modes">
+          <button id="edit" aria-pressed="true">{edit}</button
+          ><button id="compare" aria-pressed="false">{preview}</button>
+        </div>
+        <span id="count"></span>
+      </div>
+    </div>
+    <aside>
+      <div class="reviewHead">
+        <h2>{review}</h2>
+        <div class="paging">
+          <button id="prev" aria-label="{prev}">
+            <svg class="mirror"><use href="#next" /></svg></button
+          ><span id="position"></span
+          ><button id="forward" aria-label="{next}">
+            <svg><use href="#next" /></svg>
+          </button>
+        </div>
+      </div>
+      <div id="panel" aria-live="polite"></div>
+      <div class="all"><button id="applyAll">{accept_all}</button></div>
+    </aside>
+  </div>
+  <div class="status">
+    <label class="spell-check"><input id="spelling" type="checkbox" /> {spelling}</label>
+    <span id="info"></span>
+  </div>
+  <section id="agentReview" hidden aria-label="{agent_review}">
+    <button type="button" id="reviewWithSkill">{agent_review}</button>
+    <div id="challenge"></div>
+    <p id="agentStatus" role="status"></p>
+    <div id="agentEdits"></div>
+  </section>
+  <details id="method">
+    <summary>{method}</summary>
+    <p>{about}</p>
+    <a href="{guide_url}">{guide}</a>
+  </details>
+  <div id="toast" role="status" hidden></div>
+</section>

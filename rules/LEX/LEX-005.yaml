@@ -1,0 +1,54 @@
+id: LEX-005
+title:
+  ar: أسماء وصفات عربية بمعانٍ إنجليزية
+  en: Arabic nouns and adjectives used in an English sense
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: 'لا تحمل الاسم أو الصفة العربية معنى نظيرها الإنجليزي إذا كان للمعنى لفظ عربي: «الصعوبات» و«العقبات» لا «التحديات»، «المزايا والعيوب» لا «الإيجابيات والسلبيات»، «طيبة» لا «إيجابية»، «سليمة» لا «صحية» لغير البدن، «يسير» لا «متواضع» للقليل، «مبادئ» لا «قيم جوهرية».'
+  en: 'Do not load an Arabic noun or adjective with the sense of its English counterpart when Arabic has a word for it: «الصعوبات» and «العقبات», not «التحديات»; «المزايا والعيوب», not «الإيجابيات والسلبيات»; «طيبة», not «إيجابية»; «سليمة», not «صحية» for anything but the body; «يسير», not «متواضع» for little; «مبادئ», not «قيم جوهرية».'
+rationale:
+  ar: التحدي عند العرب للمبارزة، والتواضع نقيض التكبر لا نقيض القلة، والبسيط هو الواسع المنبسط.
+  en: In Arabic usage تحدي is a duel, تواضع is the opposite of arrogance not of scarcity, and بسيط means wide and spread out.
+detect:
+  kind: judgment
+  note: Every listed word has legitimate senses; only the English-sense use is a violation. Several are accepted in modern MSA.
+examples:
+- bad: مواجهة التحديات التقنية
+  good: تذليل العقبات التقنية
+- bad: مدرسة التصميم
+  good: مذهب التصميم
+- bad: الإيجابيات والسلبيات
+  good: المزايا والعيوب
+- bad: إيجابيات العرض وسلبياته
+  good: محاسن العرض ومساوئه
+- bad: كانت تجربة إيجابية
+  good: كانت تجربة طيبة
+- bad: كن إيجابيًا
+  good: تفاءل
+- bad: بيئة عمل صحية
+  good: بيئة عمل سليمة
+- bad: دخل متواضع
+  good: دخل يسير
+- bad: حاز مباركة الإدارة
+  good: نال تأييد الإدارة
+- bad: القيم الجوهرية للمنصة
+  good: مبادئ المنصة
+- bad: نرحب بتغذيتكم الراجعة
+  good: نرحب بآرائكم
+exceptions:
+- المعنى العربي الأصلي للفظ («تواضع العالم»، «نسيج بسيط»).
+- «الإيجاب» و«السلب» بمعنى الإثبات والنفي («الصفات السلبية»، «جملة موجبة»).
+- المصطلح العلمي المستقر («القيمة في الرياضيات والبرمجة»، «التغذية الراجعة» في الهندسة).
+- «استثنائي» بمعنى خارج عن القاعدة («حالة استثنائية»).
+related: [LEX-056, LEX-004]
+evidence:
+- kind: dictionary
+  text: تَحَدَّيْتُ فلاناً إِذا بارَيْته في فعل ونازَعْته الغَلَبةَ
+  source: لسان العرب، مادة حدا
+  url: https://www.maajim.com/dictionary/%D8%AD%D8%AF%D8%A7
+  note:
+    ar: أصل التحدي المباراة ومنازعة الغلبة، لا الصعوبة التي تعترض العمل.
+    en: The original sense of تحدٍّ is contending with someone for victory, not a difficulty.
+added: '2026-11-06'

@@ -1,0 +1,33 @@
+id: LEX-031
+title:
+  ar: «فقد حياته» بمعنى مات
+  en: «فقد حياته» for died
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب «مات» و«قُتل» و«تُوفّي»، لا «فقد حياته» و«فقدوا أرواحهم».
+  en: Write «مات», «قُتل» or «تُوفّي», not «فقد حياته» or «فقدوا أرواحهم».
+rationale:
+  ar: العبارة نقل لـ «lost his life»، والعربية تسمّي الموت بأفعاله.
+  en: The phrase copies «lost his life»; Arabic names death with its own verbs.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)(?:فقد|فقدت|فقدوا|يفقد|تفقد|يفقدون)\s+(?:\S+\s+){0,3}?(?:حياته|حياتها|حياتهم|حياتهما|أرواحهم|أرواحهن)(?!\w)(?!\s+ال)
+  note: Flags a form of «فقد» followed within three words by «حياته» or «أرواحهم», unless an adjective follows («حياته المهنية»).
+examples:
+- bad: فقد ثلاثة أشخاص حياتهم في الحادث
+  good: مات في الحادث ثلاثة أشخاص
+- bad: فقد الجندي حياته في المعركة
+  good: قُتل الجندي في المعركة
+exceptions:
+- المجاز الذي مقصوده ضياع نمط من العيش («فقد حياته الهادئة في المدينة»).
+evidence:
+- kind: quran
+  text: لَّوْ كَانُوا۟ عِندَنَا مَا مَاتُوا۟ وَمَا قُتِلُوا۟
+  source: سورة آل عمران 156
+  note:
+    ar: القرآن يسمي الموت في السفر والغزو بـ«ماتوا» و«قُتلوا». العربية تسمي الموت بأفعاله.
+    en: 'The Qur''an names death on a journey or in battle with the verbs «ماتوا» and «قُتلوا»: Arabic names death by its verbs.'
+added: '2026-11-19'

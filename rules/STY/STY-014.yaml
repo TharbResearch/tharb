@@ -1,0 +1,35 @@
+id: STY-014
+title:
+  ar: «كن حذرًا» بدل «احذر»
+  en: «كن حذرًا» for «احذر»
+category: STY
+severity: style
+scope: [all]
+statement:
+  ar: 'إذا وجد للصفة فعل يؤدي معناها فاستعمل الفعل: «احذر»، لا «كن حذرًا».'
+  en: 'When the adjective has its own verb, use the verb: «احذر», not «كن حذرًا».'
+rationale:
+  ar: «كن» مع الصفة تركيب عربي صحيح، والفعل حين يؤدي المعنى أوجز وأقوى.
+  en: «كن» with an adjective is sound Arabic; where a verb carries the meaning, it is shorter and stronger.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?(?:كن|كوني|كونوا)\s+(?:حذرا|حذرة|حذرين|حذرات)(?!\w)
+  - (?<!\w)[وف]?لا\s+(?:تكن|تكوني|تكونوا)\s+(?:مترددا|مترددة|مترددين)(?!\w)
+  note: Flags «كن حذرًا» and «لا تكن مترددًا» in their forms.
+examples:
+- bad: كن حذرًا عند مشاركة رمز التحقق
+  good: احذر عند مشاركة رمز التحقق
+- bad: لا تكن مترددًا في سؤالنا
+  good: اسألنا متى شئت
+exceptions:
+- الصفة التي ليس لها فعل يؤدي معناها («كونوا قوامين بالقسط»).
+evidence:
+- kind: academy
+  text: ٢ - احْذر صديق السوء [فصيحة]
+  source: 'معجم الصواب اللغوي، مدخل 339: تعدية الأفعال بحرف الجرّ «من»، وهي متعدية بنفسها'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/895
+  note:
+    ar: يرتب المعجم التحذير بالفعل «احذر» على مفعوله فصيحًا.
+    en: The dictionary ranks the warning carried by the verb «احذر» with its object as eloquent.
+added: '2026-11-19'

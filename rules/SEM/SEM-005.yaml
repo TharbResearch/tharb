@@ -1,0 +1,39 @@
+id: SEM-005
+title:
+  ar: «متورّط» للفاعل المختار
+  en: «متورط» (caught in a predicament) for a willing participant
+category: SEM
+severity: calque
+scope: [all]
+statement:
+  ar: «المتورّط» اسم من وقع في ورطة لا مخرج له منها، لا اسم من اختار الفعل. اكتب «ضالع في» أو «شارك في» أو «اشترك في».
+  en: «متورط» is someone caught in a predicament with no way out, so it does not describe someone who chose to act; use «ضالع في», «شارك في» or «اشترك في».
+rationale:
+  ar: «تورّط في» بمعنى «شارك» نقلٌ لـ «involved in». أما الورطة فأصلها الهلكة والأرض التي لا طريق فيها.
+  en: «تورط في» in the sense of took part translates involved in; a ورطة is originally ruin, or land with no path through it.
+detect:
+  kind: judgment
+  note: The word is correct for someone trapped in a situation; only the willing-participant sense is flagged.
+examples:
+- bad: قُبض على المتورطين في الاحتيال
+  good: قُبض على الضالعين في الاحتيال
+- bad: تورط الموظف في تسريب البيانات
+  good: شارك الموظف في تسريب البيانات
+exceptions:
+- من وقع في أمر لم يقصده ولا مخرج له منه («تورّط في دين لا يقدر على وفائه»).
+evidence:
+- kind: dictionary
+  text: وتورَّط فلان في الأَمر واسْتَوْرَطَ فيه إِذا ارْتَبَك فيه فلم يسْهُل له المخرج منه
+  source: لسان العرب، مادة ورط
+  url: https://www.maajim.com/dictionary/%D9%88%D8%B1%D8%B7
+  note:
+    ar: التورط في أصله الارتباك في أمر لا مخرج منه، لا المشاركة عن اختيار.
+    en: تورط originally means being entangled with no way out, not choosing to take part.
+- kind: dictionary
+  text: والورطة الهَلَكةُ
+  source: لسان العرب، مادة ورط
+  url: https://www.maajim.com/dictionary/%D9%88%D8%B1%D8%B7
+  note:
+    ar: أصل الورطة الهلكة، كما تقول القاعدة.
+    en: The original sense of ورطة is ruin, as the rule says.
+added: '2026-11-06'

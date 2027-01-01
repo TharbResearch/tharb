@@ -1,0 +1,90 @@
+id: SYN-001
+title:
+  ar: «تمّ» مع المصدر بدل الفعل
+  en: «تم» plus a verbal noun instead of a verb
+category: SYN
+severity: calque
+scope: [all]
+statement:
+  ar: لا تبنِ الفعل بـ«تمّ» وتصاريفها مع المصدر («تمّ الحفظ»، «يتمّ التحديث»، «تمّ التحويل بنجاح»). استعمل الفعل نفسه مبنيًا للمجهول أو للمعلوم، في كل النطاقات.
+  en: Do not build a verb from «تم» or its forms plus a verbal noun («تم الحفظ», «يتم التحديث», «تم التحويل بنجاح»); use the verb itself, passive or active, in every scope.
+rationale:
+  ar: «تمّ الحفظ» محاكاة لـ «has been saved»، والعربية تبني للمجهول بالصيغة نفسها.
+  en: «تم الحفظ» mirrors "has been saved"; Arabic forms the passive in the verb itself.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)(?!(?<=لم )تمت\s)(?![وفل]?(?:[يت])?تمت?\s+[^.،؛\n]{0,40}?\sإلا(?!\w))[وفل]?(?:[يت]|س[يت])?تمت?\s+(?!تمام)(?:ال)?(?:ت[ء-ي]{2}ي[ء-ي]|الت[ء-ي]ا?[ء-ي]{2}|إ[ء-ي]{1,2}ا[ء-ي]|ا[ء-ي]ت[ء-ي]ا[ء-ي]|ان[ء-ي]{2}ا[ء-ي]|است[ء-ي]{1,2}ا[ء-ي]|م[ء-ي]ا[ء-ي]{2}ة|(?:حفظ|حذف|دفع|رفض|قبول|نشر|نسخ|نقل|فتح|غلق|شحن|بيع|شراء|بحث|ربط|رفع|دمج|فحص|حجز|حظر|منع|سحب|عرض|بدء|صرف|خصم|زيارة|كتابة|قراءة|ضغط|نقر|عمل|عملية|عثور|وصول|دخول|خروج)(?!(?:[ء-ي]{2}|ة)))
+  note: Flags «تم»، «تمت»، «يتم»، «سيتم» directly before a word shaped like a verbal noun (derived-form patterns such as تفعيل، إفعال، افتعال، استفعال، مفاعلة, and a closed list of common form-I nouns). The full verb «تمّ» (was completed) before an ordinary noun, «لا يتم ... إلا ...», and «لم تمت» (did not die), are not flagged.
+examples:
+- bad: تم حفظ التغييرات بنجاح
+  good: حُفظت التغييرات
+- bad: تم حذف الملف
+  good: حُذف الملف
+- bad: يتم التحديث كل ساعة
+  good: يُحدَّث كل ساعة
+- bad: تمت عملية التحويل
+  good: حُوّل المبلغ
+- bad: تم التحويل بنجاح
+  good: أُرسل المبلغ
+- bad: تمت إضافة المنتج إلى السلة
+  good: أُضيف المنتج إلى السلة
+- bad: لقد تم استلام رسالة جديدة
+  good: وصلتك رسالة جديدة
+- bad: لم يتم العثور على الملف
+  good: لم نجد الملف
+- bad: سيتم إرسال الرمز إلى بريدك
+  good: سنرسل الرمز إلى بريدك
+exceptions:
+- «تمّ» فعلًا تامًّا بمعنى كمُل وبلغ غايته، وهو الشائع في القديم («تمّ البدر»، «تمّ الشهر»، «تمّ نسكه»، «لا تتمّ صلاة أحدكم»). العبرة بمعنى الكمال لا بنوع الاسم بعد «تمّ».
+- '«أتمّ» متعديًا بمعنى أكمل، ولو وقع مفعوله مصدرًا لعمل طويل يُقصد إكماله (﴿وَأَتِمُّوا۟ ٱلْحَجَّ﴾ [البقرة: 196]، ﴿أَن يُتِمَّ ٱلرَّضَاعَةَ﴾ [البقرة: 233]، «أتمّ الطالب حفظ المتن»).'
+- «لا يتمّ كذا إلا بكذا» لبيان شرط الكمال («لا يتمّ البيت إلا بسقفه»).
+related: [SYN-002, MIC-003]
+evidence:
+- kind: quran
+  text: وَقُضِىَ ٱلْأَمْرُ
+  source: سورة هود 44
+  note:
+    ar: التنزيل يبني للمجهول بالفعل نفسه دون «تمّ» مع المصدر.
+    en: The Quran forms the passive in the verb itself, with no «تم» plus verbal noun.
+- kind: quran
+  text: وَتَمَّتْ كَلِمَتُ رَبِّكَ
+  source: سورة الأنعام 115
+  note:
+    ar: «تمّ» في التنزيل فعل تامّ بمعنى كمل. هذا المعنى مستثنى من القاعدة.
+    en: In the Quran «تم» is a full verb meaning "was completed", the use the rule exempts.
+acceptable_arabic:
+  ar: «تمّ» فعلًا تامًّا بمعنى كمُل، وفاعله المصدر («تم نسكه»، «لا تتم صلاة أحدكم») حديث أصيل. والقاعدة في «تمّ» الذي يحل محل الفعل المبني للمجهول.
+  en: «تمّ» as a full verb meaning was completed, with the event noun as its subject («تم نسكه», «لا تتم صلاة أحدكم»), is classical; the rule is about «تمّ» in place of a passive verb.
+  evidence:
+  - kind: hadith
+    text: من ذبح بعد الصلاة تم نسكه
+    source: صحيح البخاري، كتاب الأضاحي
+    note:
+      ar: '«تم نسكه»: «تم» فعل تام بمعنى كمُل، وفاعله المصدر «نسكه» في حديث الأضاحي.'
+      en: In «تم نسكه» the verb «تم» is a full completion verb, and the event noun «نسكه» is its subject.
+  - kind: hadith
+    text: إنها لا تتم صلاة أحدكم حتى يسبغ الوضوء
+    source: سنن أبي داود، كتاب الصلاة
+    note:
+      ar: '«لا تتم صلاة أحدكم»: «تتم» فعل كمال، وفاعله المصدر «صلاة» (أي: لا تكتمل).'
+      en: The negated «تتم» in «لا تتم صلاة أحدكم» is a completion verb with the event noun «صلاة» as its subject.
+  - kind: hadith
+    text: ولا يتم البيع إذا كان فيه شرط
+    source: سنن الترمذي، كتاب البيوع
+    note:
+      ar: '«ولا يتم البيع إذا كان فيه شرط»: «تم» فعل كمال وفاعله المصدر «البيع»، في حكمٍ على شروط البيع.'
+      en: In this ruling «يتم البيع» is the completion verb, and the event noun «البيع» is its subject.
+  - kind: prose
+    text: ولما تمت البيعة، رجع عثمان
+    source: زاد المعاد (ابن القيم)
+    note:
+      ar: '«لما تمت البيعة» في السرد التاريخي: «تمت» فعل كمال وفاعله المصدر «البيعة».'
+      en: Historical narrative runs «تمت البيعة», the completion verb with the event noun as subject.
+  - kind: prose
+    text: وتمت الموافقة بينه وبينه على تعجيل ألفي ألف درهم
+    source: تجارب الأمم (مسكويه)
+    note:
+      ar: '«تمت الموافقة بينه وبينه»: «تمت» فعل كمال، وفاعلها المصدر «الموافقة».'
+      en: The chronicle reports the pact concluded with «تمت الموافقة», the completion verb whose subject is the event noun.
+added: '2026-11-06'

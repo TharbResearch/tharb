@@ -1,0 +1,49 @@
+id: LEX-011
+title:
+  ar: «على صعيد» رابطًا
+  en: «على صعيد» as a connector
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: لا تنقل المجال بـ«على صعيد آخر» و«على الصعيد المحلي». استعمل «أمّا ... فـ» أو «وفي ...» أو اذكر المجال مباشرة.
+  en: Do not introduce a field with «على صعيد آخر» or «على الصعيد المحلي»; use «أمّا ... فـ», «وفي ...», or name the field directly.
+rationale:
+  ar: هذا القالب ترجمة لـ «on another level» و«on the local front»، و«الصعيد» في العربية وجه الأرض.
+  en: The frame translates on another level and on the local front; in Arabic «الصعيد» is the face of the earth.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?على\s+(?:الصعيد\s+ال[ء-ي]+ية?(?!\w)|صعيد\s+(?!الأرض|الثرى|واحد)[ء-ي]+)
+  note: Flags «على الصعيد» before a nisba adjective and «على صعيد» before another word; «على صعيد الأرض» (on the face of the earth) is not flagged.
+examples:
+- bad: على صعيد آخر، ارتفعت أسعار الشحن
+  good: أما الشحن فارتفعت أسعاره
+- bad: على الصعيد المحلي افتتحنا فرعين
+  good: وفي الداخل افتتحنا فرعين
+- bad: حققنا تقدمًا على صعيد الجودة
+  good: تقدمنا في الجودة
+exceptions:
+- '«الصعيد» بمعنى وجه الأرض (﴿صَعِيدًا طَيِّبًا﴾ [النساء: 43])، واسمًا لإقليم.'
+related: [LEX-008]
+evidence:
+- kind: dictionary
+  text: وقيل وجه الأَرض لقوله تعالى فَتُصْبِحَ صَعِيداً زَلَقاً
+  source: لسان العرب، مادة صعد
+  url: https://www.maajim.com/dictionary/%D8%B5%D8%B9%D9%8A%D8%AF
+  note:
+    ar: أصل الصعيد وجه الأرض، كما تقول القاعدة.
+    en: The original sense of صعيد is the face of the earth, as the rule says.
+- kind: quran
+  text: فَتَيَمَّمُوا۟ صَعِيدًا طَيِّبًا
+  source: سورة النساء 43
+  note:
+    ar: الصعيد في القرآن التراب ووجه الأرض.
+    en: In the Quran صعيد is earth or soil.
+- kind: quran
+  text: أَمَّا ٱلسَّفِينَةُ فَكَانَتْ لِمَسَٰكِينَ
+  source: سورة الكهف 79
+  note:
+    ar: الموضوع في الشاهد بـ«أمّا... فـ»، وهو البديل الذي توصي به القاعدة.
+    en: The topic is introduced with «أمّا... فـ», the alternative the rule recommends.
+added: '2026-11-06'

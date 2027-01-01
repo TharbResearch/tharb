@@ -1,0 +1,47 @@
+id: SEM-004
+title:
+  ar: «نفذ» بمعنى «نفِد»
+  en: «نفذ» (passed through) for «نفد» (ran out)
+category: SEM
+severity: error
+scope: [all]
+statement:
+  ar: اكتب «نفِد» بالدال لما فني وانتهى («نفِدت الكمية»، «حتى نفاد المخزون»)، و«نفذ» بالذال لما مضى وخرق أو أُمضي («نفذ السهم»، «نُفّذ الطلب»).
+  en: «نفد» with dal means ran out («نفدت الكمية», «حتى نفاد المخزون»); «نفذ» with dhal means passed through or was carried out («نفذ السهم», «نُفّذ الطلب»).
+rationale:
+  ar: الكلمتان تتقاربان في النطق، والخلط بينهما يقلب المعنى من الانتهاء إلى الإمضاء.
+  en: The two sound alike, and swapping them turns ran out into was carried out.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)[وف]?(?:قد\s+)?(?:نفذ|نفذت|ينفذ|تنفذ)\s+(?:ال)?(?:كمية|كميات|مخزون|رصيد|رصيدك|مال|أموال|بطارية|صبر|صبري|تذاكر|مقاعد|وقود|حصة|سعة|مساحة|نسخ|باقة|باقتك)(?!\w)
+  - (?<!\w)[وفلب]?(?:نفاذ|ينفذ|تنفذ)\s+(?:ال)?(?:كمية|كميات|مخزون|رصيد|رصيدك|صبر|باقة|باقتك|تذاكر|مقاعد)(?!\w)
+  - (?<!\w)(?:نفذت|نفذ)\s+(?:ال)?(?:كمية|كميات)
+examples:
+- bad: نفذت الكمية
+  good: نفدت الكمية
+- bad: العرض سارٍ حتى نفاذ الكمية
+  good: العرض سارٍ حتى نفاد الكمية
+- bad: نفذ رصيدك
+  good: نفد رصيدك
+evidence:
+- kind: quran
+  text: لَنَفِدَ ٱلْبَحْرُ قَبْلَ أَن تَنفَدَ كَلِمَٰتُ رَبِّى
+  source: سورة الكهف 109
+  note:
+    ar: «نفد» بالدال في القرآن للفناء والانتهاء.
+    en: In the Quran نفد with dal means to run out.
+- kind: quran
+  text: مَا عِندَكُمْ يَنفَدُ
+  source: سورة النحل 96
+  note:
+    ar: شاهد آخر على «ينفد» بمعنى يفنى.
+    en: Another instance of ينفد meaning to be used up.
+- kind: academy
+  text: 'أما الفعل «نَفَذَ» بالذال المنقوطة، فمعناه: مضى وجرى، أو اخترق.'
+  source: معجم الصواب اللغوي، مدخل «نفذت الطبعة»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/756
+  note:
+    ar: يفرق المعجم بين «نفد» للفناء و«نفذ» للمضي والاختراق.
+    en: The dictionary separates نفد, to run out, from نفذ, to pass or pierce.
+added: '2026-11-06'

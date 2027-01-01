@@ -1,0 +1,31 @@
+id: LEX-017
+title:
+  ar: «عندما يتعلق الأمر بـ»
+  en: «عندما يتعلق الأمر بـ»
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: قدم الموضوع بـ«أمّا… فـ» أو اذكره مباشرة، لا بـ«عندما يتعلق الأمر بـ».
+  en: Introduce the topic with «أمّا… فـ» or name it directly, not with «عندما يتعلق الأمر بـ».
+rationale:
+  ar: العبارة ترجمة حرفية لـ «when it comes to» تجعل الظرف الزماني أداةً لتقديم الموضوع.
+  en: The phrase translates when it comes to word for word and turns a time clause into a topic marker.
+detect:
+  kind: lexical
+  patterns:
+  - عندما\s+يتعلق\s+الأمر
+examples:
+- bad: عندما يتعلق الأمر بالأسعار، نحن الأفضل
+  good: أما الأسعار فلا ينافسنا فيها أحد
+- bad: نحرص على الدقة عندما يتعلق الأمر بالبيانات
+  good: نحرص على دقة البيانات
+related: [SYN-036]
+evidence:
+- kind: quran
+  text: فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ
+  source: سورة الضحى 9
+  note:
+    ar: الموضوع في الشاهد بـ«أمّا... فـ»، وهو البديل الذي توصي به القاعدة.
+    en: The topic is introduced with «أمّا... فـ», as the rule recommends.
+added: '2026-11-06'

@@ -1,0 +1,37 @@
+id: LEX-007
+title:
+  ar: عبارات الحشو المنقولة
+  en: Calqued padding phrases
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: احذف العبارات التي تنقل حشو الإنجليزية («في حالة حدوث»، «حقيقة أن»، «المذكورة أعلاه»، «في هذه اللحظة الحالية»)، واستعمل الظرف أو أداة الشرط أو الربط المباشر.
+  en: Drop phrases that carry English padding («في حالة حدوث», «حقيقة أن», «المذكورة أعلاه», «في هذه اللحظة الحالية») and use an adverb, a conditional particle or a direct link.
+rationale:
+  ar: هذه العبارات ترجمة لـ «in case of» و«the fact that» و«aforementioned» و«at this moment» تزيد اللفظ دون معنى.
+  en: These translate in case of, the fact that, aforementioned and at this moment; they add words, not meaning.
+detect:
+  kind: lexical
+  patterns:
+  - في\s+حالة\s+حدوث
+  - (?<!\w)[وب]?حقيقة\s+أن(?!\w)
+  - المذكورة?\s+أعلاه
+  - في\s+هذه\s+اللحظة\s+الحالية
+examples:
+- bad: في حالة حدوث حالة طوارئ
+  good: عند الطوارئ
+- bad: في حالة حدوث خطأ
+  good: إذا حدث خطأ
+- bad: بسبب حقيقة أن الخدمة متوقفة
+  good: لأن الخدمة متوقفة
+- bad: تأكد من حقيقة أن الملف محفوظ
+  good: تأكد أن الملف محفوظ
+- bad: العناصر المذكورة أعلاه
+  good: العناصر السابقة
+- bad: في هذه اللحظة الحالية
+  good: الآن
+exceptions:
+- «في الحقيقة» ظرفًا يليه كلام مستأنف أو مقول قول («يقولون في الحقيقة إن الأمر واحد»).
+related: [STY-001]
+added: '2026-11-06'

@@ -1,0 +1,44 @@
+id: AGR-004
+title:
+  ar: «سوف» قبل أداة النفي
+  en: «سوف» before a negative particle
+category: AGR
+severity: error
+scope: [all]
+statement:
+  ar: لا تلي «سوف» أداة نفي. انفِ المستقبل بـ«لن» وحدها («لن أحضر»)، أو بـ«لا» مع المضارع.
+  en: No negative particle may follow «سوف»; negate the future with «لن» alone («لن أحضر») or with «لا» and the imperfect.
+rationale:
+  ar: اجتماع «سوف» و«لن» تكرار لأن كلتيهما للاستقبال. كذلك لا تدخل «سوف» إلا على المضارع المثبت.
+  en: «سوف» and «لن» both mark the future, so together they say it twice, and «سوف» only ever precedes an affirmative imperfect.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?سوف\s+(?:لن|لا|لم)(?!\w)
+examples:
+- bad: سوف لن أحضر الاجتماع
+  good: لن أحضر الاجتماع
+- bad: سوف لا يعمل التطبيق دون اتصال
+  good: لن يعمل التطبيق دون اتصال
+evidence:
+- kind: grammar
+  text: لا تدخل «سوف» إلا على المضارع المثبت، فإذا أريد الدلالة على المستقبل المنفي فالأداة الواجب استخدامها حينئذ هي «لن».
+  source: 'معجم الصواب اللغوي، مدخل 3065: سوف لا'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/461
+  note:
+    ar: يمنع المعجم الفصل بين «سوف» والفعل بأداة نفي موجبًا «لن» مكانها.
+    en: The dictionary forbids a negative between «سوف» and the verb and requires «لن».
+- kind: grammar
+  text: جعلت العربية «لن» للنفي في المستقبل و«سوف» للإثبات في المستقبل
+  source: 'معجم الصواب اللغوي، مدخل 3066: سوف لن'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/462
+  note:
+    ar: يعد المعجم «سوف» في «سوف لن» حشوًا لأنها للإثبات.
+    en: The dictionary treats «سوف» in «سوف لن» as redundant, since it marks an affirmative future.
+- kind: quran
+  text: قَالَ لَن تَرَىٰنِى
+  source: سورة الأعراف 143
+  note:
+    ar: الآية تنفي المستقبل بـ«لن» وحدها.
+    en: The future is negated with «لن» alone.
+added: '2026-11-06'

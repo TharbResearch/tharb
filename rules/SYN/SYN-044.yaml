@@ -1,0 +1,41 @@
+id: SYN-044
+title:
+  ar: «كل من … سوف» للشرط العام
+  en: «كل من … سوف» for a general condition
+category: SYN
+severity: calque
+scope: [all]
+statement:
+  ar: 'اكتب الشرط العام بـ«مَن» الشرطية: «مَن اشترك اليوم حصل على خصم»، لا «كل من يشترك سوف يحصل».'
+  en: 'Express a general condition with «مَن»: «مَن اشترك اليوم حصل على خصم», not «كل من يشترك سوف يحصل».'
+rationale:
+  ar: «كل من يفعل … سوف» نقل لـ «everyone who … will»، و«مَن» الشرطية تؤديه.
+  en: «كل من يفعل … سوف» copies «everyone who … will»; conditional «مَن» says it.
+detect:
+  kind: judgment
+examples:
+- bad: كل من يشترك اليوم سوف يحصل على خصم
+  good: مَن اشترك اليوم حصل على خصم
+- bad: كل من يتأخر سوف يُحرم من المكافأة
+  good: مَن تأخر حُرم المكافأة
+exceptions:
+- «كل مَن» جمعًا («كلُّ مَن في القاعة صفّق») أو شرطًا بلا «سوف» ولا جواب مستقبلي («كل من يخلص ينجح»).
+acceptable_arabic:
+  ar: «كل من» شرطًا بلا «سوف» («كل من يجعل له شيء فملكه فقد جعل في يده») عربي أصيل.
+  en: «كل من» as a condition without «سوف» («كل من يجعل له شيء فملكه فقد جعل في يده») is classical.
+  evidence:
+  - kind: dictionary
+    text: وكل من يجعل له شيء فملكه فقد جعل في يده
+    source: لسان العرب
+    note:
+      ar: «كل من» شرط وجوابه «فقد جعل في يده» بالفاء، بلا «سوف».
+      en: «كل من» heads a general condition and «فـ» answers it, with no «سوف».
+evidence:
+- kind: verse
+  text: واجزم بإن ومن وما ومهما أي متى أيان أين إذ ما - وحيثما أنى وهذي العشر مع إن أدوات الشرط غير إن تبع - وتقتضي فعلين شرطا وجزا
+  source: الكافية الشافية (ابن مالك)
+  url: https://ar.wikisource.org/wiki/%D8%A7%D9%84%D9%83%D8%A7%D9%81%D9%8A%D8%A9_%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D9%8A%D8%A9_(%D8%A7%D8%A8%D9%86_%D9%85%D8%A7%D9%84%D9%83)
+  note:
+    ar: 'تعدّ الكافية «من» من أدوات الشرط الجازمة. وتقتضي فعلين: شرطًا وجوابًا.'
+    en: The Kafiyya counts «من» among the jussive conditional particles governing a condition and its answer.
+added: '2026-11-19'

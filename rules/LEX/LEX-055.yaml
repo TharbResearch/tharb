@@ -1,0 +1,53 @@
+id: LEX-055
+title:
+  ar: العبارات الجاهزة المترجمة
+  en: English set phrases translated
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: 'لا تترجم العبارات الجاهزة في الكلام الإنجليزي («around the clock» و«don''t hesitate» و«last but not least» و«as soon as possible» و«to the best of my knowledge» و«great job» و«first of its kind») كلمةً كلمة. اكتب العبارة العربية التي تؤدي معناها: «ليل نهار» لا «على مدار الساعة»، «راسلنا متى شئت»، «وختامًا»، «في أقرب وقت»، «فيما أعلم»، «أحسنت»، «لم يُسبق إليها».'
+  en: 'English set phrases of speech (around the clock, don''t hesitate, last but not least, as soon as possible, to the best of my knowledge, great job, first of its kind) have Arabic phrases that carry their meaning; do not translate them word for word: «ليل نهار», not «على مدار الساعة»; «راسلنا متى شئت», «وختامًا», «في أقرب وقت», «فيما أعلم», «أحسنت», «لم يُسبق إليها».'
+rationale:
+  ar: هذه العبارات تُعرف بها الرسائل والإعلانات المترجمة، ولكل منها في العربية ما يقوم مقامها.
+  en: These phrases mark translated messages and ads, and Arabic has its own phrase for each.
+detect:
+  kind: lexical
+  patterns:
+  - على\s+مدار\s+الساعة
+  - أخيرا\s+وليس\s+آخرا
+  - لا\s+تتردد\s+في
+  - بأسرع\s+وقت\s+ممكن
+  - نقرا\s+مزدوجا|نقرة\s+مزدوجة
+  - مع\s+بعض\s+الاستثناءات
+  - بقدر\s+ما\s+(?:أعلم|أعرف|نعلم|نعرف|أستطيع|يمكنني)
+  - (?:^|[.!؟،]\s*)عمل\s+(?:جيد|رائع|عظيم)\s*!
+  - أين\s+ترى\s+نفسك
+  - سابقة\s+هي\s+الأولى\s+من\s+نوعها|الأولى\s+من\s+نوعها
+  - على\s+قدم\s+المساواة
+  note: Flags the set phrases listed.
+examples:
+- bad: دعم على مدار الساعة
+  good: دعم ليل نهار
+- bad: أخيرًا وليس آخرًا
+  good: وختامًا
+- bad: لا تتردد في الاتصال بنا
+  good: راسلنا متى شئت
+- bad: بأسرع وقت ممكن
+  good: في أقرب وقت
+- bad: انقر نقرًا مزدوجًا
+  good: انقر مرتين
+- bad: تعمل الخدمة في كل المدن مع بعض الاستثناءات
+  good: تعمل الخدمة في المدن كلها إلا قليلًا
+- bad: بقدر ما أعلم، لم يتغير السعر
+  good: فيما أعلم، لم يتغير السعر
+- bad: عمل رائع!
+  good: أحسنت!
+- bad: أين ترى نفسك بعد خمس سنوات؟
+  good: ماذا تطمح أن تكون بعد خمس سنوات؟
+- bad: افتُتح المعرض في خطوة هي الأولى من نوعها
+  good: افتُتح المعرض في خطوة لم يُسبق إليها
+- bad: يعامل الموظفين على قدم المساواة
+  good: يعامل الموظفين بالسوية
+related: [LEX-004, LEX-054, LEX-006]
+added: '2026-12-18'

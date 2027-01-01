@@ -1,0 +1,39 @@
+id: LEX-019
+title:
+  ar: «خضع لعملية»
+  en: «خضع لعملية» for undergo
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: قل «أُجريت له عملية» و«يُعالَج»، لا «خضع لعملية» و«يخضع للعلاج».
+  en: Write «أُجريت له عملية» and «يُعالَج», not «خضع لعملية» or «يخضع للعلاج».
+rationale:
+  ar: «خضع» ذلّ وانقاد، ونقلها إلى الإجراءات الطبية والفحوص ترجمة لـ «undergo».
+  en: «خضع» means to submit or yield; applying it to surgery and checks translates undergo.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)[وف]?(?:خضع|خضعت|خضعوا|يخضع|تخضع|يخضعون|سيخضع|ستخضع|خضوع\S*)\s+(?:\S+\s+)?(?:ل|إلى\s+)(?:ال)?(?:عملية|علاج|فحص|جراحة)
+examples:
+- bad: خضع اللاعب لعملية جراحية
+  good: أُجريت للاعب عملية جراحية
+- bad: تخضع الأجهزة لفحص دوري
+  good: تُفحص الأجهزة دوريًا
+exceptions:
+- الخضوع للحكم والسلطة («خضع للقانون»).
+evidence:
+- kind: dictionary
+  text: خَضَع يَخْضَع خَضْعاً وخُضُوعاً واخْتَضَع ذلّ
+  source: لسان العرب، مادة خضع
+  url: https://www.maajim.com/dictionary/%D8%AE%D8%B6%D8%B9
+  note:
+    ar: أصل الخضوع الذل، كما تقول القاعدة.
+    en: The original sense of خضع is to be humbled, as the rule says.
+- kind: quran
+  text: فَظَلَّتْ أَعْنَٰقُهُمْ لَهَا خَٰضِعِينَ
+  source: سورة الشعراء 4
+  note:
+    ar: الخضوع في القرآن الذل والانقياد.
+    en: In the Quran خضوع means submission and humility.
+added: '2026-11-06'

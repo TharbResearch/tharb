@@ -1,0 +1,39 @@
+id: SYN-036
+title:
+  ar: «بالنسبة لـ» لتقديم الموضوع
+  en: «بالنسبة لـ» as a topic opener
+category: SYN
+severity: calque
+scope: [all]
+statement:
+  ar: قدّم الموضوع بـ«أمّا… فـ»، لا بـ«بالنسبة لـ» في أول الكلام.
+  en: Introduce a topic with «أمّا… فـ», not with «بالنسبة لـ» at the head of the sentence.
+rationale:
+  ar: «بالنسبة إلى» في العربية للمقايسة بين شيئين («هذا عالٍ بالنسبة إلى غيره»)، ومجيئها لتقديم الموضوع نقل لـ «as for».
+  en: In Arabic «بالنسبة إلى» compares one thing with another («هذا عالٍ بالنسبة إلى غيره»); using it to open a topic copies as for.
+detect:
+  kind: judgment
+  note: Old prose uses «بالنسبة إلى» freely for comparison, so only the topic-opening use is an error.
+examples:
+- bad: بالنسبة للأسعار، فستبقى كما هي
+  good: أما الأسعار فتبقى كما هي
+- bad: بالنسبة لي، أفضّل التصميم الأول
+  good: أما أنا فأفضّل التصميم الأول
+exceptions:
+- المقايسة بين شيئين («قليل بالنسبة إلى حجم السوق»).
+related: [LEX-017]
+evidence:
+- kind: quran
+  text: فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ
+  source: سورة الضحى 9
+  note:
+    ar: تقديم الموضوع بـ«أما ... فـ» قرآني.
+    en: Introducing a topic with «أما ... فـ» is Quranic.
+- kind: academy
+  text: ارتفعت الأسعار بالنسبة إلى دخول الأفراد [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «بالنسبة لـ»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/184
+  note:
+    ar: ومثال المعجم يضع «بالنسبة إلى» للمقايسة التي تستثنيها القاعدة.
+    en: Its example uses «بالنسبة إلى» for comparison, the use the rule keeps.
+added: '2026-11-06'

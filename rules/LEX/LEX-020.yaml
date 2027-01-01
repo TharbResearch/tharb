@@ -1,0 +1,47 @@
+id: LEX-020
+title:
+  ar: «بين آونة وأخرى»
+  en: «بين آونة وأخرى»
+category: LEX
+severity: style
+scope: [all]
+statement:
+  ar: قل «بين حين وآخر» أو «من حين إلى حين»، لا «بين آونة وأخرى».
+  en: Write «بين حين وآخر» or «من حين إلى حين», not «بين آونة وأخرى».
+rationale:
+  ar: العبارة خلط بين «آونةً» و«بين حين وآخر». و«آونة» جمع «أوان»، والمراد حين واحد بعد حين، فالمفرد «حين» أدق.
+  en: «آونة» is the plural of «أوان», while the sense is one time after another, so the singular «حين» is more exact; the phrase blends «آونةً» with «بين حين وآخر».
+detect:
+  kind: lexical
+  patterns:
+  - آونة\s+(?:و|ل|إلى\s+)(?:أخرى|آخر)
+examples:
+- bad: نراجع الإعدادات بين آونة وأخرى
+  good: نراجع الإعدادات بين حين وآخر
+- bad: يزورنا من آونة لأخرى
+  good: يزورنا من حين إلى حين
+exceptions:
+- «بين آونة وأخرى» صحيحة عند معجم الصواب («يَزورُنا بين آوِنَة وأخرى»).
+evidence:
+- kind: dictionary
+  text: والجمع آوِنَةٌ، مثل زَمانٍ وأَزْمِنَةٍ
+  source: الصحاح، مادة أون
+  url: https://www.maajim.com/dictionary/%D8%A2%D9%88%D9%86%D8%A9
+  note:
+    ar: «آونة» جمع «أوان»، كما تقول القاعدة.
+    en: آونة is the plural of أوان, as the rule says.
+- kind: academy
+  text: فلانٌ يزورنا بين آوِنَة وأخرى [صحيحة]
+  source: معجم الصواب اللغوي، مدخل «آونة»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/14
+  note:
+    ar: ومعجم الصواب يعد «بين آونة وأخرى» صحيحة. فالقاعدة تفضيل لا خطأ.
+    en: The dictionary rates «بين آونة وأخرى» as correct, so the rule is a preference.
+- kind: academy
+  text: 'ولكن يجوز استعمال «آونة» هنا أيضًا، ويكون المعنى: بين أوقات وأخرى.'
+  source: معجم الصواب اللغوي، مدخل «آونة»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/14
+  note:
+    ar: يجيز المعجم العبارة لأن «آونة» فيها عنده بمعنى الأوقات.
+    en: The dictionary reads «آونة» here as times, and allows it.
+added: '2026-11-06'

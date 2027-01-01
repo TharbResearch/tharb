@@ -1,0 +1,55 @@
+id: AGR-018
+title:
+  ar: «أيها» مع المنادى المؤنث
+  en: «أيها» with a feminine addressee
+category: AGR
+severity: error
+scope: [all]
+statement:
+  ar: اكتب «أيتها» إذا كان المنادى بعدها مؤنثًا («أيتها الطالبة»، «أيتها العميلة»)، و«أيها» للمذكر.
+  en: Use «أيتها» before a feminine addressee («أيتها الطالبة», «أيتها العميلة») and «أيها» before a masculine one.
+rationale:
+  ar: '«أيّ» في النداء تطابق المنادى في التأنيث، كما في ﴿يَٰٓأَيَّتُهَا ٱلنَّفْسُ ٱلْمُطْمَئِنَّةُ﴾ [الفجر: 27].'
+  en: The vocative «أي» agrees with the addressee in gender, as in ﴿يَٰٓأَيَّتُهَا ٱلنَّفْسُ ٱلْمُطْمَئِنَّةُ﴾ [Qur'an 89:27].
+detect:
+  kind: judgment
+  patterns:
+  - (?<!\w)[وي]?ا?أيها\s+ال(?!(?:إخوة|اخوة|سادة|طلبة|قادة|ساسة|كفرة|فجرة|بررة|سحرة|ولاة|قضاة|دعاة|رعاة|حماة|عصاة|غزاة|بغاة|كتبة|خونة|أحبة|احبة|أئمة|أساتذة|عباقرة|جبابرة|رحالة|علامة))[ء-ي]+ة(?!\w)
+  note: Many masculine nouns end in ة («أيها النابغة»، «أيها السوقة»), so the pattern is only a hint for the judge. A few grammarians allowed «أيها» with a feminine noun; the rule follows the common usage of «أيتها».
+examples:
+- bad: أيها الطالبة المجتهدة
+  good: أيتها الطالبة المجتهدة
+- bad: أيها العميلة الكريمة
+  good: أيتها العميلة الكريمة
+exceptions:
+- «أيها» مع المؤنث وردت في كلام العرب («يا أيها المرأة» في لسان العرب، «أيها الأمة») وأجازها بعض النحاة، والمشهور «أيتها».
+evidence:
+- kind: quran
+  text: يَٰٓأَيَّتُهَا ٱلنَّفْسُ ٱلْمُطْمَئِنَّةُ
+  source: سورة الفجر 27
+  note:
+    ar: جاءت «أيتها» قبل المنادى المؤنث.
+    en: «أيتها» is used before a feminine addressee.
+- kind: quran
+  text: يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟
+  source: سورة البقرة 183
+  note:
+    ar: جاءت «أيها» قبل المنادى المذكر.
+    en: «أيها» is used before a masculine addressee.
+acceptable_arabic:
+  ar: «أيها» مع المؤنث وردت في كلام العرب («يا أيها المرأة»، «أيها الأمة») وأجازها بعض النحاة، والمشهور «أيتها».
+  en: «أيها» with a feminine noun occurs in old Arabic («يا أيها المرأة», «أيها الأمة») and some grammarians allowed it; «أيتها» is the common form.
+  evidence:
+  - kind: dictionary
+    text: فقد يكون على قولك يا أيها المرأة ويا أيها النسوة
+    source: لسان العرب، مادة أيا
+    note:
+      ar: مادة أيا في اللسان تجيز «أي» على صيغة المذكر في «يا أيها المرأة ويا أيها النسوة» مع أن المخاطب مؤنث.
+      en: Lisan al-Arab allows the vocative «يا أيها المرأة» and «يا أيها النسوة», masculine أي before feminine addressees.
+  - kind: prose
+    text: رحمة لكم أيها الأمة
+    source: مختصر سيرة الرسول
+    note:
+      ar: 'يُروى عن الحسن البصري: «رحمة لكم أيها الأمة»، و«أيها» على صيغة المذكر والمخاطبة مؤنثة.'
+      en: 'Hasan al-Basri is quoted: «رحمة لكم أيها الأمة», masculine «أيها» before the feminine noun «أمة».'
+added: '2026-11-06'

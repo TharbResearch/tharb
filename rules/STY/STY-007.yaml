@@ -1,0 +1,35 @@
+id: STY-007
+title:
+  ar: الثلاثيات المتوازية عادةً
+  en: Parallel triads as a habit
+category: STY
+severity: style
+scope: [editorial, marketing, spoken]
+statement:
+  ar: لا تبنِ النص على ثلاثيات متوازية تسوقها عادةً لا حاجة، ولا تعد الثلاثية بعناصرها وترتيبها في موضع لاحق، ولا تختمه بعنصر رابع للمبالغة («وحتى كذا»). اذكر الأشياء بعددها الحقيقي وبالبناء الذي يناسب كلًّا منها.
+  en: Do not build a text on parallel triads used out of habit rather than need, do not echo a triad later with the same items in the same order, and do not cap it with a fourth item for escalation («وحتى كذا»); list things in the number they really come in, each in the construction that suits it.
+rationale:
+  ar: الثلاثية المتوازية إيقاع جاهز يوهم بالإحاطة. عودتها بترتيبها في آخر النص تُظهر أنه كلام مصنوع على قالب، لا على ما يُراد قوله.
+  en: The parallel triad is a ready-made rhythm that suggests completeness; echoed in the same order later in the text, it shows the text was built on a template rather than on what needed saying.
+detect:
+  kind: judgment
+examples:
+- bad: الطلبات في دفتر، والفواتير في البريد، والموردون في الهاتف. ونريد أن نرى الطلبات، ونتابع الفواتير، ونكلّم الموردين من مكان واحد.
+  good: نريد أن نجمع في نظام واحد بيانات المتجر الموزعة على دفتر وبريد وهاتف.
+- bad: سرعة في التنفيذ، ودقة في الأرقام، ووضوح في التقارير.
+  good: تصدر التقارير في يومها، وأرقامها مطابقة للفواتير.
+- bad: الموظفون مرهقون، والعملاء غاضبون، والمدير قلق. وحتى المورد بدأ يتأخر.
+  good: أرهق ضغطُ الموسم الموظفين وأغضب العملاء، فضلًا عن تأخر المورد.
+exceptions:
+- قائمة حقيقية من ثلاثة عناصر لا يتكرر بناؤها في النص.
+- الازدواج والسجع المقصودان حين يضيف كل شطر معنى جديدًا («قلّ ماله وكثر عياله»).
+related: [STY-004]
+evidence:
+- kind: rhetoric
+  text: اذا لم يطل ذلك ولم تكن القوافي مطلوبة مجتلبة أو ملتمسة متكلفة
+  source: الجاحظ، «البيان والتبيين»، قول ينقله في السجع
+  url: https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86_%D9%88%D8%A7%D9%84%D8%AA%D8%A8%D9%8A%D9%8A%D9%86
+  note:
+    ar: ينقل الجاحظ قبول السجع ما لم يكن مجتلبًا متكلفًا. هذا قريب من التفريق بين الثلاثية المقصودة والثلاثية المعتادة.
+    en: Al-Jahiz reports rhymed prose being accepted only when it is not forced, close to the rule's line between a meant triad and a habitual one.
+added: '2026-11-16'

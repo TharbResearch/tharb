@@ -1,0 +1,45 @@
+id: SYN-007
+title:
+  ar: كاف التشبيه لمعنى «as a» وبدائلها المتكلفة
+  en: Simile «كـ» for "as a" and its bureaucratic substitutes
+category: SYN
+severity: calque
+scope: [all]
+statement:
+  ar: لا تستعمل كاف التشبيه ولا بديلَيها «بوصفه» و«بصفته» لتحديد الوظيفة والصفة والوجهة. أسقط القالب وعبّر بالإضافة أو الحال أو حرف الجر المناسب.
+  en: Do not use the simile «كـ» to mark a role, capacity or destination, and do not swap it for «بوصفه» or «بصفته»; drop the frame and use annexation, a circumstantial accusative, or the right preposition.
+rationale:
+  ar: الكاف للتشبيه، و«بوصفه» تُبقي قالب «as a» الإفرنجي بلفظ عربي، وهذه هي العجمة الخفية.
+  en: «كـ» marks likeness; «بوصفه» keeps the English "as a" frame in Arabic words, a hidden foreignism.
+detect:
+  kind: judgment
+  note: A regex for «كـ» + noun cannot separate role from real simile; «بوصفه» and «بصفته» are lexical but rare.
+examples:
+- bad: حفظ كمسودة
+  good: حفظ في المسودات
+- bad: تسجيل الدخول كمسؤول
+  good: الدخول بحساب المشرف
+- bad: عمل كمهندس
+  good: عمل مهندسًا
+- bad: تسجيل الدخول بوصفه مسؤولًا
+  good: الدخول بحساب المشرف
+  note: 'العجمة الخفية: بديل عربي اللفظ للقالب نفسه.'
+- bad: عمل بصفته مهندسًا
+  good: تولى وظيفة مهندس
+exceptions:
+- الكاف للتشبيه الحقيقي («يلمع كالذهب»).
+evidence:
+- kind: academy
+  text: بَدَأ تاجرًا صغيرًا ثم تضخَّمت ثروته [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «استعمال الكاف دون أن يكون في الجملة تشبيه»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/852
+  note:
+    ar: معجم الصواب يجعل الحال بدل الكاف هو الأفصح، كما في «عمل مهندسًا».
+    en: Ranks the circumstantial accusative highest, as in «عمل مهندسًا».
+- kind: quran
+  text: وَأَرْسَلْنَٰكَ لِلنَّاسِ رَسُولًا
+  source: سورة النساء 79
+  note:
+    ar: التنزيل يذكر الوظيفة حالًا منصوبةً بلا كاف.
+    en: The Quran states a role as a circumstantial accusative, with no «ك».
+added: '2026-11-06'

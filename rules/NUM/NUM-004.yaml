@@ -1,0 +1,40 @@
+id: NUM-004
+title:
+  ar: الواحد والاثنان بلا رقم
+  en: One and two without the digit
+category: NUM
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب الواحد بالمفرد مع «واحد» أو بالمفرد وحده، والاثنين بالمثنى، ولا تكتب الرقم «1» و«2» قبل المعدود.
+  en: Express one with the singular (plus «واحد» if needed) and two with the dual; do not write the digit 1 or 2 before the noun.
+rationale:
+  ar: المثنى صيغة عربية تغني عن الرقم، و«2 ملف» نقل لـ«2 files».
+  en: The dual makes the digit redundant; «2 ملف» copies "2 files".
+detect:
+  kind: pattern
+  patterns:
+  - (?<!الإصدار )(?<!النسخة )(?<!رقم )(?<!الخطوة )(?<!المرحلة )(?<!الفصل )(?<!الصفحة )(?<!البند )(?<!المادة )(?<![\d.,٫])(?<![\d٠-٩][-–])(?<!\}\s)(?<!»\s)(?<!الشاشة )[12١٢]\s+(?!(?:يناير|فبراير|مارس|أبريل|إبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر|محرم|صفر|ربيع|جمادى|رجب|شعبان|رمضان|شوال|ذي|ذو)(?!\w))[ء-ي]
+  note: Flags a lone 1 or 2 directly before an Arabic word, except a day before a month name, a number after a label such as «الإصدار» or «الشاشة», a footnote mark after a quotation, and the second half of a score («2-1»).
+examples:
+- bad: منذ 2 ساعات
+  good: قبل ساعتين
+- bad: 2 ملف
+  good: ملفان
+- bad: حذف 2 تطبيق
+  good: حَذْف تطبيقين
+- bad: 1 ملف
+  good: ملف واحد
+exceptions:
+- الأعمدة الرقمية في الجداول حيث يلزم الرقم للمقارنة.
+- الوحدات اللاتينية (2 GB).
+related: [AGR-002, NUM-005]
+evidence:
+- kind: grammar
+  text: لا تستعمل العرب العدد «اثنين» مفردًا وبعده تمييزه، وإذا أرادت أن تعبر عنه استخدمت لفظ المثنى من التمييز نفسه.
+  source: 'معجم الصواب اللغوي، مدخل 110: استعمال العدد اثنين مفردا مع التمييز'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/852
+  note:
+    ar: يوجب المعجم التعبير عن الاثنين بالمثنى («كيلو مترين») لا بالعدد قبل المعدود.
+    en: The dictionary requires the dual («كيلو مترين») rather than the number before the noun.
+added: '2026-11-06'

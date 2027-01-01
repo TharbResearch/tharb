@@ -1,0 +1,44 @@
+id: NUM-008
+title:
+  ar: الواحد والاثنان نعتان مطابقان
+  en: One and two as agreeing adjectives
+category: NUM
+severity: error
+scope: [all]
+statement:
+  ar: يأتي «واحد» و«اثنان» بعد المعدود نعتًا يطابقه في التذكير والتأنيث والإعراب («غرفتين اثنتين»)، لا قبله بالإضافة («اثنين موظفين»). والمثنى وحده يكفي إلا عند التوكيد.
+  en: «واحد» and «اثنان» follow the counted noun as adjectives agreeing in gender and case («غرفتين اثنتين»); they are not put before it in annexation («اثنين موظفين»). The dual alone usually suffices.
+rationale:
+  ar: العامية تقدّم العدد على المعدود كسائر الأعداد، والفصحى تجعل الواحد والاثنين وصفًا.
+  en: The dialects put one and two before the noun like other numbers; fusha makes them adjectives.
+detect:
+  kind: judgment
+examples:
+- bad: حضر موظفان اثنين
+  good: حضر موظفان اثنان
+- bad: حجزنا غرفتين اثنين
+  good: حجزنا غرفتين اثنتين
+- bad: عيّنّا اثنين موظفين جدد
+  good: عيّنّا موظفَين جديدين
+evidence:
+- kind: quran
+  text: لَا تَتَّخِذُوٓا۟ إِلَٰهَيْنِ ٱثْنَيْنِ
+  source: سورة النحل 51
+  note:
+    ar: جاء «اثنين» بعد المعدود نعتًا مطابقًا له للتوكيد.
+    en: «اثنين» follows the noun as an agreeing adjective for emphasis.
+- kind: grammar
+  text: الرجلان لا يكونان إلا اثنين، فالصيغة مغنية عن التصريح باسم العدد لكن يجوز أن يزاد اسم العدد للتوكيد
+  source: 'معجم الصواب اللغوي، مدخل 2635: رجلان اثنان'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/402
+  note:
+    ar: يرى المعجم أن المثنى يكفي، وأن «اثنان» بعده يجوز للتوكيد.
+    en: The dictionary says the dual suffices and «اثنان» after it is allowed for emphasis.
+- kind: grammar
+  text: لا تستعمل العرب العدد «اثنين» مفردًا وبعده تمييزه
+  source: 'معجم الصواب اللغوي، مدخل 110: استعمال العدد اثنين مفردا مع التمييز'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/852
+  note:
+    ar: يمنع المعجم تقديم «اثنين» على المعدود.
+    en: The dictionary rules out putting «اثنين» before the counted noun.
+added: '2026-11-06'

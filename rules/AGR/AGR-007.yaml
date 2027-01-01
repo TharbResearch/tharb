@@ -1,0 +1,42 @@
+id: AGR-007
+title:
+  ar: «الغير» بأل قبل الصفة
+  en: «الغير» with the article before an adjective
+category: AGR
+severity: error
+scope: [all]
+statement:
+  ar: لا تدخل «أل» على «غير» لأنها مضافة أبدًا. عرّف ما بعدها، واكتب «غير المناسب» لا «الغير مناسب».
+  en: «غير» is always the first term of an annexation, so it cannot take the article; the noun after it does («غير المناسب», not «الغير مناسب»).
+rationale:
+  ar: المضاف لا يُعرَّف بأل، وإنما يكتسب التعريف من المضاف إليه.
+  en: The first term of an annexation never takes the article; it is made definite by the second.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وفلب]?ال[ء-ي]{2,}\s+الغير\s+(?!ال)(?:م[ء-ي]{3,}|[ء-ي]{3,}ي)(?!\w)
+  note: Flags «الغير» between a definite noun and an indefinite participle or nisba adjective. «الغير» as a noun meaning others («حقوق الغير») is not flagged.
+examples:
+- bad: المحتوى الغير مناسب
+  good: المحتوى غير المناسب
+- bad: الاستخدام الغير مشروع
+  good: الاستخدام غير المشروع
+- bad: الحسابات الغير مفعلة
+  good: الحسابات غير المفعلة
+exceptions:
+- «الغير» اسمًا بمعنى الآخرين («حقوق الغير»، «الإضرار بالغير»).
+evidence:
+- kind: quran
+  text: غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ
+  source: سورة الفاتحة 7
+  note:
+    ar: دخلت «أل» على ما بعد «غير» ولم تدخل عليها.
+    en: The article goes on the word after «غير», not on «غير» itself.
+- kind: grammar
+  text: إذا أُريد تعريف التركيب الإضافي، فالقاعدة هي إدخال «أل» على المضاف إليه، وليس على المضاف
+  source: 'معجم الصواب اللغوي، مدخل 996: الغير صحيح'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/162
+  note:
+    ar: يعد المعجم «الأمر غير الصحيح» الفصيحة.
+    en: The dictionary ranks «الأمر غير الصحيح» as the eloquent form.
+added: '2026-11-06'

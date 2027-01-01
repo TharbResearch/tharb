@@ -1,0 +1,56 @@
+id: SYN-006
+title:
+  ar: «هناك» أداةً للوجود في صدر الجملة
+  en: «هناك» opening a sentence as "there is"
+category: SYN
+severity: style
+scope: [all]
+statement:
+  ar: لا تفتتح الجملة الخبرية بـ«هناك» لإثبات وجود حدث أو حال («هناك خطأ»، «هناك تحديثات معلقة»). ابدأ بالفعل أو بالاسم مباشرة، أو بـ«لديك» و«يوجد» عند الحاجة.
+  en: Do not open a declarative sentence with «هناك» to assert that something exists («هناك خطأ», «هناك تحديثات معلقة»); begin with the verb or the noun, or with «لديك» and «يوجد» when needed.
+rationale:
+  ar: «هناك» اسم إشارة للمكان البعيد، وافتتاح الجملة به للوجود المجرد محاكاة لـ «there is» و«there are».
+  en: «هناك» is a demonstrative for a distant place; opening a sentence with it for bare existence copies English there is/there are.
+detect:
+  kind: pattern
+  patterns:
+  - (?:^|[.؟!:؛،]\s*)[وف]?هناك\s+(?:\d|[٠-٩]|عدة|بعض|العديد|الكثير|كثير|أي|مشكلة|مشكلات|مشاكل|خطأ|أخطاء|فرق|فروق|سبب|أسباب|حاجة|طريقة|طرق|تحديث|تحديثات|إشعار|إشعارات|خيار|خيارات)(?!\w)
+  note: Flags «هناك» at the start of a declarative sentence before a number or a closed list of nouns that interface and news copy pair with it. Locative and temporal «هناك», «هناك» after «كان» or «ليس», and the existence question «هل هناك مشكلة؟» are not flagged.
+examples:
+- bad: هناك خطأ في الاتصال
+  good: حدث خطأ في الاتصال
+- bad: هناك 3 تحديثات معلقة
+  good: 3 تحديثات معلّقة
+- bad: هناك 4 إشعارات جديدة
+  good: لديك 4 إشعارات جديدة
+exceptions:
+- «هناك» إشارةً إلى مكان أو وقت («انتظرني هناك»، «وهناك عرف قدر صاحبه»).
+- «هناك» خبرًا لـ«كان» أو «ليس» بمعنى «ثَمّ» في ذلك الموضع أو تلك الحال («لو لم يكن هناك مانع لسافر»، «ليس هناك إلا رأي واحد»).
+- «هل هناك + اسم» لسؤال الوجود («هل هناك شيء آخر؟»).
+- افتتاح الجملة بـ«هناك» عدّه معجم الصواب فصيحًا («هناك إجراءات يجب استكمالها»).
+evidence:
+- kind: dictionary
+  text: هُنا وهُناك للمكان وهُناك أَبْعَدُ من ههُنا
+  source: لسان العرب، مادة هنا
+  url: https://www.maajim.com/dictionary/%D9%87%D9%86%D8%A7
+  note:
+    ar: تنطلق القاعدة من أن أصل «هناك» إشارة إلى المكان البعيد.
+    en: «هناك» is originally a pointer to a distant place, which is the rule's premise.
+- kind: academy
+  text: هناك إجراءات يجب استكمالها [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «هناك ثمة»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/773
+  note:
+    ar: ومعجم الصواب يعد «هناك» في صدر هذه الجملة فصيحة. فالقاعدة تفضيل لا خطأ.
+    en: The dictionary rates «هناك» opening this sentence as eloquent, so the rule is a preference.
+acceptable_arabic:
+  ar: «هل هناك + اسم» لسؤال الوجود («هل هناك شيء أعماها؟») ورد عند ابن القيم. والقاعدة في افتتاح الجملة الخبرية بـ«هناك».
+  en: «هل هناك + noun» as an existence question («هل هناك شيء أعماها؟») occurs in Ibn al-Qayyim; the rule is about opening a declarative sentence with «هناك».
+  evidence:
+  - kind: prose
+    text: هل هناك شيء أعماها سوى الجهل والهوى
+    source: الصواعق المرسلة (ابن القيم)
+    note:
+      ar: '«هل هناك شيء» سؤالٌ عن وجود الشيء: فتح ابن القيم سؤاله بـ«هل هناك» ثم اسم نكرة.'
+      en: 'An existence question built on «هل هناك» plus an indefinite noun: Ibn al-Qayyim asks whether anything blinded them other than ignorance and caprice.'
+added: '2026-11-06'

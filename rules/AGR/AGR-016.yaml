@@ -1,0 +1,72 @@
+id: AGR-016
+title:
+  ar: صفات يستوي فيها المذكر والمؤنث
+  en: Adjectives with one form for both genders
+category: AGR
+severity: style
+scope: [all]
+statement:
+  ar: ما كان على «فعول» بمعنى فاعل، أو على «فعيل» بمعنى مفعول تابعًا لموصوفه، يستوي فيه المذكر والمؤنث. اكتب «امرأة صبور» و«أم غيور» و«يد جريح».
+  en: Adjectives on فعول meaning an agent, and on فعيل meaning a patient when they follow their noun, have one form for both genders («امرأة صبور», «أم غيور», «يد جريح»).
+rationale:
+  ar: الكتّاب يقيسون على سائر الصفات فيلحقون التاء.
+  en: Writers add the feminine ending by analogy with other adjectives.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)[وفلب]?(?:ال)?(?:صبورة|غيورة|جريحة|ودودة|حنونة)(?!\w)
+examples:
+- bad: أم صبورة
+  good: أم صبور
+- bad: كانت زوجته غيورة
+  good: كانت زوجته غيورًا
+- bad: نُقلت امرأة جريحة إلى المستشفى
+  good: نُقلت امرأة جريح إلى المستشفى
+exceptions:
+- «فعيل» إذا حُذف موصوفه وصار اسمًا («الذبيحة»، «النطيحة»).
+- «عجوزة» وردت في الحديث («العجوزة الكبيرة»)، والتاء في «فعول» و«فعيل» جائزة.
+evidence:
+- kind: grammar
+  text: صيغة «فَعُول» بمعنى «فاعل» مما يستوي فيه المذكر والمؤنث، فلا تلحقها تاء التأنيث.
+  source: 'معجم الصواب اللغوي، مدخل 3239: صبورة'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/486
+  note:
+    ar: يعد المعجم «امرأة صبور» الفصيحة.
+    en: The dictionary ranks «امرأة صبور» as the eloquent form.
+- kind: quran
+  text: وَقَالَتْ عَجُوزٌ عَقِيمٌ
+  source: سورة الذاريات 29
+  note:
+    ar: الآية تصف المرأة بـ«عقيم» على وزن «فعيل» بلا تاء.
+    en: A woman is described with «عقيم», a فعيل form without the feminine ending.
+- kind: academy
+  text: ولكن أجاز مجمع اللغة المصري إلحاق تاء التأنيث بـ «فَعُول» صفة بمعنى «فاعل»
+  source: 'معجم الصواب اللغوي، مدخل 3239: صبورة'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/486
+  note:
+    ar: القاعدة تفضيل لا خطأ، لأن الصيغة التي تتركها جائزة.
+    en: The form the rule discourages is accepted, so the rule is a preference.
+- kind: academy
+  text: وقد اتخذ مجمع اللغة المصري قرارًا يجيز إلحاق التاء سواء ذكر الموصوف أو لم يذكر.
+  source: 'معجم الصواب اللغوي، مدخل 1916: جريحة'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/301
+  note:
+    ar: وشاهد ثانٍ على أن المجمع يجيزها.
+    en: A second attestation that the academy allows it.
+acceptable_arabic:
+  ar: «عجوزة» في الحديث («العجوزة الكبيرة»)، و«صبورة» حكاها ثعلب.
+  en: «عجوزة» is in the hadith («العجوزة الكبيرة») and «صبورة» is recorded by Tha'lab.
+  evidence:
+  - kind: hadith
+    text: فيهم الشيخ العاصي والعجوزة الكبيرة والغلام
+    source: مسند أحمد بن حنبل، مسند الأنصار
+    note:
+      ar: 'في مسند أحمد: «فيهم الشيخ العاصي والعجوزة الكبيرة والغلام»، و«عجوزة» بتاء التأنيث.'
+      en: 'A hadith of the Musnad reads «العجوزة الكبيرة»: «عجوز» with the feminine ة.'
+  - kind: dictionary
+    text: 'صبورة، بالهاء: مصبور للقتل؛ حكاه ثعلب'
+    source: لسان العرب، مادة صبر
+    note:
+      ar: «لسان العرب» ينقل عن ثعلب «صبورة» بالهاء، أي المصبور للقتل.
+      en: 'Lisan al-Arab transmits from Tha''lab the form «صبورة» with ة, meaning: one held to be killed.'
+added: '2026-11-06'

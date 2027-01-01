@@ -1,0 +1,38 @@
+id: AGR-015
+title:
+  ar: النعت بعد المنعوت المعرّف بأل
+  en: An adjective after a noun with the article
+category: AGR
+severity: error
+scope: [all]
+statement:
+  ar: 'طابق النعت منعوته في التعريف: «الصف الأول المتوسط» و«المستوى الثاني المتقدم»، لا «الصف الأول متوسط».'
+  en: An adjective agrees with its noun in definiteness («الصف الأول المتوسط», «المستوى الثاني المتقدم»), not «الصف الأول متوسط».
+rationale:
+  ar: يختل التركيب بحذف «أل» من النعت لأنه يصير خبرًا أو مضافًا إليه.
+  en: Without the article the adjective reads as a predicate or a second annexed term, and the phrase breaks.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وفلب]?ال(?:صف|مستوى|مرحلة|سنة|فصل)\s+ال(?:أول|ثاني|ثالث|رابع|خامس|سادس|أولى|ثانية|ثالثة|رابعة)\s+(?:متوسط|ثانوي|ابتدائي|متقدم|جامعي|تمهيدي|متوسطة|ثانوية|ابتدائية|متقدمة|جامعية|تمهيدية)(?!\w)(?!\s+(?:على|عن|في|من|إلى|ب|ل)\S*)
+examples:
+- bad: ابني في الصف الأول متوسط
+  good: ابني في الصف الأول المتوسط
+- bad: أنهيت المستوى الثاني متقدم
+  good: أنهيت المستوى الثاني المتقدم
+related: [AGR-003]
+evidence:
+- kind: grammar
+  text: هناك إجماع على ضرورة المطابقة بين النعت والمنعوت في التعريف والتنكير.
+  source: 'معجم الصواب اللغوي، مدخل 716: معاملة المركبات معاملة المفرد'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/970
+  note:
+    ar: يعد المعجم «الفريق الأول» بأل في النعت الفصيحة.
+    en: The dictionary ranks the adjective with the article, «الفريق الأول», as the eloquent form.
+- kind: quran
+  text: ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ
+  source: سورة الفاتحة 6
+  note:
+    ar: طابق النعت منعوته المعرّف في التعريف.
+    en: The adjective takes the article like its noun.
+added: '2026-11-06'

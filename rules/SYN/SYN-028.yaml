@@ -1,0 +1,33 @@
+id: SYN-028
+title:
+  ar: «من شأنه» مع المصدر بدل الفعل
+  en: «من شأنه» plus a verbal noun instead of a verb
+category: SYN
+severity: style
+scope: [all]
+statement:
+  ar: اكتب «قانون يجرّم الاعتداء» أو «سيجرّم»، لا «قانون من شأنه تجريم الاعتداء»؛ وتبقى «من شأنه أن» لما هو من طبع الشيء.
+  en: Write «قانون يجرّم الاعتداء» or «سيجرّم», not «قانون من شأنه تجريم الاعتداء»; keep «من شأنه أن» for what is in a thing's nature.
+rationale:
+  ar: «من شأنه» مع المصدر نقل لـ «would» و«is set to»، والفعل المضارع يؤديه.
+  en: «من شأنه» with a verbal noun copies would or is set to; the imperfect verb says it.
+detect:
+  kind: judgment
+  note: «من شأنه أن» for a thing's nature or tendency is native.
+examples:
+- bad: صدر قانون من شأنه تجريم الاعتداء على المعلمين
+  good: صدر قانون يجرّم الاعتداء على المعلمين
+- bad: اتخذنا إجراءات من شأنها تسريع الشحن
+  good: اتخذنا إجراءات تسرّع الشحن
+exceptions:
+- «من شأنه أن» لما هو من طبع الشيء («من شأن الماء أن يروي»).
+related: [SYN-001]
+evidence:
+- kind: prose
+  text: وهكذا القلب من شأنه أن يبصر، فإن بصره هو البصر، وعماه هو العمى.
+  source: مجموع الفتاوى، المجلد الحادي عشر، فصل في الكون يقظة ومنامًا
+  url: https://ar.wikisource.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9_%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D9%88%D9%89/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF_%D8%A7%D9%84%D8%AD%D8%A7%D8%AF%D9%8A_%D8%B9%D8%B4%D8%B1/%D9%81%D8%B5%D9%84_%D9%81%D9%8A_%D8%A7%D9%84%D9%83%D9%88%D9%86_%D9%8A%D9%82%D8%B8%D8%A9_%D9%88%D9%85%D9%86%D8%A7%D9%85%D8%A7
+  note:
+    ar: يستعمل ابن تيمية «من شأنه أن» لما في طبع الشيء. فالقلب «من شأنه أن يبصر» لطبيعته.
+    en: 'Ibn Taymiyya uses «من شأنه أن» for what lies in a thing''s nature: the heart''s nature is to see.'
+added: '2026-11-06'

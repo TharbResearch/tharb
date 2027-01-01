@@ -1,0 +1,72 @@
+id: AGR-012
+title:
+  ar: الفعل المعتل بعد الجازم
+  en: A weak verb after a jussive particle
+category: AGR
+severity: error
+scope: [all]
+statement:
+  ar: احذف حرف العلة من آخر المضارع المعتل الآخر بعد الجازم («لم يأتِ»، «لم يرَ»)، واحذف عينه الساكنة في الأجوف («لم يكن»، «إن لم تسر»).
+  en: After a jussive particle a verb ending in a weak letter drops it («لم يأتِ», «لم يرَ»), and a hollow verb drops its long middle vowel («لم يكن», «إن لم تسر»).
+rationale:
+  ar: إثبات حرف العلة خطأ مرئي لا خلاف فيه إلا في ضرورة الشعر، لأن جزم المعتل يظهر في الكتابة بحذف هذا الحرف.
+  en: In weak verbs the jussive is visible in writing as a missing letter, so keeping the letter is a visible error, allowed only by poetic licence.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?لم\s+[ينأ](?:أتي|مشي|بني|جري|قضي|عطي|نتهي|كفي|بقي|لقي)(?!\w)
+  - (?<!\w)[وف]?لم\s+[يتنأ](?:نسى|سعى|خشى|دعو|رجو|بدو|نجو|كون|قول|سير|عود|زور|بيع|خاف|نام|صير)(?!\w)
+  note: «لم يرى» is left to the judge because «لم ترى» fills old verse as a licence. Only «لم» is detected, since «لما يأتي» is often «ل» + «ما» (for what comes). Verbs ending in ي are flagged only with ي، ن or أ, since «لم تأتي» is the correct feminine form.
+examples:
+- bad: لم يأتي الرد بعد
+  good: لم يأتِ الرد بعد
+- bad: لم ينتهي التحديث بعد
+  good: لم ينتهِ التحديث بعد
+- bad: إذا لم يكون الحساب مفعلًا
+  good: إذا لم يكن الحساب مفعلًا
+exceptions:
+- إثبات حرف العلة لضرورة الشعر.
+- 'الفعل الأجوف المسند إلى ألف الاثنين أو واو الجماعة يبقى فيه حرف العلة: ﴿فَإِن لَّمْ يَكُونَا رَجُلَيْنِ﴾ [البقرة: 282]، ﴿أَفَلَمْ يَكُونُوا۟ يَرَوْنَهَا﴾ [الفرقان: 40].'
+evidence:
+- kind: grammar
+  text: الفعل المعتل الآخر إذا جُزِمَ فلابد من حذف حرف العلة منه
+  source: 'معجم الصواب اللغوي، مدخل 4268: لم ينساه'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/636
+  note:
+    ar: يعد المعجم «فلم ينسه» الفصيحة.
+    en: The dictionary ranks «فلم ينسه» as the eloquent form.
+- kind: quran
+  text: أَلَمْ يَأْتِكُمْ نَبَؤُا۟ ٱلَّذِينَ مِن قَبْلِكُمْ
+  source: سورة إبراهيم 9
+  note:
+    ar: الآية تحذف الياء من «يأتي» بعد الجازم «لم».
+    en: The final ي of «يأتي» drops after the jussive «لم».
+- kind: quran
+  text: وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ
+  source: سورة الإخلاص 4
+  note:
+    ar: الآية تحذف الواو من الفعل الأجوف «يكون» بعد الجازم.
+    en: The hollow verb «يكون» loses its long vowel after the jussive.
+acceptable_arabic:
+  ar: إثبات حرف العلة بعد «لم» في المثنى وجمع المذكر («لم يكونا»، «لم يكونوا») هو الصواب القرآني، والقاعدة في المفرد («لم يكن»).
+  en: Keeping the weak letter after «لم» in the dual and the masculine plural («لم يكونا», «لم يكونوا») is the Quranic norm; the rule is about the singular («لم يكن»).
+  evidence:
+  - kind: quran
+    text: فَإِن لَّمْ يَكُونَا رَجُلَيْنِ فَرَجُلٌ وَٱمْرَأَتَانِ
+    source: سورة البقرة 282
+    note:
+      ar: 'في آية الدَّين: حرف العلة ثابت في «لَّمْ يَكُونَا» على المثنى لأن الأجوف المجزوم متصل بألف الاثنين.'
+      en: 'In the verse of debt the jussive hollow verb takes the dual ending and keeps its weak letter: «لَّمْ يَكُونَا».'
+  - kind: quran
+    text: أَفَلَمْ يَكُونُوا۟ يَرَوْنَهَا
+    source: سورة الفرقان 40
+    note:
+      ar: 'جمع المذكر كذلك في آية الفرقان: حرف العلة ثابت في «أَفَلَمْ يَكُونُوا۟» لأن واو الجماعة ملحقة بالأجوف.'
+      en: 'The masculine plural does the same in al-Furqan: «أَفَلَمْ يَكُونُوا۟» keeps the weak letter after the jussive.'
+  - kind: quran
+    text: وَبَدَا لَهُم مِّنَ ٱللَّهِ مَا لَمْ يَكُونُوا۟ يَحْتَسِبُونَ
+    source: سورة الزمر 47
+    note:
+      ar: 'وشاهد ثالث في آية الزمر: حرف العلة ثابت بعد الجزم في «لَمْ يَكُونُوا۟» على جمع المذكر.'
+      en: 'A third instance in al-Zumar: «لَمْ يَكُونُوا۟» likewise keeps the weak letter after «لم».'
+added: '2026-11-06'

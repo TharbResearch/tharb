@@ -1,0 +1,67 @@
+id: NUM-007
+title:
+  ar: جنس العدد من ثلاثة إلى عشرة
+  en: Gender of the numbers three to ten
+category: NUM
+severity: style
+scope: [all]
+statement:
+  ar: 'يخالف العدد من ثلاثة إلى عشرة مفرد المعدود في التذكير والتأنيث: اكتب «ثلاثة ملفات» لأن المفرد «ملف»، و«سبع ساعات» لأن المفرد «ساعة». والعبرة بالمفرد لا بصيغة الجمع. اكتب العدد المضاف بلا تنوين («خمس طالبات»).'
+  en: The numbers three to ten take the opposite gender to the singular of the counted noun («ثلاثة ملفات» because the singular is «ملف», «سبع ساعات» because it is «ساعة»). The singular decides, not the plural form, and a number annexed to its noun takes no tanween («خمس طالبات»).
+rationale:
+  ar: يكتب الكاتب «ثلاث ملفات» و«أربع مستشفيات» مع أن المفرد فيهما مذكر، لأن الجمع بالألف والتاء يوهم التأنيث.
+  en: The -ات plural suggests a feminine noun, so writers produce «ثلاث ملفات» and «أربع مستشفيات» although both singulars are masculine.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)[وفلب]?(?:ثلاث|أربع|خمس|سبع|ثماني|تسع)\s+(?:ملفات|مستشفيات|مؤتمرات|طلبات|حسابات|تطبيقات|مستندات|مجلدات|اجتماعات|مشروعات|منتجات|أشهر|أسابيع|أعوام|فروع|مواقع|تقارير|ملايين|آلاف)(?!\w)
+  - (?<!\w)[وفلب]?(?:ثلاثة|أربعة|خمسة|ستة|سبعة|ثمانية|تسعة|عشرة)\s+(?:ساعات|دقائق|ثوان|صفحات|مرات|سنوات|سنين|ليال|رسائل|شركات|خدمات|ميزات|طالبات|دول|مدن|لغات)(?!\w)
+  note: A closed list of counted nouns whose singular gender is clear; the judge checks the rest.
+examples:
+- bad: رفعنا ثلاث ملفات
+  good: رفعنا ثلاثة ملفات
+- bad: استغرق الإصلاح سبعة ساعات
+  good: استغرق الإصلاح سبع ساعات
+- bad: افتتحت الوزارة أربع مستشفيات
+  good: افتتحت الوزارة أربعة مستشفيات
+exceptions:
+- «ثلاث أيام» وردت في «البداية والنهاية» لابن كثير، والمشهور «ثلاثة أيام».
+related: [NUM-001]
+evidence:
+- kind: quran
+  text: سَبْعَ لَيَالٍ وَثَمَٰنِيَةَ أَيَّامٍ
+  source: سورة الحاقة 7
+  note:
+    ar: 'خالف العدد مفرد المعدود: «سبع» مع «ليلة» و«ثمانية» مع «يوم».'
+    en: 'The number takes the opposite gender: «سبع» with «ليلة», «ثمانية» with «يوم».'
+- kind: grammar
+  text: الأعداد من (٣ - ١٠) تخالف المعدود تذكيرًا وتأنيثًا بشرط أن يكون المعدود مذكورًا في الكلام، وأن يكون متأخرًا عن لفظ العدد.
+  source: 'معجم الصواب اللغوي، مدخل 1821: ثلاث تلاميذ'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/287
+  note:
+    ar: يعد المعجم «ثلاثة تلاميذ» الفصيحة.
+    en: The dictionary ranks «ثلاثة تلاميذ» as the eloquent form.
+- kind: dictionary
+  text: ويمكن تصحيح المثال المرفوض استنادًا إلى ما أجازه بعض النحاة
+  source: 'معجم الصواب اللغوي، مدخل 1825: ثلاث قرارات'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/287
+  note:
+    ar: يصحّ المثال المرفوض عند بعض النحاة فيما ينقله المعجم.
+    en: The dictionary adds that some grammarians allowed the rejected example, so it can be defended.
+acceptable_arabic:
+  ar: «ثلاث أيام» وردت في «البداية والنهاية» لابن كثير، والمشهور «ثلاثة أيام».
+  en: «ثلاث أيام» occurs in Ibn Kathir's «البداية والنهاية»; the common form is «ثلاثة أيام».
+  evidence:
+  - kind: prose
+    text: دعا أهل القصر الأبيض ثلاث أيام على لسان سلمان الفارسي
+    source: البداية والنهاية (ابن كثير)
+    note:
+      ar: 'ابن كثير يكتب: «دعا أهل القصر الأبيض ثلاث أيام على لسان سلمان الفارسي»، والعدد مجرد من التاء مع «أيام».'
+      en: 'Ibn Kathir writes «ثلاث أيام» in plain prose: the number without ة before the masculine «أيام».'
+  - kind: prose
+    text: وبعد ثلاث أيام بويع
+    source: البداية والنهاية (ابن كثير)
+    note:
+      ar: 'يتكرر في الكتاب نفسه تجريد «ثلاث» من التاء مع «أيام»: «وبعد ثلاث أيام بويع».'
+      en: 'The same book repeats it: «وبعد ثلاث أيام بويع», again without ة before «أيام».'
+added: '2026-11-06'

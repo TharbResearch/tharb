@@ -1,0 +1,24 @@
+id: LEX-045
+title:
+  ar: «وبالتالي» رابطًا للنتيجة
+  en: «وبالتالي» for consequently
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: اربط النتيجة بسببها بالفاء أو «لذلك»، لا بـ«وبالتالي».
+  en: Link a result to its cause with the فاء or «لذلك», not «وبالتالي».
+rationale:
+  ar: «وبالتالي» نقل لـ «and consequently»، والعربية تربط السبب بنتيجته بالفاء.
+  en: «وبالتالي» copies «and consequently»; Arabic links cause and result with the فاء.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?بالتالي(?!\w)
+  note: Flags «بالتالي» with or without و.
+examples:
+- bad: تأخر الدفع، وبالتالي أُلغي الطلب
+  good: تأخر الدفع فأُلغي الطلب
+- bad: الخادم معطل، وبالتالي لن تصل الرسائل
+  good: الخادم معطل، فلن تصل الرسائل
+added: '2026-11-19'

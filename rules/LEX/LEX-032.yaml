@@ -1,0 +1,31 @@
+id: LEX-032
+title:
+  ar: «بكلمات أخرى» للتفسير
+  en: «بكلمات أخرى» to rephrase
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: فسّر الكلام بـ«أي» أو «يعني»، لا بـ«بكلمات أخرى».
+  en: Rephrase with «أي» or «يعني», not «بكلمات أخرى».
+rationale:
+  ar: العبارة نقل لـ «in other words»، وأداة التفسير العربية «أي».
+  en: The phrase copies «in other words»; the Arabic particle of explanation is «أي».
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?بكلمات\s+أخرى(?!\w)
+  note: Flags the fixed phrase.
+examples:
+- bad: بكلمات أخرى، لن يتغير السعر
+  good: أي أن السعر لن يتغير
+- bad: بكلمات أخرى، تأخر المشروع شهرين
+  good: يعني أن المشروع تأخر شهرين
+evidence:
+- kind: prose
+  text: 'قلت: صالح، أي: أنا صالح'
+  source: اللمع في العربية (ابن جني)
+  note:
+    ar: اللمع يفسر الكلام بـ«أي».
+    en: Al-Luma' glosses speech with «أي», the Arabic tool for rephrasing.
+added: '2026-11-19'

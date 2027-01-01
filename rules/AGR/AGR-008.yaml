@@ -1,0 +1,56 @@
+id: AGR-008
+title:
+  ar: «لا زال» في الإخبار
+  en: «لا زال» in a statement
+category: AGR
+severity: style
+scope: [all]
+statement:
+  ar: أخبر عن الاستمرار بـ«ما زال» مع الماضي و«لا يزال» مع المضارع. أما «لا» مع الماضي «زال» فدعاء («لا زلت بخير»).
+  en: State continuation with «ما زال» (past form) or «لا يزال» (imperfect); «لا» with the past form «زال» is a prayer («لا زلت بخير»).
+rationale:
+  ar: تنقلب الجملة من الخبر إلى الدعاء إذا دخلت «لا» على الماضي غير المكرر.
+  en: «لا» before a single past verb makes it a wish, so the statement turns into a prayer.
+detect:
+  kind: judgment
+  note: «لا زال» as a prayer is everywhere in old verse, so only the judge can tell a prayer from a statement.
+examples:
+- bad: لا زال الخادم متوقفًا
+  good: ما زال الخادم متوقفًا
+- bad: لا زلنا نعمل على الإصلاح
+  good: ما زلنا نعمل على الإصلاح
+exceptions:
+- الدعاء («لا زلت في خير وعافية»).
+- «لا زال» للإخبار في الشعر القديم («ولا زلنا كما كنا نكون»). أجاز بعض العلماء لذلك دخول «لا» على الماضي.
+evidence:
+- kind: grammar
+  text: إذا أريد نفي الفعل الماضي، فالفصيح نفيه بـ «ما»
+  source: 'معجم الصواب اللغوي، مدخل 4178: لا زال'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/624
+  note:
+    ar: يقدّم المعجم «ما زال» و«لا يزال»، ذاكرًا أن «لا» مع الماضي في غير التكرار تفيد الدعاء.
+    en: The dictionary ranks «ما زال» and «لا يزال» first and notes that «لا» with a past verb otherwise expresses a prayer.
+- kind: quran
+  text: وَلَا يَزَالُونَ مُخْتَلِفِينَ
+  source: سورة هود 118
+  note:
+    ar: الآية تخبر عن الاستمرار بـ«لا» مع المضارع «يزال».
+    en: Continuation is stated with «لا» and the imperfect «يزال».
+- kind: dictionary
+  text: وأجاز بعض العلماء دخول «لا» على الفعل الماضي في غير الحالتين السابقتين لوروده في الشعر
+  source: 'معجم الصواب اللغوي، مدخل 4178: لا زال'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/624
+  note:
+    ar: وينقل المعجم أن بعض العلماء أجازوا «لا» مع الماضي في غير الحالتين، لوروده في الشعر.
+    en: The dictionary adds that some scholars allowed «لا» with the past in other cases, since it occurs in poetry.
+acceptable_arabic:
+  ar: يرد «لا زال» في الإخبار في الشعر القديم («ولا زلنا كما كنا نكون»). أجاز بعض العلماء كذلك دخول «لا» على الماضي.
+  en: «لا زال» to state a continuing state («ولا زلنا كما كنا نكون») is in old verse, and some scholars allowed «لا» with the past verb.
+  evidence:
+  - kind: verse
+    text: ولا زلنا كما كنا نكون
+    source: شعر قديم، مطلع القصيدة «ألا أبلغ أبا قيس رسولا»
+    note:
+      ar: 'شعر قديم: «ولا زلنا كما كنا نكون»، إخبار عن بقاء الحال بـ«لا» والفعل الماضي «زال».'
+      en: 'An old line reports an unbroken state: «ولا زلنا كما كنا نكون», with «لا» and the past verb «زال».'
+added: '2026-11-06'

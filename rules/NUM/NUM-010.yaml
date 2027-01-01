@@ -1,0 +1,67 @@
+id: NUM-010
+title:
+  ar: ألفاظ العقود والعدد المعطوف
+  en: Decades and compound numbers above twenty
+category: NUM
+severity: style
+scope: [all]
+statement:
+  ar: ألفاظ العقود من «عشرين» إلى «تسعين» لا تتغير بالتذكير والتأنيث. إعرابها إعراب جمع المذكر السالم (بالواو رفعًا وبالياء نصبًا وجرًّا). وفي العدد المعطوف يجري الجزء الأول على حكمه منفردًا («ثلاثة وعشرون طلبًا»، «إحدى وثلاثون ليلة»).
+  en: The decades twenty to ninety do not change for gender and decline like sound masculine plurals (-ون in the nominative, -ين otherwise); in numbers such as twenty-three the first part follows its own rule («ثلاثة وعشرون طلبًا», «إحدى وثلاثون ليلة»).
+rationale:
+  ar: الخطأ الشائع إثبات الياء في العقود في كل موقع أو إجراء الجزء الأول على جنس المعدود.
+  en: Writers keep -ين in every position and make the first part agree with the noun.
+detect:
+  kind: judgment
+examples:
+- bad: وصلنا ثلاث وعشرون طلبًا
+  good: وصلنا ثلاثة وعشرون طلبًا
+- bad: زار المعرض تسعين شخصًا
+  good: زار المعرض تسعون شخصًا
+- bad: استمر الصيام واحدًا وثلاثين ليلة
+  good: استمر الصيام إحدى وثلاثين ليلة
+exceptions:
+- مطابقة الجزء الأول («خمسة وأربعين ليلة») في صحيح مسلم وكتب قديمة، والمختار المخالفة.
+related: [NUM-002]
+evidence:
+- kind: quran
+  text: لَهُۥ تِسْعٌ وَتِسْعُونَ نَعْجَةً
+  source: سورة ص 23
+  note:
+    ar: جاء العقد مرفوعًا بالواو، والجزء الأول على حكمه منفردًا («تسع» مع «نعجة»).
+    en: The decade is nominative in -ون, and the first part follows its own gender rule («تسع» with «نعجة»).
+- kind: quran
+  text: وَوَٰعَدْنَا مُوسَىٰ ثَلَٰثِينَ لَيْلَةً
+  source: سورة الأعراف 142
+  note:
+    ar: جاء العقد منصوبًا بالياء بلفظ واحد مع المعدود المؤنث.
+    en: The decade is accusative in -ين and keeps one form with a feminine noun.
+acceptable_arabic:
+  ar: مطابقة الجزء الأول من العدد المعطوف («خمسة وأربعين ليلة»، «تسع وأربعون رجلًا») في صحيح مسلم وكتب قديمة، والمشهور المخالفة.
+  en: The first part of a compound number agreeing with its counted noun («خمسة وأربعين ليلة») is in Sahih Muslim and classical books; the common form disagrees.
+  evidence:
+  - kind: hadith
+    text: بأربعين أو خمسة وأربعين ليلة
+    source: صحيح مسلم، كتاب القدر
+    note:
+      ar: 'في صحيح مسلم: «بأربعين أو خمسة وأربعين ليلة»، وأول العدد «خمسة» بتاء التأنيث مثل «ليلة».'
+      en: 'Sahih Muslim transmits «خمسة وأربعين ليلة»: the first part «خمسة» takes the ة, the form of its feminine noun «ليلة».'
+  - kind: hadith
+    text: الشهران تسع وخمسون يوما
+    source: مجمع الزوائد، كتاب الصيام
+    note:
+      ar: 'عن ابن مسعود: «الشهران تسع وخمسون يوما»، وأول العدد «تسع» بلا تاء مثل «يوم».'
+      en: 'From Ibn Mas''ud: «تسع وخمسون يوما», the first part without ة before the masculine «يوم».'
+  - kind: prose
+    text: وهم تسع وأربعون رجلا الذين أحصوا
+    source: البداية والنهاية (ابن كثير)
+    note:
+      ar: 'ابن كثير يكتب: «وهم تسع وأربعون رجلا»، وأول العدد بلا تاء مثل «رجل».'
+      en: 'Ibn Kathir writes: «تسع وأربعون رجلا», the first part without ة like the masculine «رجل».'
+  - kind: prose
+    text: زعم أهل العلم والنجوم أني أموت إلى ثلاث وثلاثين يوما
+    source: كتاب المحتضرين
+    note:
+      ar: 'في كتاب المحتضرين: «إلى ثلاث وثلاثين يوما»، وأول العدد بلا تاء مثل «يوم».'
+      en: 'An old book reads «ثلاث وثلاثين يوما»: the first part without ة, like the masculine «يوم».'
+added: '2026-11-06'

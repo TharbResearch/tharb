@@ -1,0 +1,34 @@
+id: STY-021
+title:
+  ar: «الذين لديهم» بدل «أصحاب»
+  en: «الذين لديهم» for «أصحاب»
+category: STY
+severity: style
+scope: [all]
+statement:
+  ar: إذا أمكن الوصف بـ«أصحاب» أو «ذوي» أو «أهل» فقدّمه على «الذين لديهم».
+  en: Where «أصحاب», «ذوي» or «أهل» will do, prefer them to «الذين لديهم».
+rationale:
+  ar: «الذين لديهم» نقل لـ «who have»، والإضافة أوجز.
+  en: «الذين لديهم» copies «who have»; the construct is shorter.
+detect:
+  kind: judgment
+examples:
+- bad: يُمنح الدعم للعملاء الذين لديهم اشتراك سنوي
+  good: يُمنح الدعم لأصحاب الاشتراك السنوي
+- bad: يحق للموظفين الذين لديهم خبرة طويلة التقديم
+  good: يحق لذوي الخبرة الطويلة من الموظفين التقديم
+evidence:
+- kind: quran
+  text: أُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلْجَنَّةِ هُمْ فِيهَا خَٰلِدُونَ
+  source: سورة البقرة 82
+  note:
+    ar: يجري في القرآن «أصحاب الجنة» وصفًا بلفظ أصحاب.
+    en: The Qur'an describes people by «أصحاب الجنة».
+- kind: quran
+  text: وَءَاتَى ٱلْمَالَ عَلَىٰ حُبِّهِۦ ذَوِى ٱلْقُرْبَىٰ
+  source: سورة البقرة 177
+  note:
+    ar: يجري في القرآن «ذَوِى ٱلْقُرْبَىٰ» وصفًا بلفظ ذوي.
+    en: The Qur'an describes kin by «ذَوِى ٱلْقُرْبَىٰ».
+added: '2026-11-19'

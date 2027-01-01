@@ -1,0 +1,56 @@
+id: SEM-002
+title:
+  ar: «الفترة» لمدة العمل أو وقته
+  en: «فترة» for a working period or time slot
+category: SEM
+severity: calque
+scope: [all]
+statement:
+  ar: الفترة ما يفتر فيه الشيء أو ينقطع («فترة صمت بين رسالتين»، «فترة هدوء قبل العاصفة»). أما الزمن الذي يدوم فيه الشيء أو يقع فيه أو يُدفع له (التجربة، الاشتراك، التوصيل، العمل) فاسمه «مدة» أو «وقت» أو «موعد»، وأوقاته «أوقات» و«ساعات». اكتب «مدة التجربة»، «مدة الاشتراك»، «موعد التوصيل»، «أوقات العمل».
+  en: '«فترة» is a time in which something slackens or stops («فترة صمت بين رسالتين», «فترة هدوء قبل العاصفة»). The time something lasts, happens in or is paid for (a trial, a subscription, a delivery, work) is «مدة», «وقت» or «موعد», and its hours «أوقات» and «ساعات»: «مدة التجربة», «مدة الاشتراك», «موعد التوصيل», «أوقات العمل».'
+rationale:
+  ar: صار اللفظ الدال على الانقطاع اسمًا لزمن الاتصال والعمل بعد أن حملت «فترة» معنى «period» الإنجليزي.
+  en: «فترة» took on the sense of English period, so a word for a pause now names the time of work itself.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)[وفلب]?(?:ال)?فتر(?:ة|ات)\s+(?:العمل|الدوام|الاشتراك|التجربة|الصيانة|الانتظار|الدراسة|التسجيل|الصباح|المساء|الحجز|العرض|الضمان|السماح|الصباحية|المسائية|التجريبية|الزمنية|المدفوعة|المجانية|الفوترة)(?!\w)
+  - (?<!\w)[وفلب]?فترت(?:ك|كم|نا|ه|ها)\s+(?:التجريبية|المجانية|المدفوعة)(?!\w)
+  - (?<!\w)[وف]?لفترة\s+(?:محدودة|معينة)(?!\w)
+  note: Flags «فترة» and «فترات» before a closed list of working-time words. A bare «الفترة» needs context and is left to the judge.
+examples:
+- bad: فترة العمل من 9 إلى 5
+  good: أوقات العمل من 9 إلى 5
+- bad: انتهت الفترة التجريبية
+  good: انتهت مدة التجربة
+- bad: اختر من فترات العمل المتاحة
+  good: اختر من أوقات العمل المتاحة
+- bad: تبدأ فترة الاشتراك من يوم الدفع
+  good: تبدأ مدة الاشتراك من يوم الدفع
+- bad: عرض لفترة محدودة
+  good: عرض محدود المدة
+exceptions:
+- «فترة» لما يفتر فيه الشيء أو ينقطع، أو لما بين حدثين لا يقع فيه شيء («فترة صمت»، «جاء بعد فترة من الرسائل»).
+related: [SYN-012]
+evidence:
+- kind: dictionary
+  text: الفَتْرَةُ الانكسار والضعف
+  source: لسان العرب، مادة فتر
+  url: https://www.maajim.com/dictionary/%D9%81%D8%AA%D8%B1
+  note:
+    ar: أصل الفترة الفتور والضعف.
+    en: The original sense of فترة is slackening and weakness.
+- kind: dictionary
+  text: الفَتْرَةُ ما بين الرسولين من رُسل الله عز و جل
+  source: مختار الصحاح، مادة فتر
+  url: https://www.maajim.com/dictionary/%D9%81%D8%AA%D8%B1
+  note:
+    ar: الفترة في أصلها ما بين زمنين انقطع فيه الأمر.
+    en: فترة originally means the interval between two times when something lapsed.
+- kind: quran
+  text: عَلَىٰ فَتْرَةٍ مِّنَ ٱلرُّسُلِ
+  source: سورة المائدة 19
+  note:
+    ar: الفترة في القرآن انقطاع الرسل بين زمنين.
+    en: In the Quran فترة is the gap between messengers.
+added: '2026-11-06'

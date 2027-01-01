@@ -1,0 +1,67 @@
+id: AGR-013
+title:
+  ar: اسم المفعول بلا حرف الجر الذي يتعدى به فعله
+  en: A passive participle without its verb's preposition
+category: AGR
+severity: style
+scope: [all]
+statement:
+  ar: اسم المفعول من فعل يتعدى بحرف جر يحتاج إلى ذلك الحرف مع ضمير يعود على الموصوف. اكتب «مصدر موثوق به» و«غير مسموح به» و«القوانين المعمول بها».
+  en: The passive participle of a verb that takes its object through a preposition needs that preposition with a pronoun back to the noun («مصدر موثوق به», «غير مسموح به», «القوانين المعمول بها»).
+rationale:
+  ar: نائب الفاعل هنا هو الجار والمجرور. حذفه يترك اسم المفعول بلا نائب فاعل.
+  en: The prepositional phrase is the subject of the passive participle; dropping it leaves the participle with no subject.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?غير\s+مسموح(?:ة)?(?=\s*(?:[.،؛:!؟]|$))
+  - (?<!\w)(?:مصدر|مرجع|تقرير|كتاب|موقع|صفحة|دراسة|بحث)\s+(?:\S+\s+){0,2}?(?:ال)?موثوق(?:ة|ون|ين)?(?!\w)(?!\s+(?:ب|في|من))
+  - (?<!\w)[وفلب]?ال(?:معمول|مسموح|مرغوب|مشكوك)\s*(?=[.،؛:!؟]|$)
+  note: Flags «غير مسموح» and a defined «المعمول/المرغوب/المشكوك» standing alone at the end of a clause; «موثوق» is flagged only after a source word such as «مصدر» or «تقرير», and as a term of hadith criticism it is left alone.
+examples:
+- bad: اعتمد على مصدر موثوق
+  good: اعتمد على مصدر موثوق به
+- bad: هذا الإجراء غير مسموح.
+  good: هذا الإجراء غير مسموح به.
+- bad: اطلع على الأنظمة المعمول.
+  good: اطلع على الأنظمة المعمول بها.
+exceptions:
+- «موثوق» بلا «به» مصطلح قديم في الجرح والتعديل («رجال إسناده موثوقون»). كذلك أجاز معجم الصواب نحو «هذا أمر مَنْدُوب».
+evidence:
+- kind: grammar
+  text: هذا أمر مَنْدُوب إليه [فصيحة]
+  source: 'معجم الصواب اللغوي، مدخل 203: اسم المفعول من الفعل اللازم'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/864
+  note:
+    ar: يعد المعجم اسم المفعول مع حرف الجر والضمير الفصيحة.
+    en: The dictionary ranks the passive participle with its preposition and pronoun as the eloquent form.
+- kind: quran
+  text: غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ
+  source: سورة الفاتحة 7
+  note:
+    ar: جاء اسم المفعول من فعل يتعدى بحرف جر مع الحرف والضمير.
+    en: A passive participle of a verb taking a preposition appears with that preposition and a pronoun.
+- kind: dictionary
+  text: هذا أمر مَنْدُوب [صحيحة]
+  source: 'معجم الصواب اللغوي، مدخل 203: اسم المفعول من الفعل اللازم'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/864
+  note:
+    ar: حذف الحرف جائز لأن معجم الصواب يعد «هذا أمر مندوب» صحيحة.
+    en: The dictionary rates «هذا أمر مندوب» as correct, so the bare participle is allowed.
+acceptable_arabic:
+  ar: «موثوق» بلا به مصطلح قديم في الجرح والتعديل («رجال إسناده موثوقون»).
+  en: Bare «موثوق» is the classical term of hadith criticism («رجال إسناده موثوقون»).
+  evidence:
+  - kind: dictionary
+    text: وهي موثوق بها وهم موثوق
+    source: لسان العرب، مادة وثق
+    note:
+      ar: 'في مادة «وثق»: «وهي موثوق بها وهم موثوق»، والجمع «موثوق» بلا «به».'
+      en: 'In the entry of «وثق» the forms run «وهي موثوق بها وهم موثوق»: the plural «موثوق» with no «به».'
+  - kind: prose
+    text: ورجال إسناده موثوقون وصححه بن حبان والحاكم
+    source: تعجيل المنفعة بزوائد رجال الأئمة الأربعة
+    note:
+      ar: 'مصطلح الرجال: «ورجال إسناده موثوقون»، جمع «موثوق» خبرًا بلا «به» في الكلام القديم.'
+      en: In the old scholars' formula «رجال إسناده موثوقون», the bare plural participle serves as predicate, with no به.
+added: '2026-11-06'

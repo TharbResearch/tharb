@@ -1,0 +1,31 @@
+id: LEX-052
+title:
+  ar: «يبدو لي أنّ» بدل «أرى»
+  en: «يبدو لي أنّ» for I think
+ar: «يبدو لي» و«بدا لي أنّ» لتقرير الرأي عربي أصيل، في كلام عمر و«التمهيد» لابن عبد البر وفي الشعر القديم.
+en: «يبدو لي» and «بدا لي أنّ» for an opinion are classical, in the words attributed to Umar, in Ibn Abd al-Barr's «التمهيد» and in old verse.
+evidence:
+- kind: prose
+  text: ثم يبدو لي أن أعطيهم
+  source: زاد المعاد (ابن القيم)
+  note:
+    ar: 'في خبر عمر: «ثم يبدو لي أن أعطيهم»، والفعل مضارع في معنى ظهور الرأي والتغيير.'
+    en: 'In Umar''s reported words, «ثم يبدو لي أن أعطيهم»: the present «يبدو لي» for an opinion that emerges.'
+- kind: prose
+  text: أكره أن أقول فيه برأي ثم يبدو لي غيره فأطلبك
+  source: التمهيد (ابن عبد البر)
+  note:
+    ar: '«أكره أن أقول فيه برأي ثم يبدو لي غيره»: «يبدو لي» مضارع بمعنى ظهور الرأي.'
+    en: '«أكره أن أقول فيه برأي ثم يبدو لي غيره»: the present «يبدو لي» for an opinion that emerges.'
+- kind: verse
+  text: إلى أن بدا لي أن دمع الأسى جمر
+  source: شعر قديم، مطلع القصيدة «أعاتب فيك الدهر لو أعتب الدهر»
+  note:
+    ar: 'بيت قديم: «إلى أن بدا لي أن دمع الأسى جمر»، فـ«بدا لي أن» بمعنى تبين له الرأي.'
+    en: In an old verse, «بدا لي أن» means it became clear to him that the tear of sorrow was embers.
+- kind: verse
+  text: ولما بدا لي أن ما كنت أرتجي؛ من الأمر ولى، بعدما قلت أقبلا
+  source: شعر قديم، مطلع القصيدة «ولما بدا لي أن ما كنت أرتجي»
+  note:
+    ar: '«بدا لي أن» وخبرها مؤخر بعدها: «من الأمر ولى»، أي تبين له زوال ما رجاه.'
+    en: 'Here «بدا لي أن» has its predicate delayed after it, «من الأمر ولى»: it became clear to him that what he had hoped was gone.'

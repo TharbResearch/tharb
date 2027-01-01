@@ -1,0 +1,37 @@
+id: LEX-001
+title:
+  ar: «الخاص بك» بدل الضمير المتصل
+  en: «الخاص بك» instead of the attached pronoun
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: انسب الملكية بالضمير المتصل («حسابك»)، أو احذفها إذا لم تضف معنى، ولا تكتب «الخاص بـ» و«الخاصة بـ».
+  en: Mark possession with the attached pronoun («حسابك»), or drop it when it adds nothing; do not use «الخاص بـ» or «الخاصة بـ».
+rationale:
+  ar: «الخاص بك» نقل لـ «your» و«of»، والضمير المتصل يؤدي المعنى في حرف.
+  en: «الخاص بك» renders English your/of; the suffix pronoun does it in one letter.
+detect:
+  kind: pattern
+  patterns:
+  - الخاص(?:ة)?\s+ب(?:ك|كم|كما|كن|ي|نا)(?!\w)
+  note: Flags «الخاص بـ» and «الخاصة بـ» with a first- or second-person pronoun, where it stands for my, our or your. «خاص به» meaning peculiar to something is not flagged.
+examples:
+- bad: أدخل البريد الإلكتروني الخاص بك
+  good: أدخل بريدك الإلكتروني
+- bad: إعادة تعيين كلمة المرور الخاصة بك
+  good: إعادة تعيين كلمة المرور
+- bad: مساحة التخزين الخاصة بك
+  good: مساحة التخزين
+- bad: متغيرات البيئة الخاصة بك
+  good: متغيرات البيئة
+exceptions:
+- «خاص» بمعنى غير عام أو مميز («رسالة خاصة، عرض خاص»)، و«خاصّ به» بمعنى مقصور عليه لا يشركه فيه غيره («لكل علم اسمه الخاص به»).
+evidence:
+- kind: quran
+  text: ٱقْرَأْ كِتَٰبَكَ
+  source: سورة الإسراء 14
+  note:
+    ar: نسب الشاهد الكتاب إلى صاحبه بالضمير المتصل كما توصي القاعدة.
+    en: Possession is marked with the attached pronoun, the form the rule recommends.
+added: '2026-11-06'

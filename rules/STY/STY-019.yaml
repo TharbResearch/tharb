@@ -1,0 +1,23 @@
+id: STY-019
+title:
+  ar: الظرف المقدّم المفصول بفاصلة
+  en: A fronted adverbial set off by a comma
+category: STY
+severity: style
+scope: [all]
+statement:
+  ar: 'أخّر الظرف العام إلى موضعه أو اكتبه مع الجملة بلا فاصلة: «لم تعد هذه الطريقة مستعملة اليوم».'
+  en: 'Move a general adverbial to its place, or join it without a comma: «لم تعد هذه الطريقة مستعملة اليوم».'
+rationale:
+  ar: تقديم الظرف مفصولًا بفاصلة («في الوقت الحاضر، …») عادة إنجليزية في الترقيم والبناء.
+  en: Fronting an adverbial with a comma («في الوقت الحاضر، …») is an English habit of punctuation and structure.
+detect:
+  kind: judgment
+examples:
+- bad: في الوقت الحاضر، لم تعد هذه الطريقة مستعملة
+  good: لم تعد هذه الطريقة مستعملة اليوم
+- bad: في نهاية المطاف، اختار الفريق الخطة الثانية
+  good: واختار الفريق آخر الأمر الخطة الثانية
+exceptions:
+- الظرف الذي يُقدَّم لغرض («في رمضان يكثر الصيام»).
+added: '2026-11-19'

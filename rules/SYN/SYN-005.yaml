@@ -1,0 +1,48 @@
+id: SYN-005
+title:
+  ar: «من خلال» و«عبر» وسيطين للوسيلة
+  en: «من خلال» and «عبر» as calqued means
+category: SYN
+severity: calque
+scope: [all]
+statement:
+  ar: اذكر الوسيلة أو القناة التي يقع بها الفعل (رابط، بريد، تطبيق، إعدادات، ضغطة، إرسال) بالباء أو «في» أو «من» أو بالصياغة المباشرة، لا بـ«من خلال» ولا «عبر». وتبقى «عبر» لاجتياز المكان («عبر الحدود»).
+  en: Give the means or channel an action goes through (a link, email, an app, settings, a tap, sending) with «بـ», «في», «من» or direct phrasing, not «من خلال» or «عبر». «عبر» stays for crossing a place («عبر الحدود»).
+rationale:
+  ar: «من خلال» و«عبر» للوسيلة ترجمة لـ «through» و«via»، والباء تؤدي المعنى بحرف واحد.
+  en: «من خلال» and «عبر» for the means translate through and via; the instrumental «بـ» does the job in one letter.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?من\s+خلال\s+(?:(?:ال)?(?:ت[ء-ي]{2}ي[ء-ي]|الت[ء-ي]ا?[ء-ي]{2}|إ[ء-ي]{1,2}ا[ء-ي]|ا[ء-ي]ت[ء-ي]ا[ء-ي]|ان[ء-ي]{2}ا[ء-ي]|است[ء-ي]{1,2}ا[ء-ي]|م[ء-ي]ا[ء-ي]{2}ة|(?:حفظ|حذف|دفع|نشر|نسخ|نقل|فتح|بحث|ربط|رفع|دمج|عرض|ضغط|نقر|عمل|عملية)(?![ء-ي]{2}))|(?:ال)?(?:إعدادات|قائمة|موقع|تطبيق|منصة|رابط|بريد|حساب|لوحة)(?!\w))
+  - (?<!\w)(?<!من )عبر\s+(?:(?:ال)?(?:ت[ء-ي]{2}ي[ء-ي]|إ[ء-ي]{1,2}ا[ء-ي]|ا[ء-ي]ت[ء-ي]ا[ء-ي]|است[ء-ي]{1,2}ا[ء-ي]|م[ء-ي]ا[ء-ي]{2}ة)|(?:ال)?(?:بريد|إنترنت|تطبيق|موقع|رابط|منصة|هاتف|رسالة|رسائل)(?!\w))
+  note: Flags «من خلال» and «عبر» only before a verbal noun or an interface noun (settings, app, link, email). «من خلال» before a concrete thing seen through gaps, and «عبر» for crossing a place, are not flagged.
+examples:
+- bad: يمكنك استرجاع الحساب من خلال الضغط على الرابط
+  good: تسترجع حسابك بالضغط على الرابط
+- bad: التحقق عبر إرسال رسالة
+  good: التحقق بإرسال رسالة
+- bad: غيّر اللغة من خلال الإعدادات
+  good: غيّر اللغة في الإعدادات
+- bad: اشترك عبر التطبيق
+  good: اشترك من التطبيق
+exceptions:
+- «عبر» بمعنى اجتياز مكان («عبر النهر، عبر الحدود»)، و«عِبَر» جمع عبرة.
+- «من خلال» بمعنى من بين فُرَج الشيء حسًّا («يخرج المطر من خلال السحاب»)، و«خِلال» جمع خَلّة بمعنى الخصال.
+- «بواسطة» و«بوساطة» تصلح للوسيط بين طرفين (SYN-004 يمنعها لذكر الفاعل وحده).
+related: [SYN-004]
+evidence:
+- kind: quran
+  text: ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ
+  source: سورة العلق 4
+  note:
+    ar: التنزيل يذكر الوسيلة بالباء.
+    en: The Quran marks the instrument with the preposition «ب».
+- kind: academy
+  text: أما الوسيلة أو السبب فيمكن التعبير عنها بحرف الجر الباء
+  source: معجم الصواب اللغوي، مدخل «وساطة»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/783
+  note:
+    ar: معجم الصواب ينص على التعبير عن الوسيلة بالباء.
+    en: States that means or cause is expressed with the preposition «ب».
+added: '2026-11-06'

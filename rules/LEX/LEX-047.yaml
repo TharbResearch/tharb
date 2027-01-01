@@ -1,0 +1,23 @@
+id: LEX-047
+title:
+  ar: «أمّن» بمعنى حصّل
+  en: «أمّن» for secured
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب «حصلنا على التمويل» و«وفّرنا المبلغ»، لا «أمّنّا التمويل».
+  en: Write «حصلنا على التمويل» or «وفّرنا المبلغ», not «أمّنّا التمويل».
+rationale:
+  ar: «أمّن» من الأمن، وبمعنى الحصول على الشيء نقل لـ «secured».
+  en: «أمّن» comes from safety; using it for obtaining something copies «secured».
+detect:
+  kind: judgment
+examples:
+- bad: أمّنّا التمويل اللازم للمشروع
+  good: حصلنا على التمويل اللازم للمشروع
+- bad: أمّن الفريق صفقة جديدة
+  good: ظفر الفريق بصفقة جديدة
+exceptions:
+- التأمين وحماية الشيء («أمّن الحساب بكلمة مرور»).
+added: '2026-11-19'

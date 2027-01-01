@@ -1,0 +1,32 @@
+id: STY-005
+title:
+  ar: العبارة المحددة لا العامة
+  en: Specific statements, not generic filler
+category: STY
+severity: style
+scope: [all]
+statement:
+  ar: اكتب العبارة التي تذكر الأمر نفسه وما يحدث فعلًا، لا العبارة العامة التي تصلح لكل موضوع.
+  en: Prefer a statement that names the thing and what actually happens over a generic line that would fit any subject.
+rationale:
+  ar: العبارة العامة لا تخبر القارئ بشيء، بدليل أنها تُنقل إلى أي موضوع دون تغيير.
+  en: A generic line tells the reader nothing and could be moved to any other subject unchanged.
+detect:
+  kind: judgment
+examples:
+- bad: حلول مبتكرة لمستقبل أفضل
+  good: تخفض المحطة الجديدة انقطاع الكهرباء في الحي إلى ساعة في الشهر
+- bad: منصة متكاملة تمكّنك من تحقيق أهدافك
+  good: يحجز التطبيق موعدك في العيادة ويذكّرك به قبل يوم
+- bad: جهود حثيثة لتطوير القطاع
+  good: أنشأت الوزارة ثلاث مدارس مهنية هذا العام
+related: [STY-002, STY-003]
+evidence:
+- kind: rhetoric
+  text: حتى يكون لكل فن من ذلك صدر يدل على عجزه فانه لا خير في كلام لا يدل على معناك
+  source: الجاحظ، «البيان والتبيين»، في شرح قول ابن المقفع في البلاغة
+  url: https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86_%D9%88%D8%A7%D9%84%D8%AA%D8%A8%D9%8A%D9%8A%D9%86
+  note:
+    ar: في شرح قول ابن المقفع أن يدل الكلام على موضوعه بعينه بحيث لا يصلح كلام واحد لكل مقام.
+    en: The gloss on Ibn al-Muqaffa asks that speech point to its own subject, so one generic opening cannot serve every occasion.
+added: '2026-11-06'

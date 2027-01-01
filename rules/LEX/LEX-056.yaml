@@ -1,0 +1,35 @@
+id: LEX-056
+title:
+  ar: أفعال عربية بمعانٍ إنجليزية
+  en: Arabic verbs used in an English sense
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: 'لا تحمل الفعل العربي معنى نظيره الإنجليزي («create» و«reflect» و«cover» و«dream of» و«lose weight») إذا كان للمعنى فعل عربي: «يُتيح» لا «يخلق» للفرص، «يدل على» لا «يعكس» للنتائج، «يستوعب» و«يسدّ» لا «يغطي» للدليل والنفقات، «أطمع في» لا «أحلم بـ» للرجاء، «نحف» لا «فقد وزنه»، «ينسجم» لا «يتناغم». ويبقى الفعل بمعناه العربي («خلق الله الخلق»، «عكست المرآة الضوء»، «غطّى الإناء»).'
+  en: 'Do not load an Arabic verb with the sense of its English counterpart (create, reflect, cover, dream of, lose weight) when Arabic has a verb for it: «يُتيح», not «يخلق» for opportunities; «يدل على», not «يعكس» for results; «يستوعب» and «يسدّ», not «يغطي» for a guide or expenses; «أطمع في», not «أحلم بـ» for a hope; «نحف», not «فقد وزنه»; «ينسجم», not «يتناغم». The verb stays in its Arabic sense («خلق الله الخلق», «عكست المرآة الضوء», «غطّى الإناء»).'
+rationale:
+  ar: الخلق في العربية الإيجاد والتقدير، والعكس رد آخر الشيء على أوله، والتغطية الستر؛ فإذا حملت معاني الإنجليزية غاب الفعل العربي الذي يؤدي المعنى.
+  en: خلق is to bring into being, عكس to turn back, غطّى to cover over; loaded with the English senses they push out the Arabic verb for the meaning.
+detect:
+  kind: judgment
+  note: Every verb listed has its Arabic sense; only the English-sense use is a violation.
+examples:
+- bad: لم أكن أحلم بالحصول على هذا
+  good: ما كنت أطمع في هذا
+- bad: فقد وزنه
+  good: نحف
+- bad: يتناغم مع النظام
+  good: ينسجم مع النظام
+- bad: يخلق فرص عمل جديدة
+  good: يُتيح فرص عمل جديدة
+- bad: تعكس النتائج تحسن المبيعات
+  good: تدل النتائج على تحسن المبيعات
+- bad: يغطي الدليل كل الإعدادات
+  good: يستوعب الدليل الإعدادات كلها
+- bad: يغطي الدخل النفقات
+  good: يسدّ الدخل النفقات
+exceptions:
+- الفعل بمعناه العربي الأصلي («خلق الله الخلق»، «عكست المرآة الضوء»، «غطّى الإناء»، «حلمت البارحة»).
+related: [LEX-005]
+added: '2026-12-18'

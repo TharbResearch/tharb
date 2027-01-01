@@ -1,0 +1,42 @@
+id: LEX-014
+title:
+  ar: ظروف التوكيد المنقولة
+  en: Calqued sentence adverbs
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: لا تنقل ظروف الإنجليزية التي يؤكد بها الكلام أو يقصر. اقصر بـ«إنما» أو بالنفي والاستثناء لا بـ«ببساطة». قل «بنفسه» و«أما أنا فـ» لا «شخصيًا». احذف «حرفيًا» إذا أردت به المبالغة.
+  en: Do not carry over English adverbs used to emphasise or restrict; restrict with «إنما» or negation and «إلا», not «ببساطة»; say «بنفسه» or «أما أنا فـ», not «شخصيًا»; drop «حرفيًا» when it only intensifies.
+rationale:
+  ar: هذه ترجمة لـ «simply» و«personally» و«literally»، وللعربية أدواتها في القصر والتوكيد.
+  en: These translate simply, personally and literally; Arabic has its own tools for restriction and emphasis.
+detect:
+  kind: judgment
+  note: Each word has a sound literal use («نقله حرفيًا» word for word, «مقابلة شخصية»); only the English discourse use is flagged.
+examples:
+- bad: ببساطة، جئت لأسلم عليك
+  good: إنما جئت لأسلم عليك
+- bad: حضر المدير شخصيًا
+  good: حضر المدير بنفسه
+- bad: أنا شخصيًا أفضّل الخيار الأول
+  good: أما أنا فأفضّل الخيار الأول
+- bad: كدت أموت من الضحك حرفيًا
+  good: كدت أموت من الضحك
+exceptions:
+- «حرفيًا» بمعنى بحروفه ولفظه («ترجمه حرفيًا»).
+evidence:
+- kind: quran
+  text: قُلْ إِنَّمَآ أَنَا۠ بَشَرٌ مِّثْلُكُمْ
+  source: سورة الكهف 110
+  note:
+    ar: القصر في القرآن بـ«إنما»، لا بظرف مثل «ببساطة».
+    en: The Quran restricts with «إنما», not an adverb like «ببساطة».
+- kind: academy
+  text: ذهب الوزير بنفسِهِ لاستقبال الضيف [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «بنفسه»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/206
+  note:
+    ar: «بنفسه» فصيحة في توكيد حضور الفاعل، بديلًا من «شخصيًا».
+    en: «بنفسه» is eloquent for stressing the agent's own presence, instead of «شخصيًا».
+added: '2026-11-06'

@@ -1,0 +1,51 @@
+id: SYN-019
+title:
+  ar: «إذا» مكان الاستفهام بعد السؤال والعلم
+  en: «إذا» for "whether" after asking and knowing
+category: SYN
+severity: style
+scope: [all]
+statement:
+  ar: يأتي بعد أفعال السؤال والعلم والنظر استفهام بالهمزة أو «هل» («سله أوصل الطلب»، «لا أدري أيحضر أم لا»)، لا «إذا» لأنها للشرط.
+  en: After verbs of asking, knowing and checking, use a question with the hamza or «هل» («سله أوصل الطلب», «لا أدري أيحضر أم لا»), not the conditional «إذا».
+rationale:
+  ar: «إذا» هنا نقل لـ «whether / if»، و«إذا» في العربية ظرف للشرط لا يأتي بمعنى الاستفهام.
+  en: «إذا» here translates whether/if; in Arabic it is a conditional particle and never asks a question.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?(?:سأل|سألت|سألني|سألته|سألتها|سألناه|يسأل|تسأل|نسأل|اسأل|اسأله|سله|تساءل|يتساءل|تتساءل|أدري|يدري|ندري|أعرف|نعرف|يعرف|تعرف)\s+إذا\s+(?:كان|كانت|كنت|كانوا|كنا|يوجد|توجد|وصل|وصلت)(?!\w)
+  - (?<!\w)[وف]?مما\s+إذا(?!\w)
+  note: Flags «إذا» right after a verb of asking or knowing, and «مما إذا». «إن» in the same frame is left to the judge, and «فيما إذا» meaning in the case where is not flagged.
+examples:
+- bad: سألته إذا كان الطلب قد وصل
+  good: سألته هل وصل الطلب
+- bad: تحقق مما إذا كان الملف محفوظًا
+  good: تحقق من حفظ الملف
+- bad: لا أدري إذا كان سيحضر
+  good: لا أدري أيحضر أم لا
+exceptions:
+- «إذا» شرطًا بعد هذه الأفعال إذا جاء لها جواب («سله إذا رأيته»).
+- «إذا» بعد أفعال السؤال عدّها معجم الصواب صحيحة («اسأله إذا كان يقبل»).
+evidence:
+- kind: academy
+  text: اسأله هل يقبل [فصيحة]-اسأله إذا كان يقبل [صحيحة]
+  source: معجم الصواب اللغوي، مدخل «وقوع «إذا» الشرطية موضع أداة الاستفهام»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/992
+  note:
+    ar: معجم الصواب يجعل «هل» بعد السؤال أعلى رتبة من «إذا».
+    en: Ranks «هل» after "ask" above «إذا».
+- kind: quran
+  text: فَلْيَنظُرْ هَلْ يُذْهِبَنَّ كَيْدُهُۥ مَا يَغِيظُ
+  source: سورة الحج 15
+  note:
+    ar: في التنزيل يأتي «هل» بعد فعل النظر.
+    en: In the Quran the verb "look" is followed by «هل».
+- kind: academy
+  text: يمكن تصحيح الاستعمال المرفوض؛ لأنّ مجمع اللغة المصريّ أجازه
+  source: معجم الصواب اللغوي، مدخل «ما إذا كان»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/643
+  note:
+    ar: القاعدة تفضيل لا خطأ، لأن الصيغة التي تتركها جائزة.
+    en: The form the rule discourages is accepted, so the rule is a preference.
+added: '2026-11-06'

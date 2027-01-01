@@ -1,0 +1,94 @@
+install: npx skills add TharbResearch/tharb
+source: https://github.com/TharbResearch/tharb/tree/main/skills/tharb
+ar:
+  title: مهارة ذرب
+  lede: تحمل قواعد ذرب إلى وكيلك البرمجي. يكتب بها العربية ويراجعها قبل أن تصل إلى القارئ.
+  carries_title: ما تحمله المهارة
+  carries:
+  - '{rules} من دليل ذرب. في {with_evidence} منها شاهدٌ من القرآن أو الحديث أو الشعر أو النثر القديم أو كتب اللغة والنحو أو قرار مجمع لغوي.'
+  - '{logged} استعمالًا في سجل «عربية مقبولة» شاع أنها أخطاء مع أنها صحيحة. تمنع المهارة الوكيل من تصحيحها.'
+  - 'الصوت: العادات التي تكتب بها الآلة العربية وما يكتب مكانها. قسناها على نصوص كتبها الناس ونصوص كتبتها الآلة.'
+  - برنامج يفحص النص بـ{patterns} ذات صيغة ثابتة. باقي القواعد يقرؤها الوكيل ويحكم فيها.
+  how_title: كيف تعمل
+  how:
+  - الوكيل يقرأ صفحة المهارة حين يكتب العربية أو يترجم إليها أو يراجعها.
+  - يكتب من المعنى لا من الجملة الإنجليزية.
+  - يفحص نصّه بالبرنامج. يقرأ بعدها القواعد التي لا يفحصها البرنامج.
+  pairs_title: قبل وبعد
+  pairs_note: نصوص واجهة كما تكتبها الآلة عادة، وكما يكتبها الوكيل بعد المهارة.
+  common: تكتبها الآلة
+  aim: يكتبها الوكيل
+  pairs:
+  - - تم حفظ التغييرات بنجاح
+    - حُفظت التغييرات
+  - - يرجى إدخال البريد الإلكتروني الخاص بك
+    - أدخل بريدك الإلكتروني
+  - - اضغط تعديل الطلب، فتظهر لك صفحة التعديل
+    - اضغط «تعديل الطلب» لفتح صفحة التعديل.
+  - - لا يجب عليك إغلاق التطبيق أثناء التحديث
+    - لا تُغلق التطبيق أثناء التحديث
+  install_title: ثبّت مهارة ذرب
+  method: طريقة التثبيت
+  agent: عبر مساعدك
+  terminal: الطرفية
+  paste: افتح مشروعك في Codex أو Claude Code أو Cursor، والصق هذا الطلب في المحادثة.
+  prompt: ثبّت مهارة ذرب في هذا المشروع من الرابط أدناه، ثم تأكّد من أن بإمكانك قراءة قواعدها وتشغيل مدقّقها.
+  copy_prompt: نسخ الطلب
+  target: 'افتح الطرفية في مجلد مشروعك وشغّل هذا الأمر لتثبيت ذرب في {agent}.'
+  install: افتح الطرفية في مجلد مشروعك، وشغّل الأمر ثم اختر مساعدك البرمجي.
+  copy: نسخ الأمر
+  copied: تم النسخ
+  manual: انسخ النص المحدّد
+  first_use: 'بعد التثبيت، جرّب أن تطلب من مساعدك «راجع نصوص الواجهة بمهارة ذرب واشرح لي ما غيّرت».'
+  requires: تحتاج إلى Node.js 22.20 أو أحدث لأوامر الطرفية وإلى Python 3.9 أو أحدث لتشغيل المدقّق.
+  licence: المهارة مجانية. رخصة برامجها MIT، ورخصة نصوصها وبياناتها CC BY 4.0.
+  source: المهارة على GitHub
+  close: المهارة تحمل قواعد الدليل. المقياس يعدّ كم تخالفها النماذج.
+  guide: اقرأ الدليل
+  bench: نتائج المقياس
+en:
+  title: Tharb Skill
+  lede: Brings the Tharb rules to your coding agent. It writes Arabic by them and reviews it before a reader sees it.
+  carries_title: What the skill carries
+  carries:
+  - '{rules} from the Tharb guide. {with_evidence} of them cite the Qur''an, hadith, poetry, old prose, the books of grammar and language, or a language academy.'
+  - '{logged} usages in the log of acceptable Arabic. They are widely taken for mistakes although they are correct, so the skill stops the agent from correcting them.'
+  - 'The voice: the habits machines write Arabic with and what to write instead, measured on text people wrote and on text machines wrote.'
+  - A program that checks a text against {patterns} of a fixed wording. The remaining rules the agent reads and judges.
+  how_title: How it works
+  how:
+  - The agent reads the skill's page when it writes, translates or reviews Arabic.
+  - It writes from the meaning, not from the English sentence.
+  - It checks its text with the program. Then it reads the rules the program cannot check.
+  pairs_title: Before and after
+  pairs_note: Interface strings as machines usually write them, and as the agent writes them with the skill.
+  common: Machine writing
+  aim: With the skill
+  pairs:
+  - - تم حفظ التغييرات بنجاح
+    - حُفظت التغييرات
+  - - يرجى إدخال البريد الإلكتروني الخاص بك
+    - أدخل بريدك الإلكتروني
+  - - اضغط تعديل الطلب، فتظهر لك صفحة التعديل
+    - اضغط «تعديل الطلب» لفتح صفحة التعديل.
+  - - لا يجب عليك إغلاق التطبيق أثناء التحديث
+    - لا تُغلق التطبيق أثناء التحديث
+  install_title: Install the Tharb skill
+  method: Installation method
+  agent: Your agent
+  terminal: Terminal
+  paste: Open your project in Codex, Claude Code or Cursor and paste this request into the chat.
+  prompt: Install the Tharb skill in this project from the link below. Check that you can read its rules and run its checker.
+  copy_prompt: Copy prompt
+  target: 'Run this command in your project folder to install Tharb for {agent}.'
+  install: Run this command in your project folder, then choose your coding agent.
+  copy: Copy command
+  copied: Copied
+  manual: Copy the selection
+  first_use: 'Then ask your agent, “Use Tharb to review the Arabic in my interface and explain your changes.”'
+  requires: Terminal commands require Node.js 22.20 or later. The checker needs Python 3.9 or later.
+  licence: The skill is free. Its scripts are under the MIT license, and its text and data under CC BY 4.0.
+  source: The skill on GitHub
+  close: The skill carries the rules of the guide. The bench counts how often models break them.
+  guide: Read the guide
+  bench: See the bench results

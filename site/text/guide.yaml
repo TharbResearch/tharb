@@ -1,0 +1,285 @@
+codes:
+  SYN: تراكيب
+  LEX: عبارات
+  AGR: مطابقة
+  NUM: عدد
+  PUN: ترقيم
+  REG: مستوى
+  MIC: واجهات
+  STY: أسلوب
+  TER: مصطلحات
+  SEM: معنى
+  ORT: إملاء
+tabs:
+  SYN:
+    ar: التراكيب
+    en: Structures
+  LEX:
+    ar: العبارات
+    en: Phrases
+  AGR:
+    ar: المطابقة
+    en: Agreement
+  NUM:
+    ar: العدد
+    en: Numbers
+  PUN:
+    ar: الترقيم
+    en: Punctuation
+  REG:
+    ar: المستوى
+    en: Register
+  MIC:
+    ar: الواجهات
+    en: Interfaces
+  STY:
+    ar: الأسلوب
+    en: Style
+  TER:
+    ar: المصطلحات
+    en: Terms
+  SEM:
+    ar: المعنى
+    en: Meaning
+  ORT:
+    ar: الإملاء
+    en: Spelling
+  LOG:
+    ar: عربية مقبولة
+    en: Acceptable Arabic
+chapters:
+  SYN:
+    ar:
+      name: تراكيب منقولة عن الإنجليزية
+      intro: أوضح علامات النقل عن الإنجليزية جملة عربية مركّبة على ترتيبها، كوضع المصدر مكان الفعل وذكر الفاعل بعد «من قبل».
+    en:
+      name: Sentences built on English
+      intro: The clearest sign of Arabic copied from English is an English structure built from Arabic words, such as a verbal noun in place of a verb, or «من قبل» before the doer.
+  LEX:
+    ar:
+      name: عبارات مترجمة
+      intro: عبارات ألفتها الأذن بعد نقلها عن الإنجليزية كلمةً كلمة، مع أن في العربية ما يغني عنها.
+    en:
+      name: Translated phrases
+      intro: Phrases carried over from English word for word until they sounded familiar, where Arabic already has its own.
+  AGR:
+    ar:
+      name: المطابقة والصرف
+      intro: أخطاء في صيغ الكلمات وفي مطابقة الصفة لموصوفها والضمير لما يعود عليه.
+    en:
+      name: Agreement and word forms
+      intro: Errors in how adjectives and pronouns agree with what they refer to, and in the forms of words.
+  NUM:
+    ar:
+      name: العدد والمعدود
+      intro: يكثر الخطأ في أحكام العدد العربي، من تذكيره وتأنيثه إلى صيغة المعدود بعده.
+    en:
+      name: Numbers and what they count
+      intro: Arabic numbers follow rules of gender and of the noun they count, and mistakes in them are common.
+  PUN:
+    ar:
+      name: الترقيم
+      intro: علامات الترقيم العربية وطريقة وصلها بالكلام، ثم العلامات الأجنبية التي لا تحتاج إليها العربية.
+    en:
+      name: Punctuation
+      intro: Arabic punctuation, how it attaches to words, and the marks borrowed from other languages that Arabic does without.
+  REG:
+    ar:
+      name: مستوى الكلام
+      intro: لا تخلط في الجملة الواحدة بين الفصحى والعامية.
+    en:
+      name: Register
+      intro: Formal Arabic and dialect should not be mixed inside one sentence.
+  MIC:
+    ar:
+      name: نصوص الواجهات
+      intro: نصوص الأزرار والرسائل التي يقرؤها مستخدم التطبيق في لحظة.
+    en:
+      name: Interface text
+      intro: The text on buttons and messages in apps, read in a moment.
+  STY:
+    ar:
+      name: الأسلوب
+      intro: عادات تكشف أن كاتب النص كتبه على قالب، كنفي يمهّد لكشف، أو حشو لا يزيد المعنى.
+    en:
+      name: Style
+      intro: Habits that show a text was written to a template, such as a negation that sets up a reveal, or padding that adds nothing.
+  TER:
+    ar:
+      name: المصطلحات
+      intro: مصطلحات استقرّ لها مقابل عربي يغني عن اللفظ الأجنبي والترجمة المضللة.
+    en:
+      name: Terms
+      intro: Terms with a settled Arabic equivalent that leaves no need for a foreign word or a misleading translation.
+  SEM:
+    ar:
+      name: المعنى
+      intro: كلمات إذا وُضعت في غير معناها قال النص غير ما أراد كاتبه.
+    en:
+      name: Meaning
+      intro: Words used outside their meaning, so the text says something its writer did not intend.
+  ORT:
+    ar:
+      name: الإملاء
+      intro: أخطاء إملائية تكررت حتى بدت صحيحة.
+    en:
+      name: Spelling
+      intro: Misspellings repeated so often that they look right.
+  LOG:
+    ar:
+      name: عربية مقبولة
+      intro: تراكيب عربية شاعت تخطئتها. أوردنا شواهد وأدلّة على صحّتها من كلام العرب وكتب اللغة وقرارات المجامع اللغوية.
+    en:
+      name: Acceptable Arabic
+      intro: These expressions are often mistaken for errors. We show why they are valid with examples from Arab usage, language reference works and the rulings of Arabic language academies.
+url: https://tharb.ai/
+repo: https://github.com/TharbResearch/tharb
+labels:
+  ar:
+    lab: ذرب
+    switch: English
+    share: مشاركة
+    share_copy: انسخ الرابط
+    share_copied: نُسخ الرابط
+    share_to:
+      x: X
+      whatsapp: واتساب
+      linkedin: لينكدإن
+    title: دليل ذرب للعربية السليمة
+    lede: تعرّف إلى أثر الإنجليزية في الكتابة العربية بأمثلة تبيّن الخطأ وصوابه في كل قاعدة.
+    chapters: الفصول
+    contents: في هذا الفصل
+    how: اصطلاحات الدليل
+    dont: لا تكتب
+    do: اكتب
+    why: العلّة
+    evidence: الشواهد
+    fine: متى تجوز
+    more: أمثلة أخرى ({n})
+    by_model: كل نموذج على حدة
+    see: انظر أيضًا
+    stat: خالفها {m} من أصل {total}، في {pct} من النصوص التي تنطبق عليها.
+    stat_zero: لم يخالفها نموذج في نصوص المقياس.
+    stat_new: قاعدة جديدة تُقاس في الجولة القادمة من المقياس.
+    footer: ذرب معمل بحثي من {lemon}.
+    quran_credit: نصّ القرآن الكريم من مشروع تنزيل، tanzil.net.
+    lemon: ليمون إنتيليجنس
+    next: الفصل التالي
+    home: الفهرس
+  en:
+    lab: Tharb
+    switch: العربية
+    share: Share
+    share_copy: Copy link
+    share_copied: Link copied
+    share_to:
+      x: X
+      whatsapp: WhatsApp
+      linkedin: LinkedIn
+    title: The Tharb guide to natural Arabic
+    lede: See how English phrasing slips into Arabic. Each rule pairs a common mistake with a revision.
+    chapters: Chapters
+    contents: In this chapter
+    how: Terms used in this guide
+    dont: Don't write
+    do: Write
+    why: Why
+    evidence: Evidence
+    fine: When it is fine
+    more: More examples ({n})
+    by_model: Each model
+    see: See also
+    stat: '{m} of the {total} models broke it, in {pct} of the texts it applies to.'
+    stat_zero: No model broke it in the benchmark texts.
+    stat_new: A new rule, measured from the next benchmark run.
+    footer: Tharb is a research lab of {lemon}.
+    quran_credit: The text of the Qur'an is from the Tanzil Project, tanzil.net.
+    lemon: Lemon Intelligence
+    next: Next chapter
+    home: Contents
+severity:
+  ar:
+    error: خطأ
+    calque: منقول عن الإنجليزية
+    style: أسلوب
+  en:
+    error: Error
+    calque: Calque
+    style: Style
+tier:
+  ar:
+    house: عُرف كتابي
+  en:
+    house: House convention
+scope:
+  ar:
+    all: كل نص
+    ui: الواجهات
+    editorial: التحرير
+    marketing: الإعلان
+    technical: الكتابة التقنية
+    spoken: النص المنطوق
+  en:
+    all: All text
+    ui: Interfaces
+    editorial: Editorial
+    marketing: Advertising
+    technical: Technical
+    spoken: Speech
+legend:
+  ar:
+  - term: خطأ
+    text: عربية لا تصح نحوًا أو معنى.
+  - term: منقول عن الإنجليزية
+    text: تركيب صحيح في ظاهره نُقل عن الإنجليزية مكان تركيب عربي أصلح منه.
+  - term: أسلوب
+    text: عادة تُضعف نصًا صحيحًا، لذلك تُعدّ منفصلة عن الدرجة الرئيسة.
+  - term: عُرف كتابي
+    text: اصطلاح في الطباعة أو الواجهات نذكره دون أن يدخل في الدرجة.
+  - term: النطاق
+    text: أنواع النصوص التي تنطبق عليها القاعدة، كالواجهات والتحرير والإعلان، أو كل نص.
+  en:
+  - term: Error
+    text: Arabic that is wrong in grammar or meaning.
+  - term: Calque
+    text: Grammatical on the surface but carried over from English, where Arabic has a better way.
+  - term: Style
+    text: A habit that weakens a text without making it wrong; counted apart from the main score.
+  - term: House convention
+    text: A typographic or interface convention, reported but not scored.
+  - term: Scope
+    text: The kinds of text a rule applies to, such as interfaces, editorial or advertising, or all text.
+stat_note:
+  ar: الأرقام من {outputs} نصًا كتبها {models} نموذجًا في مقياس ذرب، بعضها مكتوب من وصف عربي وبعضها مترجم من الإنجليزية. يعدّ المخالفات محكّم آلي قد يخطئ، ولهذا نحفظ كل ما عدّه مع موضعه من النص.
+  en: The numbers come from {outputs} texts that {models} models wrote for the Tharb benchmark, some from an Arabic brief and some translated from English. A model judge counts the breaks and can be wrong, so we keep every finding with its place in the text.
+counted:
+  rules:
+    ar:
+    - قاعدة واحدة
+    - قاعدتان
+    - قاعدتين
+    - قواعد
+    - قاعدة
+    en:
+    - rule
+    - rules
+  models:
+    ar:
+    - نموذج واحد
+    - نموذجان
+    - نموذجين
+    - نماذج
+    - نموذجًا
+    en:
+    - model
+    - models
+  usages:
+    ar:
+    - تركيب واحد
+    - تركيبان
+    - تركيبين
+    - تراكيب
+    - تركيبًا
+    en:
+    - usage
+    - usages

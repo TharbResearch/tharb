@@ -1,0 +1,37 @@
+id: PUN-003
+title:
+  ar: علامات التنصيص العربية
+  en: Arabic quotation marks
+category: PUN
+severity: style
+report: house
+scope: [ui, editorial, marketing]
+statement:
+  ar: نصّص الاقتباس والعنوان والاسم المذكور في النثر العربي بـ«»، واترك علامات التنصيص اللاتينية للشيفرة.
+  en: Quotes, titles and cited names in Arabic prose take « »; Latin quotation marks stay in code.
+rationale:
+  ar: علامات التنصيص اللاتينية تتشابه فتحًا وإغلاقًا وتضطرب في اتجاه النص العربي.
+  en: Latin quotes look the same open and closed and misbehave in right-to-left text.
+detect:
+  kind: pattern
+  patterns:
+  - '(?<!=)(?<!": )(?<!":)\"[^\"\n]*[ء-ي][^\"\n]*\"'
+  - “[^”\n]*[ء-ي][^”\n]*”
+examples:
+- bad: 'قال المدير: "سنطلق المنصة قريبًا"'
+  good: 'قال المدير: «سنطلق المنصة قريبًا»'
+- bad: اختر "حفظ في المسودات"
+  good: اختر «حفظ في المسودات»
+- bad: قرأت مقال “مستقبل التجزئة” أمس
+  good: قرأت مقال «مستقبل التجزئة» أمس
+exceptions:
+- الشيفرة البرمجية وملفات JSON وقيم الخصائص.
+evidence:
+- kind: academy
+  text: هي عبارة عن ضبَّتين مزدوجتين وهذه صورتها « »
+  source: أحمد زكي باشا، «الترقيم في اللغة العربية» (1913)، باب الشناتر
+  url: https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85_%D9%81%D9%8A_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+  note:
+    ar: علامة التنصيص الأولى عند واضع الترقيم العربي هي «».
+    en: The first quotation form Zaki Pasha gives is «».
+added: '2026-11-06'

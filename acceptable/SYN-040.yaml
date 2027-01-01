@@ -1,0 +1,31 @@
+id: SYN-040
+title:
+  ar: النعت بدل الإضافة في التفضيل المطلق
+  en: An adjective instead of annexation for the absolute superlative
+ar: اسم التفضيل المعرف نعتًا لمعرفة («الدرجة العليا»، «المرتبة العليا») عربي فصيح في التفضيل المطلق.
+en: A defined superlative agreeing with a defined noun («الدرجة العليا») is classical in the absolute superlative.
+evidence:
+- kind: prose
+  text: وهو لا يقصد الثواب ولا خلا بنفسه لما أداها فهذه الدرجة العليا من الرياء
+  source: إحياء علوم الدين (الغزالي)
+  note:
+    ar: الغزالي يقول «فهذه الدرجة العليا من الرياء»، فالتفضيل المعرف نعت لمعرفة بمعنى مطلق.
+    en: 'Al-Ghazali writes «فهذه الدرجة العليا من الرياء»: the definite superlative follows its definite noun, absolute in sense.'
+- kind: prose
+  text: وأهل السنة لا ينازعون في كمال علي وأنه في الدرجة العليا من الكمال
+  source: منهاج السنة النبوية (ابن تيمية)
+  note:
+    ar: 'ابن تيمية يقول «في الدرجة العليا من الكمال»: تفضيل معرف نعتٌ لاسم معرف.'
+    en: 'Ibn Taymiyya writes «في الدرجة العليا من الكمال»: the definite superlative follows its definite noun as an agreeing adjective.'
+- kind: prose
+  text: وينقي من جنود الجهل فعند ذلك يكون في الدرجة العليا مع الأنبياء والأوصياء
+  source: الكافي (الكليني)، كتاب العقل والجهل
+  note:
+    ar: '«في الدرجة العليا»: تفضيل معرف نعتٌ لاسم معرف، والمعنى أعلى الدرجات مطلقًا.'
+    en: '«في الدرجة العليا»: the definite superlative agrees with its definite noun and names the topmost degree outright.'
+- kind: prose
+  text: الرتبة الأولى وهي المرتبة العليا
+  source: الوسيط في المذهب (الغزالي)
+  note:
+    ar: '«وهي المرتبة العليا»: اسم معرف يُنعت بتفضيل معرف، والمعنى أعلى الرتب مطلقًا.'
+    en: In «وهي المرتبة العليا» the definite noun takes a definite superlative as its adjective, meaning the topmost rank outright.

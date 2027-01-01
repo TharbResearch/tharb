@@ -1,0 +1,31 @@
+id: STY-013
+title:
+  ar: «بسبب أنّ»
+  en: «بسبب أنّ»
+ar: «بسبب أنّ» مع الجملة تعليل عربي أصيل عند ابن تيمية وابن كثير.
+en: «بسبب أنّ» with a clause is a classical way of giving a reason, in Ibn Taymiyya and Ibn Kathir.
+evidence:
+- kind: prose
+  text: وقد اتفق المفسرون على أنها نزلت بسبب أن بعض المسلمين أراد إظهار مودة الكفار
+  source: منهاج السنة النبوية (ابن تيمية)
+  note:
+    ar: '«نزلت بسبب أن بعض المسلمين أراد إظهار مودة الكفار»: جملة كاملة بعد «بسبب أن» تبيّن سبب النزول.'
+    en: The verse is said to have come down «بسبب أن بعض المسلمين أراد إظهار مودة الكفار», a full clause after «بسبب أن» giving the reason.
+- kind: prose
+  text: وقد ظن بعض الفقهاء أن الوفاء إنما يحصل باستيفاء الدين بسبب أن الغريم إذا قبض الوفاء صار في ذمته للمدين
+  source: مجموع الفتاوى (ابن تيمية)
+  note:
+    ar: 'تعليل رأي بعض الفقهاء بجملة تامة بعد «بسبب أن»: «الغريم إذا قبض الوفاء صار في ذمته للمدين».'
+    en: The view of some jurists is reasoned out with «بسبب أن» and the whole clause «الغريم إذا قبض الوفاء صار في ذمته للمدين».
+- kind: prose
+  text: ثم سار إلى الأشرف بسبب أن جلال الدين الخوارزمي استحوذ على بلاد خلاط
+  source: البداية والنهاية (ابن كثير)
+  note:
+    ar: خبر تاريخي يعلّلون فيه السير بجملة تامة بعد «بسبب أن». وسبب السير أن جلال الدين الخوارزمي استحوذ على بلاد خلاط.
+    en: 'A historical report: the advance is explained by a full clause after «بسبب أن», the seizure of Khlat being its stated cause.'
+- kind: prose
+  text: تسلط نساء مصر على رجالها بسبب أن نساء الأمراء والكبراء تزوجن بمن دونهن من العامة
+  source: قصص الأنبياء (ابن كثير)
+  note:
+    ar: 'حكايةٌ عن تاريخ مصر: «تسلط نساء مصر على رجالها بسبب أن نساء الأمراء والكبراء تزوجن بمن دونهن من العامة»، فالجملة بعد «بسبب أن» تعليل.'
+    en: 'A report on Egypt: the women''s dominance over their men is explained with «بسبب أن» and the clause «نساء الأمراء والكبراء تزوجن بمن دونهن من العامة».'

@@ -1,0 +1,37 @@
+id: SYN-026
+title:
+  ar: «واحد من» مع اسم التفضيل
+  en: «واحد من» before a superlative
+category: SYN
+severity: style
+scope: [all]
+statement:
+  ar: إذا أردت فردًا من جماعة فاكتب «أحد» و«إحدى» أو «من» قبل الجمع («من أشهر القنوات»، «إحدى أشهر القنوات»، «من أوائل الشركات»)، لا «واحد من» و«واحدة من».
+  en: For one member of a group write «أحد», «إحدى» or «من» before the plural («من أشهر القنوات», «إحدى أشهر القنوات», «من أوائل الشركات»), not «واحد من» or «واحدة من».
+rationale:
+  ar: «واحد من» ترجمة لـ «one of the most»، و«من» التبعيضية وحدها تؤدي المعنى.
+  en: «واحد من» translates one of the most; the partitive «من» alone says it.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?(?:واحد|واحدة|واحدا)\s+من\s+(?:أكثر|أهم|أشهر|أكبر|أفضل|أبرز|أقدم|أجمل|أسرع|أقوى|أعظم|أكثر|أحدث|أنجح|أول|أولى|أوائل)(?!\w)
+examples:
+- bad: هذه واحدة من أشهر القنوات
+  good: هذه من أشهر القنوات
+- bad: يعد واحدًا من أهم الكتب في بابه
+  good: يعد من أهم الكتب في بابه
+related: [SYN-014]
+evidence:
+- kind: quran
+  text: إِنَّ ٱلصَّفَا وَٱلْمَرْوَةَ مِن شَعَآئِرِ ٱللَّهِ
+  source: سورة البقرة 158
+  note:
+    ar: «من» التبعيضية وحدها تؤدي معنى «one of».
+    en: Partitive «من» alone carries the sense of "one of".
+- kind: quran
+  text: إِنَّهَا لَإِحْدَى ٱلْكُبَرِ
+  source: سورة المدثر 35
+  note:
+    ar: «إحدى» مع الجمع شاهد على الصيغة التي تجيزها القاعدة.
+    en: «إحدى» with a plural attests the form the rule allows.
+added: '2026-11-06'

@@ -1,0 +1,30 @@
+id: STY-002
+title:
+  ar: تأطير «ليس كذا، بل كذا»
+  en: '"Not X, but Y" framing'
+category: STY
+severity: style
+scope: [marketing, spoken, ui]
+statement:
+  ar: لا تبنِ المعنى على نفي يمهّد لكشف («ليست مجرد أرقام، بل رؤى»، «نتائج، لا وعود»). قل المعنى المثبت مباشرة.
+  en: Do not build a line on a negation that sets up a reveal («ليست مجرد أرقام، بل رؤى», «نتائج، لا وعود»); state the positive claim directly.
+rationale:
+  ar: هذا التأطير يطيل الكلام ويوهم بجدّة المعنى باصطناع رأي لم يقله أحد ليكشف عنه.
+  en: The framing invents a view nobody holds in order to overturn it, which lengthens the line and fakes novelty.
+detect:
+  kind: judgment
+  note: Flags a negation that exists only to set up a reveal («ليست مجرد أرقام، بل رؤى»). The corrective «بل» after a real negation, the additive «… فحسب، بل …» and the poetic «X، لا Y» are not flagged; a regex cannot tell them apart, so only the judge is asked.
+examples:
+- bad: ليست مجرد أرقام، بل حكايات
+  good: وراء كل رقم في التقرير حكاية
+- bad: هذا الكتاب ليس دليلًا، بل رفيق في الطريق
+  good: يرافق هذا الكتاب قارئه خطوة خطوة
+- bad: لا نعرض الأرقام، بل نشرحها
+  good: نشرح ما وراء الأرقام
+- bad: نتائج، لا وعود
+  good: حققنا ما وعدنا به
+exceptions:
+- الترقي بـ«فحسب… بل» يضيف معنى ولا يكشف عن رأي مصطنع («لم يكن سريعًا فحسب، بل كان رخيصًا»).
+- «بل» للإضراب أو الترقي دون نفي ممهِّد («أعجبه العرض، بل اشترك فيه»).
+- النفي ثم الإضراب بـ«بل» في النثر والشعر لتصحيح حكم سابق («ليس البخل حذرًا، بل هو خوف من الفقر»)؛ القاعدة للإعلان والنص المنطوق والواجهات.
+added: '2026-11-06'

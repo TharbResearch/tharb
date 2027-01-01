@@ -1,0 +1,37 @@
+id: SYN-043
+title:
+  ar: «عندما» للشرط في المستقبل
+  en: «عندما» for a future condition
+category: SYN
+severity: calque
+scope: [all]
+statement:
+  ar: 'اشرط في المستقبل بـ«إذا»: «إذا انتهيت فاضغط حفظ»، لا «عندما تنتهي، اضغط حفظ».'
+  en: 'Use «إذا» for a future condition: «إذا انتهيت فاضغط حفظ», not «عندما تنتهي، اضغط حفظ».'
+rationale:
+  ar: '«عندما» ظرف للزمن الواقع، وجعلها شرطًا للمستقبل نقل لـ «when»؛ وفي التنزيل ﴿وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ﴾ [الشعراء: 80].'
+  en: «عندما» marks a time that happens; using it for a future condition copies «when». The Qur'an has ﴿وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ﴾ [Qur'an 26:80].
+detect:
+  kind: judgment
+examples:
+- bad: عندما تنتهي من التعديل، اضغط حفظ
+  good: إذا انتهيت من التعديل فاضغط حفظ
+- bad: عندما يصل الطلب سنرسل لك إشعارًا
+  good: إذا وصل الطلب أرسلنا إليك إشعارًا
+exceptions:
+- الزمن الماضي والعادة («عندما وصلنا كان المطر غزيرًا»).
+evidence:
+- kind: grammar
+  text: لأن كلمة إذا إنما تقولها العرب فيما لا بد من وقوعه لا فيما يحتمل الوقوع وعدمه لأن إذا ظرف لما يستقبل من الزمان يتضمن معنى الشرط غالبا
+  source: الفتاوى الكبرى، كتاب الصلاة
+  url: https://ar.wikisource.org/wiki/%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D9%88%D9%89_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89/%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A92/2
+  note:
+    ar: كلمة «إذا» ظرف لما يستقبل من الزمان. وتقولها العرب فيما لا بد من وقوعه، وقد تضمن معنى الشرط.
+    en: «إذا» is the adverb of future time in Arabic and usually carries a conditional sense.
+- kind: quran
+  text: وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ
+  source: سورة الشعراء 80
+  note:
+    ar: الآية تشرط في المستقبل بـ«إذا» وتجيب بـ«فـ».
+    en: The verse sets a future condition with «إذا» and answers it with «فـ».
+added: '2026-11-19'

@@ -1,0 +1,33 @@
+id: TER-004
+title:
+  ar: أسماء المنتجات والعلامات
+  en: Product and brand names
+category: TER
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب اسم المنتج أو الأداة بصيغته الرسمية كما تكتبه الشركة نفسها («Google Merchant Center»، «Meta Business Suite»، «Hotjar»)، ولا تكتبه بحروف عربية («قوقل ميرشانت سنتر»). واسم الشركة الذي ينطقه الناس بالعربية يُكتب بالعربية أول الأمر، وبالإنجليزية مرة واحدة بين قوسين («قوقل (Google)»، «ميتا (Meta)»، «أبل (Apple)»)، ثم بصيغة واحدة إلى آخر النص. أما منتجاتها فتبقى بأسمائها الرسمية («Apple Pay»، «Google Merchant Center»).
+  en: Write a product or tool name in its official form, as the company itself writes it («Google Merchant Center», «Meta Business Suite», «Hotjar»); never spell it in Arabic letters («قوقل ميرشانت سنتر»). A company name people say in Arabic is written in Arabic first, with the English once in parentheses («قوقل (Google)», «ميتا (Meta)», «أبل (Apple)»), then in one form to the end of the text. Its products keep their official names («Apple Pay», «Google Merchant Center»).
+rationale:
+  ar: الآلة ومحركات البحث تعرف المنتج باسمه الرسمي. أما التهجئة العربية فتختلف من كاتب إلى كاتب (آبل، ابل، أبل) حتى إن القارئ الذي يبحث لا يجد ما كُتب بها. والاسم العربي للعلامة المألوفة أقرب إلى القارئ، لذلك يُقدَّم ويُبيَّن بالإنجليزية مرة واحدة ثم يُترك.
+  en: Models and search engines know a product by its official name, and Arabic spellings vary from one writer to another (آبل، ابل، أبل), so a reader who searches does not find what was written in Arabic letters. The Arabic name of a familiar brand is closer to the reader, so it comes first, is shown once in English, and is then left alone.
+detect:
+  kind: judgment
+  note: Product names are too many for a pattern, so a judge decides.
+examples:
+- bad: اربط متجرك بقوقل ميرشانت سنتر
+  good: اربط متجرك بـGoogle Merchant Center
+- bad: حمّل التقرير من هوت جار
+  good: حمّل التقرير من Hotjar
+- bad: ادفع بآبل باي
+  good: ادفع بـApple Pay
+- bad: أضف متجرك إلى جوجل سيرش كونسول
+  good: أضف متجرك إلى Google Search Console
+- bad: سجّل الدخول إلى Google ثم ارجع إلى Google
+  good: سجّل الدخول إلى قوقل (Google)، ثم ارجع إلى قوقل
+exceptions:
+- العلامة التي تكتب الشركة نفسها اسمها بحروف عربية لمستخدميها («مدى»، «فيزا»، «ماستركارد»).
+- الاسم كما يحتفظ به التطبيق في تسميته، وفي الرابط والعنوان والشيفرة.
+- المصطلح التقني، وهو عربي أول الأمر وبالإنجليزية مرة واحدة، كما في TER-001.
+related: [TER-001]
+added: '2026-12-16'

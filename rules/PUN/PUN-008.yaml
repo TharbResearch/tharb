@@ -1,0 +1,42 @@
+id: PUN-008
+title:
+  ar: علامة الحذف للتشويق
+  en: Ellipsis for suspense
+category: PUN
+severity: style
+scope: [editorial, marketing, ui]
+statement:
+  ar: لا تستعمل علامة الحذف («…» أو ثلاث نقاط) لتعليق الكلام وإثارة الترقب. أتمّ الجملة واختمها بنقطة، أو اقطعها حيث ينتهي معناها.
+  en: Do not use an ellipsis («…» or three dots) to leave a sentence hanging for suspense; finish the sentence and end it with a period, or cut it where its meaning ends.
+rationale:
+  ar: علامة الحذف في العربية لما حُذف من كلام منقول. تعليق الكلام بها تشويق مصطنع يؤخّر ما بعدها.
+  en: In Arabic the ellipsis marks what was left out of a quotation; used to leave a sentence hanging, it becomes staged suspense that delays what follows.
+detect:
+  kind: pattern
+  patterns:
+  - (?<=[^\s«\[(.])(?:…|\.\.\.)(?![»\])])
+examples:
+- bad: وبدأنا نتخيّل لو اجتمع كل هذا في مكان واحد…
+  good: وبدأنا نتخيّل ما يمكن أن نصنع لو اجتمع كل هذا في مكان واحد.
+- bad: وانتظرنا الرد... ولم يأتِ.
+  good: انتظرنا الرد فلم يأتِ.
+exceptions:
+- الحذف من قول منقول داخل علامتي التنصيص أو بين معقوفين («[…]»).
+- علامة الحذف في آخر عنصر من قائمة غير مكتملة في الجداول والواجهات.
+related: [STY-008]
+evidence:
+- kind: academy
+  text: وتوضع للدلالة علىٰ أنّ في موضعها كلاما محذوفا أو مُضْمَرا
+  source: أحمد زكي باشا، «الترقيم في اللغة العربية» (1913)، باب نقط التعليق
+  url: https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85_%D9%81%D9%8A_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+  note:
+    ar: من يضع علامة الحذف يقصد بها الدلالة على كلام محذوف، لا تعليق الكلام تشويقًا.
+    en: The ellipsis marks omitted words, not a sentence left hanging for suspense.
+- kind: grammar
+  text: فيحذف ما يستغنى عنه، ويكتب بدل المحذوف علامة الحذف
+  source: عبد العليم إبراهيم، «الإملاء والترقيم في الكتابة العربية»
+  url: https://usul.ai/t/alimlaa-waltrqym-fy-alktabh-alarbyh/100
+  note:
+    ar: موضع علامة الحذف ما حُذف من كلام منقول كما في استثناء القاعدة.
+    en: The ellipsis belongs where quoted words were cut, which is the rule's exception.
+added: '2026-11-16'

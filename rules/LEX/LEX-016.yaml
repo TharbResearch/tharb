@@ -1,0 +1,38 @@
+id: LEX-016
+title:
+  ar: «أفراد العائلة» و«أعضاء الأسرة»
+  en: «أفراد العائلة» and «أعضاء الأسرة» for family
+category: LEX
+severity: style
+scope: [editorial, marketing]
+statement:
+  ar: قل «أهله» و«أهل بيته»، لا «أفراد عائلته» و«أعضاء أسرته».
+  en: Write «أهله» or «أهل بيته», not «أفراد عائلته» or «أعضاء أسرته».
+rationale:
+  ar: القالب نقل لـ «family members»، والأهل لا يُعدّون أعضاء كأعضاء الجمعية.
+  en: The phrase translates family members; kin are not counted like members of a club.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!يقصد )(?<!\w)[وفلب]?(?:أفراد|أعضاء)\s+(?:ال)?(?:أسرة|عائلة|أسرته|عائلته|أسرتي|عائلتي|أسرتك|عائلتك)(?!\w)
+examples:
+- bad: يمكن لأفراد العائلة مشاركة الحساب
+  good: يمكن لأهل البيت مشاركة الحساب
+- bad: زار أعضاء أسرته في العيد
+  good: زار أهله في العيد
+exceptions:
+- النصوص القانونية والإدارية التي تعرّف «أفراد الأسرة» مصطلحًا محددًا.
+evidence:
+- kind: quran
+  text: رَحْمَتُ ٱللَّهِ وَبَرَكَٰتُهُۥ عَلَيْكُمْ أَهْلَ ٱلْبَيْتِ
+  source: سورة هود 73
+  note:
+    ar: «أهل البيت» اسم لمن يجمعهم البيت.
+    en: The household is called «أهل البيت».
+- kind: quran
+  text: وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ
+  source: سورة طه 132
+  note:
+    ar: قل «أهلك» لمن في بيت الرجل، لا «أفراد عائلتك».
+    en: «أهلك» names a man's household, not «أفراد عائلتك».
+added: '2026-11-06'

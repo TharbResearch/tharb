@@ -1,0 +1,24 @@
+id: LEX-041
+title:
+  ar: «يلبس شعره طويلًا»
+  en: «يلبس شعره طويلًا» for wearing hair long
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب «يُطيل شعره» و«يقصّره»، لا «يلبس شعره طويلًا».
+  en: Write «يُطيل شعره» or «يقصّره», not «يلبس شعره طويلًا».
+rationale:
+  ar: الشعر لا يُلبس في العربية، والعبارة نقل لـ «wears his hair long».
+  en: In Arabic hair is not worn; the phrase copies «wears his hair long».
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)(?:يلبس|تلبس|لبس|لبست|يلبسون)\s+(?:شعره|شعرها|شعرهم|شعرهن)(?!\w)
+  note: Flags a form of «لبس» with «شعره».
+examples:
+- bad: تلبس شعرها قصيرًا في الصيف
+  good: تقصّر شعرها في الصيف
+- bad: يلبس شعره طويلًا منذ سنوات
+  good: يُطيل شعره منذ سنوات
+added: '2026-11-19'

@@ -1,0 +1,25 @@
+id: STY-020
+title:
+  ar: «يمكنك» المقحمة
+  en: Padded «يمكنك»
+category: STY
+severity: style
+scope: [ui, marketing, technical]
+statement:
+  ar: 'لا تزد «يمكنك» إذا أدّى الفعل وحده المعنى: «تجد الفاتورة في صفحة الطلبات». وهي في محلها لخيار يأخذه القارئ أو يتركه: «يمكنك إلغاء الطلب قبل شحنه».'
+  en: 'Do not add «يمكنك» when the verb alone says it: «تجد الفاتورة في صفحة الطلبات». It is in its place for an option the reader may take or leave: «يمكنك إلغاء الطلب قبل شحنه».'
+rationale:
+  ar: «يمكنك أن تجد» نقل لـ «you can find»، والإمكان معلوم من السياق. أما الخيار الذي يأخذه القارئ أو يتركه فلا تُحذف معه «يمكنك» لأن معناه الإمكان نفسه. ومن حذف «يمكنك» من كل جملة احتاجت كلُّ جملة إلى فاعل آخر.
+  en: «يمكنك أن تجد» copies «you can find»; the possibility is clear from the context. An option the reader may take or leave is the possibility itself, so it is not dropped. And a writer who drops «يمكنك» from every sentence gives every sentence another subject (STY-023).
+detect:
+  kind: judgment
+examples:
+- bad: يمكنك العثور على الفاتورة في صفحة الطلبات
+  good: تجد الفاتورة في صفحة الطلبات
+- bad: يمكنك تغيير كلمة المرور من الإعدادات
+  good: غيّر كلمة المرور من الإعدادات
+- bad: تلغي الطلب قبل شحنه من صفحة الطلب
+  good: يمكنك إلغاء الطلب قبل شحنه من صفحة الطلب
+exceptions:
+- الإذن إذا قصدته («يمكنك إلغاء الطلب قبل شحنه»).
+added: '2026-11-19'

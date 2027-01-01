@@ -1,0 +1,33 @@
+id: LEX-053
+title:
+  ar: «المبكر» لوصف العصور
+  en: «المبكر» for early periods
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب «المتقدمون» و«صدر الإسلام»، لا «النحاة المبكرون» و«العصور المبكرة».
+  en: Write «المتقدمون» or «صدر الإسلام», not «النحاة المبكرون» or «العصور المبكرة».
+rationale:
+  ar: «المبكر» ما جاء قبل وقته، ووصف العصور والأجيال به نقل لـ «early».
+  en: «المبكر» is what comes before its time; describing ages and generations with it copies «early».
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وفبل]?(?:ال)?(?:عصور|قرون|نحاة|علماء|مسلمين|مسلمون|فلاسفة|مفسرين|مفسرون|شعراء|خلفاء)\s+(?:ال)?مبكر(?:ة|ين|ون)(?!\w)
+  note: Flags «المبكر» after ages, centuries and groups of scholars.
+examples:
+- bad: آراء النحاة المبكرين
+  good: آراء النحاة المتقدمين
+- bad: في القرون المبكرة للإسلام
+  good: في صدر الإسلام
+exceptions:
+- ما جاء قبل وقته («تقاعد مبكر»، «الكشف المبكر»).
+evidence:
+- kind: prose
+  text: كانت المعاملة بها في صدر الإسلام
+  source: لسان العرب/برغذ
+  note:
+    ar: يجيء «صدر الإسلام» في المعجم للفترة الأولى من الإسلام.
+    en: The lexicon has صدر الإسلام for the first period of Islam.
+added: '2026-11-19'

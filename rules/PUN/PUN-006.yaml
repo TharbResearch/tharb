@@ -1,0 +1,32 @@
+id: PUN-006
+title:
+  ar: لا فواصل نقطية ولا عمودية بين العبارات
+  en: No dot, bullet or pipe separators between phrases
+category: PUN
+severity: style
+report: house
+scope: [all]
+statement:
+  ar: لا تفصل العبارات بالنقطة الوسطى «·» ولا بالنقطة الغليظة «•» ولا بالخط العمودي «|». اعطفها بالواو أو صغها جملةً.
+  en: Do not string phrases together with a middle dot «·», a bullet «•» or a pipe «|»; join them with «و» or write a sentence.
+rationale:
+  ar: العربية تعطف بالواو، والفواصل الرمزية علامة على النص المولَّد آليًا.
+  en: Arabic coordinates with «و»; symbol separators are a machine-writing tell.
+detect:
+  kind: pattern
+  patterns:
+  - \S[ \t]*[·•][ \t]*\S
+  - (?m)^(?![ \t]*\|)[^\n|]*\S[ \t]*\|[ \t]*\S
+  note: A bullet or middle dot between two words, or a pipe on a line that is not a table row; a bullet opening a line is not flagged.
+examples:
+- bad: المبيعات · الطلبات · المرتجعات
+  good: المبيعات والطلبات والمرتجعات
+- bad: المبيعات | نظرة عامة على 2026
+  good: نظرة عامة على مبيعات 2026
+- bad: سريع • دقيق • آمن
+  good: سريع ودقيق وآمن
+exceptions:
+- رمز التعداد في أول سطر القائمة.
+- الجداول والشيفرة البرمجية.
+related: [PUN-005]
+added: '2026-11-06'

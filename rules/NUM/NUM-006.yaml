@@ -1,0 +1,48 @@
+id: NUM-006
+title:
+  ar: التعبير عن الصفر
+  en: Expressing a zero count
+category: NUM
+severity: style
+report: house
+scope: [ui, technical]
+statement:
+  ar: عبّر عن الصفر بالنفي («لا رسائل جديدة»، «لا طلبات بعد»)، ولا تكتب الرقم صفرًا قبل المعدود في جملة، ولا تستبدل به لفظًا يغير المعنى كـ«اليوم» لصفر من الأيام.
+  en: Express zero with a negation («لا رسائل جديدة», «لا طلبات بعد»); do not write the digit zero before the counted noun in a sentence, and never replace it with a word that changes the meaning, such as «اليوم» for zero days.
+rationale:
+  ar: «0 رسالة» يقرأ رقمًا ثم اسمًا مفردًا لا يطابقه. والنفي يؤدي المعنى بلا عدد. «صفر» في لسان العرب الشيء الخالي. والمعاجم الحديثة تصف الصفر بأنه يدل على العدم. فالعدم يقال بـ«لا»، لا برسم.
+  en: «0 رسالة» reads as a number and then a singular that does not agree with it. Negation says the same with no number. In Lisan al-Arab «صفر» is the empty thing, and modern dictionaries describe zero as signifying non-existence. Non-existence is said with «لا», not with a sign.
+detect:
+  kind: pattern
+  patterns:
+  - (?<![\d.,٫٬])(?:0|٠)\s+[ء-ي]
+examples:
+- bad: 0 رسالة جديدة
+  good: لا رسائل جديدة
+- bad: لديك 0 طلبات
+  good: لا طلبات لديك بعد
+exceptions:
+- خانات الجداول والعدادات التي يجاورها عنوانها.
+related: [NUM-005]
+evidence:
+- kind: dictionary
+  text: والصِّفْر والصَّفْر والصُّفْر الشيء الخالي
+  source: «لسان العرب»، مادة صفر
+  url: https://www.maajim.com/dictionary/%D8%B5%D9%81%D8%B1
+  note:
+    ar: الصِّفْر في لسان العرب الشيء الخالي. ليس في هذا المعنى عددًا.
+    en: In Lisan al-Arab «صفر» is the empty thing. This sense of the word is not a number.
+- kind: dictionary
+  text: لاَ قِيمَةَ عَدَدِيَّة لَهُ فِي ذَاتِهِ، يَدُلُّ عَلَى العَدَمِ
+  source: «معجم الغني»، مادة صفر
+  url: https://www.maajim.com/dictionary/%D8%B5%D9%81%D8%B1
+  note:
+    ar: المعجم الحديث يجعل قيمة الصفر العددية معدومة في ذاته. يدل على العدم نفسه.
+    en: A modern dictionary gives zero no numerical value of its own. It signifies non-existence.
+- kind: quran
+  text: ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ فِيهِ
+  source: سورة البقرة 2
+  note:
+    ar: 'جاء النفي بـ«لا» والاسم بعدها نكرة: «لا ريب». القاعدة توصي بهذا الضرب للعدم.'
+    en: Negation comes as «لا» followed by an indefinite noun, «لا ريب». The rule recommends this form for nothing.
+added: '2026-11-06'

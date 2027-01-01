@@ -1,0 +1,44 @@
+id: SEM-003
+title:
+  ar: «التبسيط» بمعنى التيسير
+  en: «تبسيط» for making simpler
+category: SEM
+severity: style
+scope: [all]
+statement:
+  ar: لجعل الشيء أسهل اكتب «تيسير» و«تقريب» و«تسهيل»، لا «تبسيط». فالبسط في العربية النشر والتوسيع والتفصيل.
+  en: Say «تيسير», «تقريب» or «تسهيل» for making something easier, not «تبسيط»; in Arabic بسط means to spread out, widen or elaborate.
+rationale:
+  ar: «التبسيط» نقل لـ «simplify» على أن «البسيط» ضد المركّب. يقع اللفظ بهذا على نقيض المراد، لأن «بسط الكلام» في العربية تفصيله لا اختصاره.
+  en: «تبسيط» renders simplify by way of بسيط as the opposite of compound, while بسط الكلام in Arabic means to expand on it, the opposite of what is meant.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)[وفلب]?(?:ال)?(?:تبسيط|مبسطة?)(?!\w)
+  note: «مبسّط» and «بسّط» lose their shadda when marks are stripped, and the bare verb «بسط» is written Arabic, so only the verbal noun and the participle are flagged.
+examples:
+- bad: تبسيط العلوم للأطفال
+  good: تقريب العلوم للأطفال
+- bad: واجهة مبسّطة
+  good: واجهة ميسّرة
+- bad: نسخة مبسّطة من التقرير
+  good: نسخة ميسّرة من التقرير
+exceptions:
+- «بسط» بمعنى نشر ووسّع وفصّل («بسط القول في المسألة»، «بسط يده بالعطاء»).
+related: [LEX-005]
+evidence:
+- kind: dictionary
+  text: 'بَسَطَهُ يَبْسُطُه بَسْطاً : نَشَرَهُ'
+  source: تاج العروس، مادة بسط
+  url: https://www.maajim.com/dictionary/%D8%A8%D8%B3%D8%B7
+  note:
+    ar: أصل البسط النشر.
+    en: The original sense of بسط is to spread out.
+- kind: dictionary
+  text: والبَسْطُ نقيض القَبْضِ
+  source: لسان العرب، مادة بسط
+  url: https://www.maajim.com/dictionary/%D8%A8%D8%B3%D8%B7
+  note:
+    ar: البسط توسيع لا اختصار لأنه ضد القبض.
+    en: بسط is the opposite of gathering in, so it widens rather than shortens.
+added: '2026-11-06'

@@ -1,0 +1,25 @@
+id: SYN-013
+title:
+  ar: النسبة بدل الإضافة
+  en: A relational adjective where annexation is native
+ar: ياء النسبة للجنس والأصل والمادة («الرئيس المصري»، «الأمير العراقي») عربية أصيلة، والقرآن نفسه ينسب.
+en: The nisba for origin, belonging and material («الرئيس المصري», «الأمير العراقي») is classical, and the Qur'an itself uses it.
+evidence:
+- kind: quran
+  text: وَهَٰذَا لِسَانٌ عَرَبِىٌّ مُّبِينٌ
+  source: سورة النحل 103
+  note:
+    ar: '«عربيّ» نسبةٌ إلى الجنس: هذا اللسان من لسان العرب، ونظيره في الآية «أعجميّ» قبله.'
+    en: 'The Quran itself uses the nisba: the tongue is «عربي», belonging to the Arabs, against «أعجمي» earlier in the verse.'
+- kind: prose
+  text: والامير العراقي منتظر لكشف هذا الإلباس عن الناس
+  source: رحلة ابن جبير
+  note:
+    ar: '«الامير العراقي»: نسبة الأصل تعيّن صاحب المنصب، فأمير الحاج العراقي يُسمى بهذا الوصف.'
+    en: Ibn Jubayr names the commander of the Iraqi pilgrim caravan «الامير العراقي», a nisba of origin attached to the office-holder.
+- kind: verse
+  text: قم فاسقني ذهبية
+  source: شعر قديم، مطلع القصيدة «قم فاسقني ذهبية»
+  note:
+    ar: '«ذهبية» نسبة إلى الذهب: أي كأس من ذهب، فالنسبة تؤدي معنى الإضافة.'
+    en: In old verse the cup is «ذهبية», a material nisba that does the work of annexation («من ذهب»).

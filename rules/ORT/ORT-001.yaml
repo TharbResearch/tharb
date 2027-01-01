@@ -1,0 +1,32 @@
+id: ORT-001
+title:
+  ar: «إن شاء الله» مفصولة
+  en: «إن شاء الله» written apart
+category: ORT
+severity: error
+scope: [all]
+statement:
+  ar: اكتب «إن شاء الله» ثلاث كلمات، لأن «إن» أداة الشرط و«شاء» فعله. أما «إنشاء» فمصدر بمعنى الإيجاد.
+  en: Write «إن شاء الله» as three words, the conditional particle and its verb; «إنشاء» is a noun meaning creation.
+rationale:
+  ar: الوصل يقلب الشرط إلى مصدر فيتغير المعنى.
+  en: Joining them turns the condition into a noun and changes the meaning.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)[وف]?إنشاء\s+الله(?=\s*[.،؛!؟)]|\s*$|\s+(?:سوف|سن|سأ|ست|سي|نلتقي|أراك|نراك|يكون|تكون))
+  note: «إنشاء الله الخلق» (God's creating) is correct and not flagged; only the phrase closing a clause or before a future verb is.
+examples:
+- bad: نلتقي غدًا إنشاء الله
+  good: نلتقي غدًا إن شاء الله
+- bad: إنشاء الله سوف يصل الطلب اليوم
+  good: إن شاء الله يصل الطلب اليوم
+evidence:
+- kind: prose
+  text: إنشاء الله الصحيح أن تُكتب الجملة بهذا الرسم (إن شاء الله)، لأن المعنى يتغير كليًّا في حال اتصال الكلمتين.
+  source: موقع موضوع، مقالة «الأخطاء الشائعة في اللغة العربية»
+  url: https://mawdoo3.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1_%D8%A7%D9%84%D8%B4%D8%A7%D8%A6%D8%B9%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+  note:
+    ar: تعد المقالة «إنشاء الله» خطأ إملائيًّا شائعًا وتصوّبه بالفصل.
+    en: The article lists «إنشاء الله» as a common spelling error and corrects it to the separated form.
+added: '2026-11-06'

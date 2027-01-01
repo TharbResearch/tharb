@@ -1,0 +1,31 @@
+id: SYN-024
+title:
+  ar: التركيب بدل الصيغة المشتقة
+  en: A periphrasis instead of a derived verb
+ar: «جعل + المفعول + المضارع» للسببية («جعلوه يلي ما ينصب ويرفع») تركيب سيبويه وأهل اللغة.
+en: «جعل + object + imperfect» for causation («جعلوه يلي ما ينصب ويرفع») is the construction of Sibawayh and the lexicographers.
+evidence:
+- kind: grammar
+  text: ولكنهم جعلوه يلي ما ينصب ويرفع وما يجر
+  source: الكتاب (سيبويه)
+  note:
+    ar: '«جعلوه يلي»: «جعل» بمعنى «صيَّر»، تنصب مفعولًا، ثم تأتي بعدها جملة.'
+    en: Sibawayh writes «جعلوه يلي», a causative «جعل» whose object is followed by an imperfect verb.
+- kind: dictionary
+  text: ومن جعله جبانا جعله يفزع من كل شيء
+  source: لسان العرب، مادة فطرش
+  note:
+    ar: '«من جعله جبانا جعله يفزع»: «جعل» الثانية سببية، ومضارعها «يفزع»، والمعنى أفزعه.'
+    en: 'The dictionary''s saying uses causative «جعل» with the imperfect «يفزع»: it makes him panic at everything.'
+- kind: prose
+  text: لا بل إذا أراد الله ذهاب مال رجل جعله يرجو الخلف
+  source: رسالة سهل بن هارون إلى بني عمه (في «البخلاء» للجاحظ)
+  note:
+    ar: '«جعله يرجو الخلف»: «جعل» بمعنى «صيَّر»، ومفعولها الضمير، ثم جملة الفعل المضارع.'
+    en: '«جعله يرجو الخلف»: «جعل» takes the object «الهاء» and an imperfect verb after it, meaning: He made the man hope for a return.'
+- kind: prose
+  text: وجعلهم يقيمون الصلاة وألهمهم التقوى
+  source: الفرقان بين أولياء الرحمن وأولياء الشيطان (ابن تيمية)
+  note:
+    ar: '«جعلهم يقيمون الصلاة»: «جعل» بمعنى «صيَّر»، ومفعولها «هم»، وبعدها فعل مضارع.'
+    en: '«جعلهم يقيمون»: «جعل» takes the object «هم» and the imperfect verb after it.'

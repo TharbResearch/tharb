@@ -1,0 +1,65 @@
+id: SYN-012
+title:
+  ar: حرف جر مقحم على ظرف الزمان
+  en: A preposition forced onto a time adverb
+category: SYN
+severity: calque
+scope: [all]
+statement:
+  ar: إذا كان الزمن مدة تُعدّ بوحداتها (دقائق، ساعات، أيام، أسابيع، شهور)، نكرة أو معرّفة، فاذكره منصوبًا لطول ما يدوم («صالح 7 أيام»، «انتظر ساعتين»)، وبـ«في» للمهلة التي يقع فيها الشيء («يصلك في 5 دقائق»، «في الساعات الأربع المقبلة»). ولا تقحم قبله «لمدة» ولا «لفترة». وتبقى «لمدة» قبل مدة غير معدودة («لمدة معلومة»، «لمدة محدودة»). و«خلال» قبل المدة المعدودة في SYN-045.
+  en: When the time is a length counted in its units (minutes, hours, days, weeks, months), indefinite or definite, put it in the accusative for how long something lasts («صالح 7 أيام», «انتظر ساعتين») and use «في» for the span within which something happens («يصلك في 5 دقائق», «في الساعات الأربع المقبلة»). Do not insert «لمدة» or «لفترة» before it. «لمدة» stays before an uncounted duration («لمدة معلومة», «لمدة محدودة»). «خلال» before a counted length is SYN-045.
+rationale:
+  ar: هذه الحروف نقل لـ «for» و«within»، والعربية تنصب الظرف بلا وسيط.
+  en: These prepositions translate for and within; Arabic puts the time adverb in the accusative with no mediator.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?(?:لمدة|لفترة)\s+(?:\d|[٠-٩]|ثلاث|أربع|خمس|ست|سبع|ثمان|تسع|عشر|بضع|عدة|ساع|دقيق|ثوان|يوم|أيام|ليل|ليال|أسبوع|أسابيع|شهر|أشهر|شهور|سن|عام|أعوام)
+  - (?<!\w)[وف]?(?:مكث|بقي|انتظر|استمر|دام|ظل|أقام|توقف|يبقى|تبقى|يستمر|تستمر|يمكث|ينتظر|صالح|متاح)\S*\s+ل(?:(?:\d+|ثلاثة|ثلاث|أربعة|أربع|خمسة|خمس|ستة|سبعة|سبع|ثمانية|ثماني|تسعة|تسع|عشرة|عشر|بضعة|بضع|عدة)\s+(?:ثوان|دقائق|دقيقة|ساعات|ساعة|أيام|يوما|ليال|أسابيع|أسبوعا|أشهر|شهور|شهرا|سنوات|سنين|أعوام|عاما)|ساعتين|يومين|ليلتين|أسبوعين|شهرين|سنتين|عامين|دقيقتين)(?!\w)
+  - (?<!\w)[وف]?بغضون(?!\w)
+  note: «بغضون» (for «في غضون») is always flagged. «لمدة» and «لفترة» are flagged only before a counted length (a number or a unit); a bare «لـ» before a length only after a verb of staying, waiting or lasting. «لـ» before a count of days to date an event, or a contract term, is not flagged.
+examples:
+- bad: صالح لمدة 7 أيام
+  good: صالح 7 أيام
+- bad: انتظر لمدة ساعتين
+  good: انتظر ساعتين
+- bad: مكثت لثلاثة أيام في المدينة
+  good: مكثت في المدينة ثلاثة أيام
+- bad: انتظرنا لساعتين حتى عاد الخادم
+  good: انتظرنا ساعتين حتى عاد الخادم
+- bad: يُشحن الطلب بغضون يومين
+  good: يُشحن الطلب في غضون يومين
+exceptions:
+- لام التوقيت قبل العدد لتأريخ حدث أو لبيان بلوغ مدة («كُتب لخمس ليالٍ خلون من الشهر»، «يُؤمر الصبي بالصلاة لسبع سنين»).
+- «لمدة» و«لأجل» في العقود إذا وقع الاتفاق على المدة نفسها («أجّر الدار لمدة معلومة»).
+evidence:
+- kind: academy
+  text: أَقَامَ عندهم مُدَّة يومين [فصيحة]-أَقَامَ عندهم لمدة يومين [صحيحة]
+  source: معجم الصواب اللغوي، مدخل «لمدة»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/635
+  note:
+    ar: معجم الصواب يجعل الظرف بلا لام أعلى رتبة.
+    en: Ranks the bare time expression above «لمدة».
+- kind: quran
+  text: فَلَبِثَ فِيهِمْ أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًا
+  source: سورة العنكبوت 14
+  note:
+    ar: المدة منصوبة بعد الفعل بلا «لمدة» في التنزيل.
+    en: The Quran puts the duration directly after the verb, with no «لمدة».
+acceptable_arabic:
+  ar: «لمدة» مع مدة غير معدودة («لمدة ما»، «لمدة تقيمها») عربية أصيلة. والقاعدة في المدة المعدودة.
+  en: «لمدة» before an uncounted duration («لمدة ما», «لمدة تقيمها») is classical; the rule is about a counted duration.
+  evidence:
+  - kind: prose
+    text: فالخلود مستعار لمدة ما
+    source: الجامع لأحكام القرآن (القرطبي)
+    note:
+      ar: '«الخلود مستعار لمدة ما»: اللام في «لمدة» لزمن غير معدود (أي: مؤقت لا سرمدي).'
+      en: '«لمدة ما» gives a duration that no number counts: a stay that is temporary, not everlasting.'
+  - kind: prose
+    text: الإذن إنما كان لزيارة أو لمدة تقيمها
+    source: كتاب الأم (الشافعي)
+    note:
+      ar: '«لمدة تقيمها» معطوفة على «لزيارة»: اللام قبل مدةٍ موصوفة بجملة، لا معدودة بعدد.'
+      en: '«لمدة تقيمها» runs parallel to «لزيارة»: the lam precedes a described duration, not a counted one.'
+added: '2026-11-06'

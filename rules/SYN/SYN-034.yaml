@@ -1,0 +1,44 @@
+id: SYN-034
+title:
+  ar: العطف قبل همزة الاستفهام
+  en: A conjunction before the question hamza
+category: SYN
+severity: error
+scope: [all]
+statement:
+  ar: اكتب همزة الاستفهام قبل حرف العطف («أوليس»، «أفلا»، «أثُمّ») لا بعده («وأليس»، «ثم أليس»).
+  en: The question hamza comes before the conjunction; write «أوليس», «أفلا», «أثُمّ», not «وأليس» or «ثم أليس».
+rationale:
+  ar: 'للهمزة الصدارة في الكلام، كقوله تعالى ﴿أَوَلَا يَذْكُرُ ٱلْإِنسَٰنُ﴾ [مريم: 67] و﴿أَفَلَا تَعْقِلُونَ﴾ [البقرة: 44] و﴿أَثُمَّ إِذَا مَا وَقَعَ﴾ [يونس: 51].'
+  en: The hamza always leads its clause, as in ﴿أَوَلَا يَذْكُرُ ٱلْإِنسَٰنُ﴾ [Qur'an 19:67], ﴿أَفَلَا تَعْقِلُونَ﴾ [Qur'an 2:44] and ﴿أَثُمَّ إِذَا مَا وَقَعَ﴾ [Qur'an 10:51].
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]أليس(?:ت)?(?!\w)
+  - (?<!\w)ثم\s+أ(?:ليس|ليست|لم)(?!\w)
+examples:
+- bad: وأليس من حق العميل أن يعرف السبب؟
+  good: أوليس من حق العميل أن يعرف السبب؟
+- bad: ثم أليس هذا ما وعدتم به؟
+  good: أوَليس هذا ما وعدتم به؟
+evidence:
+- kind: academy
+  text: فالاستعمال العربي جارٍ على البدء بحرف الاستفهام وإتباعه بحرف العطف
+  source: معجم الصواب اللغوي، مدخل «اجتماع همزة الاستفهام وحروف العطف «الواو-والفاء-وثم»»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/847
+  note:
+    ar: معجم الصواب ينص على تقديم الهمزة على حرف العطف.
+    en: States that Arabic puts the question «أ» before the conjunction.
+- kind: quran
+  text: أَوَلَا يَذْكُرُ ٱلْإِنسَٰنُ
+  source: سورة مريم 67
+  note:
+    ar: الهمزة قبل الواو في التنزيل.
+    en: In the Quran the «أ» precedes «و».
+- kind: quran
+  text: أَثُمَّ إِذَا مَا وَقَعَ ءَامَنتُم بِهِۦٓ
+  source: سورة يونس 51
+  note:
+    ar: الهمزة قبل «ثم» في التنزيل.
+    en: In the Quran the «أ» precedes «ثم».
+added: '2026-11-06'

@@ -1,0 +1,19 @@
+id: AGR-005
+title:
+  ar: «قطّ» مع المستقبل
+  en: «قط» with the future
+ar: لا يقتصر «قطّ» على الماضي. استعماله مع المستقبل المنفي («لن تيأس من شيء قط») قديم في «العقد الفريد» وفي الشعر.
+en: «قطّ» with a negated future («لن تيأس من شيء قط») is classical, in «العقد الفريد» and in verse; it is not confined to the past.
+evidence:
+- kind: prose
+  text: فإنك لن تيأس من شيء قط إلا أغناك الله عنه
+  source: العقد الفريد (ابن عبد ربه)
+  note:
+    ar: مجيء «قط» هنا مع الفعل المستقبل المنفي «لن تيأس» دليل على أنها لا تختص بالماضي.
+    en: Here «قط» follows the negated future «لن تيأس», so it is not confined to the past.
+- kind: verse
+  text: لغير حبيب قط لن أتذللا
+  source: شعر قديم، مطلع القصيدة «دعوتك لما أن بدت لي حاجة»
+  note:
+    ar: 'بيت قديم يقول: «لغير حبيب قط لن أتذللا»، و«قط» مع المستقبل المنفي كما في النثر.'
+    en: An old line joins «قط» to the negated future «لن أتذللا», the same classical use.

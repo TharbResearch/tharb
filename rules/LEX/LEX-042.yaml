@@ -1,0 +1,24 @@
+id: LEX-042
+title:
+  ar: «الروح» بمعنى الطابع والمقصد
+  en: «الروح» for character or intent
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب «التعاون» و«مقصد القانون»، لا «روح الفريق» و«روح القانون».
+  en: Write «التعاون» or «مقصد القانون», not «روح الفريق» or «روح القانون».
+rationale:
+  ar: «الروح» بمعنى الطابع والمقصد نقل لـ «spirit».
+  en: «الروح» meaning character or intent copies «spirit».
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وفبل]?روح\s+(?:ال)?(?:فريق|قانون|النص|العصر|المبادرة|المنافسة|الدعابة)(?!\w)
+  note: Flags «روح» before team, law, text, age, initiative, competition or humour.
+examples:
+- bad: نبحث عن موظف يتمتع بروح الفريق
+  good: نبحث عن موظف يحسن العمل مع زملائه
+- bad: نراعي روح القانون لا نصه
+  good: نراعي مقصد القانون لا لفظه
+added: '2026-11-19'

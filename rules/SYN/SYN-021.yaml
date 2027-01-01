@@ -1,0 +1,33 @@
+id: SYN-021
+title:
+  ar: «اعتاد أن» للعادة في الماضي
+  en: «اعتاد أن» for past habit
+category: SYN
+severity: style
+scope: [all]
+statement:
+  ar: اكتب العادة في الماضي بـ«كان» مع المضارع («كان يقول»)، ولا تعدل عنها إلى «اعتاد أن يقول» أو «واصل».
+  en: Express past habit with «كان» and the imperfect («كان يقول»); do not swap it for «اعتاد أن يقول» or «واصل».
+rationale:
+  ar: «اعتاد أن» هنا نقل لـ «used to»، و«كان يفعل» تؤدي العادة في الماضي بنفسها.
+  en: «اعتاد أن» here translates used to; «كان يفعل» already expresses past habit.
+detect:
+  kind: judgment
+  note: «اعتاد» is correct when the habit itself is the point, something one grew used to.
+examples:
+- bad: اعتاد جدي أن يقول إن الصبر مفتاح الفرج
+  good: كان جدي يقول إن الصبر مفتاح الفرج
+- bad: اعتدنا أن نجتمع كل خميس
+  good: كنا نجتمع كل خميس
+- bad: واصلت الخروج كل صباح
+  good: ظللت أخرج كل صباح
+exceptions:
+- إذا أردت معنى التعوّد نفسه («اعتاد السهر حتى صار لا ينام إلا فجرًا»).
+evidence:
+- kind: quran
+  text: وَكَانَ يَأْمُرُ أَهْلَهُۥ بِٱلصَّلَوٰةِ وَٱلزَّكَوٰةِ
+  source: سورة مريم 55
+  note:
+    ar: «كان» مع المضارع يؤدي العادة في الماضي.
+    en: Past habit is expressed with «كان» plus the imperfect.
+added: '2026-11-06'

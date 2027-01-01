@@ -1,0 +1,59 @@
+id: ORT-003
+title:
+  ar: كلمات يكثر الخطأ في رسمها
+  en: Commonly misspelled words
+category: ORT
+severity: error
+scope: [all]
+statement:
+  ar: اكتب «عمود» لا «عامود»، و«أذان الصلاة» لا «آذان»، و«يتنصّت» لا «يتصنّت»، و«سيّاح» لا «سوّاح»، و«محاضرة» لا «محاظرة»، و«الظهر» لا «الضهر»، و«ما في» لا «مافي».
+  en: Write «عمود» not «عامود», «أذان الصلاة» not «آذان», «يتنصت» not «يتصنت», «سياح» not «سواح», «محاضرة» not «محاظرة», «الظهر» not «الضهر», «ما في» not «مافي».
+rationale:
+  ar: 'هذه أخطاء في الرسم: تغيّر جذر الكلمة أو توقع القارئ في كلمة أخرى. «الآذان»، مثلًا، جمع أذن.'
+  en: These slips change the root or land on another word; «الآذان» is the plural of ear.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)[وفلب]?(?:ال)?عامود(?:ي|ية|يا|ان|ا)?(?!\w)
+  - (?<!\w)[وفلب]?(?:ال)?آذان\s+(?:ال)?(?:صلاة|فجر|ظهر|عصر|مغرب|عشاء)(?!\w)
+  - (?<!\w)[وف]?(?:يتصنت|تتصنت|تصنت|التصنت)(?!\w)
+  - (?<!\w)[وفلب]?(?:ال)?سواح(?!\w)
+  - (?<!\w)[وفلب]?(?:ال)?محاظر(?:ة|ات)(?!\w)
+  - صلاة\s+الضهر
+  - (?<!\w)[وف]?مافي(?:ه|ها|هم)?(?!\w)
+examples:
+- bad: أضف عامودًا جديدًا إلى الجدول
+  good: أضف عمودًا جديدًا إلى الجدول
+- bad: ارتفع آذان الفجر
+  good: ارتفع أذان الفجر
+- bad: يتصنت على المكالمات
+  good: يتنصت على المكالمات
+- bad: يزور المدينة آلاف السواح
+  good: يزور المدينة آلاف السياح
+- bad: حضرت محاظرة عن الذكاء الاصطناعي
+  good: حضرت محاضرة عن الذكاء الاصطناعي
+- bad: اقرأ مافي الرسالة قبل أن ترد
+  good: اقرأ ما في الرسالة قبل أن ترد
+evidence:
+- kind: academy
+  text: اعتمد مجمع اللغة المصري على عدم ورود هذه الكلمة بالألف في المعاجم
+  source: 'معجم الصواب اللغوي، مدخل 3462: عامود'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/519
+  note:
+    ar: يصوّب المعجم «عامود» إلى «عمود»، لأن الكلمة لم ترد بالألف في المعاجم.
+    en: The dictionary corrects «عامود» to «عمود», because the dictionaries do not record it with an alif.
+- kind: dictionary
+  text: «أذان» على وزن «فَعَال» أما «آذان» فهي جمع «أُذُن».
+  source: 'معجم الصواب اللغوي، مدخل 7: آذان'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/12
+  note:
+    ar: يفرّق المعجم بين «أذان» الصلاة و«آذان» جمع أذن.
+    en: The dictionary separates «أذان», the call to prayer, from «آذان», the plural of «أذن».
+- kind: dictionary
+  text: لا يمكن تخريج الكلمة المرفوضة إلا على أنها مقلوبة عن «التنصت»
+  source: 'معجم الصواب اللغوي، مدخل 1569: تصنت'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/246
+  note:
+    ar: يرفض المعجم «التصنت» ويقدّم «التنصت».
+    en: The dictionary rejects «التصنت» and gives «التنصت».
+added: '2026-11-06'

@@ -1,0 +1,3 @@
+# Keep upstream dictionaries, license notices and generated bindings byte-for-byte.
+site/static/hunspell/** -text -whitespace linguist-vendored
+site/static/fonts/*-OFL.txt -text -whitespace

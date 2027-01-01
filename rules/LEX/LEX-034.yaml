@@ -1,0 +1,27 @@
+id: LEX-034
+title:
+  ar: «جيدًا» بعد أفعال العلم
+  en: «جيدًا» after verbs of knowing
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: لا تتبع «من المعروف» و«نعلم أنّ» بـ«جيدًا».
+  en: Do not follow «من المعروف» or «نعلم أنّ» with «جيدًا».
+rationale:
+  ar: «من المعروف جيدًا» نقل لـ «well known»، والعلم لا يوصف بالجودة.
+  en: «من المعروف جيدًا» copies «well known»; knowing is not described as good.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)(?:ال)?(?:معروف|معلوم)\s+جيدا(?!\w)
+  - (?<!\w)(?:يعرف|تعرف|نعرف|أعرف|يعلم|تعلم|نعلم|أعلم|يدرك|ندرك)\s+جيدا\s+(?:أن|إن)(?!\w)
+  note: Flags «المعروف جيدًا», and a verb of knowing with «جيدًا أن».
+examples:
+- bad: من المعروف جيدًا أن الأسعار ترتفع في الصيف
+  good: معروفٌ أن الأسعار ترتفع في الصيف
+- bad: نعرف جيدًا أن الوقت ضيق
+  good: نعلم أن الوقت ضيق
+exceptions:
+- المعرفة بالشيء وإتقانه («يعرف المدينة جيدًا»).
+added: '2026-11-19'

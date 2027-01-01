@@ -1,0 +1,43 @@
+id: STY-016
+title:
+  ar: تكلّف الغريب
+  en: Reaching for rare words
+category: STY
+severity: style
+scope: [all]
+statement:
+  ar: لا تستبدل اللفظ المألوف بغريبٍ مهجور يحتاج القارئ معه إلى معجم. ومن هذا أن يكتب الكاتب «ريثما» حيث يكتب الناس «حتى»، و«إذ» حيث يكتبون «حين» أو لا شيء، و«متى» لشرطٍ يتبعه أمر حيث يكتبون «إذا»، و«ما آلت إليه» حيث يكتبون «ما وصلت إليه». وتبقى «متى» بمعنى «في أي وقت» («راسلنا متى شئت»).
+  en: 'Do not replace a familiar word with a rare, archaic one the reader needs a dictionary for. It is the same when a writer uses a literary word where people use a plain one: «ريثما» for «حتى», «إذ» for «حين» or for nothing, «متى» for a condition followed by an instruction where they write «إذا», «ما آلت إليه» for «ما وصلت إليه». «متى» meaning at any time stays («راسلنا متى شئت»).'
+rationale:
+  ar: الهرب من النقل عن الإنجليزية لا يكون إلى الغريب. الفصيح ما فهمه الناس من غير كدّ.
+  en: Escaping calques does not mean reaching for the obscure; eloquent Arabic is what people understand without effort.
+detect:
+  kind: judgment
+examples:
+- bad: ادلهمّ الخطب على الخادم فتعذّر الوصول إليه
+  good: تعطّل الخادم فتعذّر الوصول إليه
+- bad: نرجو أن تتجشّم عناء ملء الاستمارة
+  good: نرجو أن تملأ الاستمارة
+- bad: انتظر ريثما يجهّز الطلب.
+  good: انتظر حتى يجهّز الطلب.
+- bad: متى أردت تعديل الطلب فافتحه من صفحة الطلبات.
+  good: لتعديل الطلب افتحه من صفحة الطلبات.
+exceptions:
+- الأدب والشعر حين يقصد الكاتب الغريب قصدًا.
+- «متى» بمعنى «في أي وقت»، لما يتكرر أو يُترك لاختيار القارئ («راسلنا متى شئت»، «تجدها هنا متى احتجت إليها»).
+evidence:
+- kind: rhetoric
+  text: الوَحْشِيُّ من الكلام ما نَفر عن السمع.
+  source: «المزهر في علوم اللغة وأنواعها»، النوع الثالث عشر، في حديث ابن رشيق
+  url: https://ar.wikisource.org/wiki/%D8%A7%D9%84%D9%85%D8%B2%D9%87%D8%B1/%D8%A7%D9%84%D9%86%D9%88%D8%B9_%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB_%D8%B9%D8%B4%D8%B1
+  note:
+    ar: يعرف ابن رشيق الوحشي من الكلام بما ينفر عن السمع.
+    en: Ibn Rashiq defines the far-fetched word as what jars the hearing.
+- kind: prose
+  text: إياك وتتبع وحشي الكلام طمعًا في نيل البلاغة فإن ذلك هو العي الأكبر
+  source: «المزهر في علوم اللغة وأنواعها»، النوع الثالث عشر، في كتاب إبراهيم بن المهدي
+  url: https://ar.wikisource.org/wiki/%D8%A7%D9%84%D9%85%D8%B2%D9%87%D8%B1/%D8%A7%D9%84%D9%86%D9%88%D8%B9_%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB_%D8%B9%D8%B4%D8%B1
+  note:
+    ar: يكتب إبراهيم بن المهدي إلى كاتبه إن تتبع وحشي الكلام عي أكبر.
+    en: Ibrahim ibn al-Mahdi writes to his scribe that chasing far-fetched words is the greatest flaw.
+added: '2026-11-19'

@@ -1,0 +1,31 @@
+id: LEX-033
+title:
+  ar: «ليس لديّ فكرة»
+  en: «ليس لديّ فكرة» for I don't know
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب «لا أدري» و«لا أعلم»، لا «ليس لديّ أي فكرة».
+  en: Write «لا أدري» or «لا أعلم», not «ليس لديّ أي فكرة».
+rationale:
+  ar: العبارة نقل لـ «I have no idea»، والعربية تنفي العلم بفعله.
+  en: The phrase copies «I have no idea»; Arabic negates the verb of knowing.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)(?:ليس|ليست)\s+(?:لدي|لدينا|عندي|عندنا|لديه|لديها|لديك|لديكم)\s+(?:أي\s+)?فكرة(?!\w)
+  note: Flags «ليس لدي فكرة» and its forms; «فكرة» on its own is not flagged.
+examples:
+- bad: ليس لدي أي فكرة عن موعد التسليم
+  good: لا أدري متى التسليم
+- bad: ليس لديه فكرة عما حدث
+  good: لا يدري ما حدث
+evidence:
+- kind: hadith
+  text: كلبا آخر لم أسم عليه ولا أدري أيهما أخذ
+  source: صحيح البخاري/كتاب البيوع
+  note:
+    ar: «لا أدري» في حديث البخاري لنفي العلم.
+    en: In al-Bukhari's hadith «لا أدري» says that the speaker does not know.
+added: '2026-11-19'

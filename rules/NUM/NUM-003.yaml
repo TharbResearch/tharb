@@ -1,0 +1,50 @@
+id: NUM-003
+title:
+  ar: المعدود بعد المئة والألف مفردٌ مجرور
+  en: Nouns counted by hundreds and thousands are genitive singular
+category: NUM
+severity: style
+scope: [all]
+statement:
+  ar: المعدود بعد المئة والألف ومضاعفاتهما مفردٌ مجرور («100 مستخدم»، «1000 طلب»)، ما لم ينتهِ العدد برقمين يغيّران حكمه.
+  en: After hundreds and thousands the counted noun is a genitive singular («100 مستخدم», «1000 طلب») unless the last two digits change the rule.
+rationale:
+  ar: الجمع بعد المئة نقل لـ«100 users».
+  en: A plural after a hundred copies "100 users".
+detect:
+  kind: judgment
+  note: The rule is often stated as "100+", but the last two digits decide.
+examples:
+- bad: 100 مستخدمين
+  good: 100 مستخدم
+- bad: 1000 طلبات
+  good: 1000 طلب
+- bad: 200 ملفات
+  good: 200 ملف
+exceptions:
+- جمع المعدود بعد المئة («ثلاثمائة سنين») قرآني في الكهف؛ والمشهور الإفراد.
+related: [NUM-001, NUM-002]
+evidence:
+- kind: quran
+  text: فَأَمَاتَهُ ٱللَّهُ مِا۟ئَةَ عَامٍ
+  source: سورة البقرة 259
+  note:
+    ar: جاء معدود المئة مفردًا مجرورًا.
+    en: The noun counted by a hundred is a genitive singular.
+- kind: quran
+  text: فَلَبِثَ فِيهِمْ أَلْفَ سَنَةٍ
+  source: سورة العنكبوت 14
+  note:
+    ar: جاء معدود الألف مفردًا مجرورًا.
+    en: The noun counted by a thousand is a genitive singular.
+acceptable_arabic:
+  ar: جمع المعدود بعد المئة («ثلاثمائة سنين») قرآني؛ والقاعدة في المفرد («مائة سنة»).
+  en: A plural counted noun after a hundred («ثلاثمائة سنين») is Quranic; the rule is for the usual singular.
+  evidence:
+  - kind: quran
+    text: ثَلَٰثَ مِا۟ئَةٍ سِنِينَ وَٱزْدَادُوا۟ تِسْعًا
+    source: سورة الكهف 25
+    note:
+      ar: 'في آية أصحاب الكهف المعدود جمع بعد المئة: «مِا۟ئَةٍ سِنِينَ»، واللفظ قرآني مأثور.'
+      en: 'In the verse of the People of the Cave the counted noun after «مائة» is plural: «مِا۟ئَةٍ سِنِينَ».'
+added: '2026-11-06'

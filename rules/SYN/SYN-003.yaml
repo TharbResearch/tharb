@@ -1,0 +1,38 @@
+id: SYN-003
+title:
+  ar: الأفعال المساعدة و«جعل» بدل الفعل المباشر
+  en: Light verbs and causative «جعل» instead of a direct verb
+category: SYN
+severity: calque
+scope: [all]
+statement:
+  ar: لا تبنِ المعنى على فعل مساعد مع مصدر («أجرى دراسة»، «اتخذ قرارًا»، «يعمل على»، «يمتلك القدرة على») ولا على «جعل» مع صفة. استعمل الفعل المباشر أو وزن التعدية (فعّل، أفعل). وكذلك إذا وُصف المصدر أو تعلّقت به جملة («اتخذت الإدارة قرارات أسرع»، «في دراسة أجراها الفريق»).
+  en: Do not build meaning from a light verb plus a verbal noun («أجرى دراسة», «اتخذ قرارًا», «يعمل على», «يمتلك القدرة على») or from «جعل» plus an adjective; use the direct verb or a causative form (فعّل، أفعل). The same holds when the noun carries an adjective or a clause («اتخذت الإدارة قرارات أسرع», «في دراسة أجراها الفريق»).
+rationale:
+  ar: الإنجليزية تتعدى بـ «make» و«conduct» و«perform»، والعربية تغني عنها أوزانها الصرفية.
+  en: English needs make, conduct and perform; Arabic morphology supplies the verb directly.
+detect:
+  kind: judgment
+examples:
+- bad: أجرى الفريق دراسة شاملة للمشروع
+  good: درس الفريق المشروع بعناية
+- bad: اتخذ قرارًا بالانسحاب
+  good: قرر الانسحاب
+- bad: يعمل على تسهيل العملية
+  good: يُيسّر العملية
+- bad: يمتلك القدرة على الإنجاز
+  good: يقدر على الإنجاز
+- bad: اجعل الزر غير مفعّل
+  good: عطّل الزر
+- bad: اجعله مرئيًا
+  good: أظهره
+- bad: وضع حدًا للمشكلة
+  good: حسم المشكلة
+- bad: اتخذت الإدارة قرارات أسرع
+  good: صارت الإدارة تقرر أسرع
+- bad: في دراسة أجراها الفريق على المستخدمين
+  good: في دراسة للفريق على المستخدمين
+exceptions:
+- «جعل» بمعنى صيّر إذا لم يوجد فعل مشتق يؤدي المعنى («جعل الاشتراك شهريًا»).
+related: [SYN-002]
+added: '2026-11-06'

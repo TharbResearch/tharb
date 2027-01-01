@@ -1,0 +1,26 @@
+id: LEX-049
+title:
+  ar: «بدوره» في نقل الكلام
+  en: «بدوره» in reported speech
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: 'لا تزد «بدوره» بعد أفعال القول؛ تكفي الفاء أو الواو: «فقال المدير».'
+  en: 'Do not add «بدوره» after verbs of saying; the فاء or و is enough: «فقال المدير».'
+rationale:
+  ar: «قال بدوره» نقل لـ «in turn»، والعطف يدل على التعاقب.
+  en: «قال بدوره» copies «in turn»; the conjunction already marks the sequence.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?(?:قال|قالت|أكد|أكدت|أوضح|أوضحت|أضاف|أضافت|أشار|أشارت|ذكر|ذكرت|رد|ردت)\s+(?:\S+\s+){0,3}?(?:بدوره|بدورها|بدورهم)(?!\w)
+  note: Flags a verb of saying followed within three words by «بدوره».
+examples:
+- bad: وقال المدير بدوره إن الخطة جاهزة
+  good: فقال المدير إن الخطة جاهزة
+- bad: أكدت الوزارة بدورها أن الموعد ثابت
+  good: وأكدت الوزارة أن الموعد ثابت
+exceptions:
+- الدور حقيقةً («أدّى كلٌّ دوره في المشروع»).
+added: '2026-11-19'

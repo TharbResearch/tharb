@@ -1,0 +1,39 @@
+id: LEX-026
+title:
+  ar: «وفقًا لـ» لنسبة الخبر
+  en: «وفقًا لـ» to attribute a report
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: انسب الخبر إلى قائله بفعل («ذكر التقرير أنّ»، «قالت مصادر إنّ»)، لا بـ«وفقًا للتقرير».
+  en: Attribute a report with a verb («ذكر التقرير أنّ», «قالت مصادر إنّ»), not with «وفقًا للتقرير».
+rationale:
+  ar: «وفقًا لـ» في العربية للموافقة («وفقًا للشروط»)، ونسبة الخبر بها نقل لـ «according to».
+  en: In Arabic «وفقًا لـ» means in conformity with («وفقًا للشروط»); using it to attribute a report copies «according to».
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?(?:وفقا|طبقا)\s+ل{1,2}(?:تقرير|تقارير|بيان|مصادر|مصدر|وزارة|مسؤول|مسؤولين|دراسة|صحيفة|وكالة|خبراء|محللين|شهود|استطلاع|إحصاءات|متحدث|المتحدث)
+  note: Flags «وفقًا» or «طبقًا» before a source of news (a report, a ministry, sources, a study).
+examples:
+- bad: وفقًا للتقرير، ارتفعت المبيعات
+  good: ذكر التقرير أن المبيعات ارتفعت
+- bad: وفقًا لمصادر مطلعة، تأجل الاجتماع
+  good: قالت مصادر مطلعة إن الاجتماع تأجل
+exceptions:
+- الموافقة لنص أو شرط («وفقًا للشروط»، «وفقًا للائحة»).
+evidence:
+- kind: dictionary
+  text: 'وفق [ مفرد ] : 1 - مصدر وفق ° وفقا لـ : تعني طبقا أو بموجب أو بمقتضى - وفق كذا : حسب كذا .'
+  source: معجم اللغة العربية المعاصرة، مادة وفق
+  note:
+    ar: المعجم يجعل «وفقًا لـ» بمعنى «طبقًا» و«بموجب». المعنى الموافقة، لا نسبة الخبر.
+    en: 'The dictionary defines «وفقًا لـ» as «طبقًا» and «بموجب»: conformity, not the attribution of a report.'
+- kind: prose
+  text: ذكر أنه كان ملك ملوك الفرس
+  source: ألف ليلة وليلة/الجزء الأول
+  note:
+    ar: 'النثر القديم ينسب الخبر بفعل: «ذكر أنه».'
+    en: Old prose attributes a report with the verb «ذكر أنه», the form the rule recommends.
+added: '2026-11-19'

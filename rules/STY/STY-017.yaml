@@ -1,0 +1,38 @@
+id: STY-017
+title:
+  ar: السين و«سوف» حيث يكفي المضارع
+  en: «سـ» and «سوف» where the present is enough
+category: STY
+severity: style
+scope: [all]
+statement:
+  ar: لا تزد السين و«سوف» إذا دلّ السياق على المستقبل. جواب الشرط لا يبدأ بهما إلا مع الفاء.
+  en: Do not add «سـ» or «سوف» where the context already points to the future, and do not open a conditional answer with them without «فـ».
+rationale:
+  ar: كثرة «سوف» في جواب الشرط وما بعد «عندما» نقل لـ «will». والمضارع والماضي بعد أداة الشرط يدلان على المستقبل.
+  en: Frequent «سوف» in conditional answers and after «عندما» copies «will»; after a conditional particle the present or past already points to the future.
+detect:
+  kind: judgment
+examples:
+- bad: إذا اكتمل الطلب سوف تصلك رسالة تأكيد
+  good: إذا اكتمل الطلب وصلتك رسالة تأكيد
+- bad: إذا انتهت المدة فسوف يتم إيقاف الحساب
+  good: إذا انتهت المدة أُوقف الحساب
+exceptions:
+- الوعد والتأكيد إذا قصدتهما («سوف نعوّضك»).
+evidence:
+- kind: grammar
+  text: 'والمضارع: ما دل على زمانَي الحال والاستقبال ويسمّى حاضرا أو مستقبلا، كـ"يفعل"'
+  source: «شرح شافية ابن الحاجب» للاستراباذي، الفعل المضارع، في عبارة عبد القاهر
+  url: https://shamela.ws/book/11750/263
+  note:
+    ar: عبد القاهر يجعل المضارع دالًّا على الحال والاستقبال معًا.
+    en: Abd al-Qahir makes the imperfect denote present and future together.
+- kind: grammar
+  text: فإذا دخلا على فعل مضارع، خلّصاه للاستقبال، وأزالا عنه الشياعَ الذي كان فيه
+  source: «شرح المفصل» لابن يعيش، حروف الاستقبال
+  url: https://shamela.ws/book/13301/2033
+  note:
+    ar: يشرح ابن يعيش أن السين وسوف تخصّان المضارع للاستقبال.
+    en: Ibn Ya'ish explains that the س and سوف single the imperfect out for the future.
+added: '2026-11-19'

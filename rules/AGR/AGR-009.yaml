@@ -1,0 +1,39 @@
+id: AGR-009
+title:
+  ar: إعراب الاسم المتأخر بعد شبه الجملة
+  en: Case of a noun delayed after a fronted phrase
+category: AGR
+severity: error
+scope: [all]
+statement:
+  ar: لا يتغير إعراب الفاعل ونائبه واسم «إنّ» إذا تقدم عليها جار ومجرور أو ظرف أو مفعول. اكتب «يُفرض على كل مسافر رسمٌ»، و«إنّ لدينا عرضًا».
+  en: A subject, the subject of a passive, or the noun of «إنّ» keeps its case when a prepositional phrase, adverb or object comes before it («يُفرض على كل مسافر رسمٌ», «إنّ لدينا عرضًا»).
+rationale:
+  ar: تقدُّم شبه الجملة يُبعد الاسم عن عامله فيتوهم الكاتب أنه مفعول أو مبتدأ.
+  en: The fronted phrase separates the noun from what governs it, and the writer takes it for an object or a topic.
+detect:
+  kind: judgment
+  note: Most of these errors are visible only with case endings or the accusative alif.
+examples:
+- bad: سيُفرض على كل مسافر رسمًا
+  good: سيُفرض على كل مسافر رسمٌ
+- bad: إنّ لدينا عرض خاص
+  good: إنّ لدينا عرضًا خاصًّا
+- bad: يسرّني إرسالَ التهنئة
+  good: يسرّني إرسالُ التهنئة
+- bad: يسرّ المهندسون دعوتكم لحضور الحفل
+  good: يسرّ المهندسين دعوتُكم لحضور الحفل
+evidence:
+- kind: quran
+  text: إِنَّ لَدَيْنَآ أَنكَالًا وَجَحِيمًا
+  source: سورة المزمل 12
+  note:
+    ar: الآية تنصب اسم «إن» مع تقدم الظرف عليه.
+    en: The noun of «إنّ» stays accusative when an adverb comes before it.
+- kind: quran
+  text: كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ
+  source: سورة البقرة 183
+  note:
+    ar: الآية ترفع نائب الفاعل مع تقدم الجار والمجرور عليه.
+    en: The subject of the passive stays nominative after a fronted prepositional phrase.
+added: '2026-11-06'

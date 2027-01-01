@@ -1,0 +1,34 @@
+id: LEX-036
+title:
+  ar: «وقع تحت تأثير»
+  en: «وقع تحت تأثير»
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب «تأثّر به» و«غلب عليه»، لا «وقع تحت تأثيره».
+  en: Write «تأثّر به» or «غلب عليه», not «وقع تحت تأثيره».
+rationale:
+  ar: العبارة نقل لـ «fell under the influence of».
+  en: The phrase copies «fell under the influence of».
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)(?:وقع|وقعت|وقعوا|يقع|تقع|يقعون)\s+(?:\S+\s+){0,2}?تحت\s+تأثير(?!\s+(?:ال)?(?:مخدر|كحول|مسكر|تخدير|المخدر|الكحول))
+  note: Flags a form of «وقع» with «تحت تأثير»; the effect of a drug or alcohol is not flagged.
+examples:
+- bad: وقع المدير تحت تأثير مستشاريه
+  good: غلب المستشارون على رأي المدير
+- bad: يقع القارئ تحت تأثير العنوان
+  good: يتأثر القارئ بالعنوان
+exceptions:
+- أثر المخدّر والكحول في لغة الطب والقانون («تحت تأثير الكحول»).
+evidence:
+- kind: academy
+  text: 'السبب: لأنها لم ترد عن العرب. وإنما ذلك من أثر الترجمة.'
+  source: معجم الصواب اللغوي، مدخل «تحت تأثير»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/222
+  note:
+    ar: المعجم يرفض «تحت تأثير». يرجع السبب إلى أثر الترجمة.
+    en: The dictionary rejects «تحت تأثير» and traces it to the influence of translation.
+added: '2026-11-19'

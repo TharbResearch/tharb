@@ -1,0 +1,31 @@
+id: LEX-029
+title:
+  ar: «ذات الاهتمام المشترك»
+  en: «ذات الاهتمام المشترك»
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب «ما يهمّ البلدين» أو «ما يعني الطرفين»، لا «القضايا ذات الاهتمام المشترك».
+  en: Write «ما يهمّ البلدين» or «ما يعني الطرفين», not «القضايا ذات الاهتمام المشترك».
+rationale:
+  ar: العبارة نقل حرفي لـ «issues of mutual interest» من لغة البيانات الدبلوماسية.
+  en: The phrase is a word-for-word copy of «issues of mutual interest» from diplomatic statements.
+detect:
+  kind: pattern
+  patterns:
+  - ذات\s+الاهتمام\s+المشترك
+  note: Flags the fixed phrase.
+examples:
+- bad: ناقش الوفدان القضايا ذات الاهتمام المشترك
+  good: ناقش الوفدان ما يهمّ البلدين
+- bad: تبادل الوزيران الرأي في المسائل ذات الاهتمام المشترك
+  good: تبادل الوزيران الرأي فيما يعني بلديهما
+evidence:
+- kind: prose
+  text: أقبل على شأنك وما يعنيك
+  source: لسان العرب/فطرش
+  note:
+    ar: لسان العرب يدخل «ما يعنيك» في كلام العرب.
+    en: Lisan al-Arab records «ما يعنيك» as Arab speech, the native form the rule recommends.
+added: '2026-11-19'

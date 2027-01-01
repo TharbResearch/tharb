@@ -1,0 +1,72 @@
+id: LEX-054
+title:
+  ar: الفعل الذي تقرنه الإنجليزية بالاسم
+  en: The verb English pairs with a noun
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: اقرن الاسم بالفعل الذي يصحبه في العربية، لا بالفعل الذي تقرنه به الإنجليزية («lead» و«play» و«take» و«add» و«give»). اكتب «يعيش حياة هادئة»، «يعزف على البيانو»، «ركبنا الطائرة»، «استحم»، «نراعي ملاحظاتكم»، «تنفع الخدمة عملاءنا»، «صوّت الناخبون».
+  en: Each Arabic noun has the verb that goes with it; do not pair it with the verb English pairs it with (lead, play, take, add, give). Write «يعيش حياة هادئة», «يعزف على البيانو», «ركبنا الطائرة», «استحم», «نراعي ملاحظاتكم», «تنفع الخدمة عملاءنا», «صوّت الناخبون».
+rationale:
+  ar: 'الفعل الإنجليزي العام إذا نُقل مع اسمه حمل الفعلَ العربي معنى لا يعرفه: القيادة للدابة والجيش، واللعب لهو، والأخذ تناول باليد.'
+  en: 'A general English verb carried over with its noun gives the Arabic verb a sense it does not have: قاد is to lead an animal or an army, لعب is play, أخذ is to take in the hand.'
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)[وف]?(?:[يتنأ]?قود|قاد|قادت|قادوا)\s+(?:\S+\s+)?حياة
+  - (?<!\w)[وف]?(?:أخذ|يأخذ|تأخذ|نأخذ|أخذت|أخذنا|يؤخذ|تؤخذ|الأخذ|بالأخذ|مأخوذ)\S*\s+(?:\S+\s+){0,3}?بعين\s+الاعتبار
+  - (?<!\w)[وف]?(?:يلعب|تلعب|لعب|نلعب|ألعب)\s+(?:على\s+)?(?:ال)?(?:بيانو|عود|كمان|غيتار|جيتار)(?!\w)
+  - (?<!\w)[وف]?(?:أخذ|أخذت|أخذنا|يأخذ|تأخذ|نأخذ|خذ)\s+(?:ال)?(?:طائرة|قطار|حافلة)(?!\w)
+  - (?<!\w)[وف]?(?:أخذ|أخذت|يأخذ|تأخذ|نأخذ|خذ)\s+حماما
+  - (?<!\w)[وف]?(?:يضيف|تضيف|أضاف|أضافت|نضيف|يضفي|تضفي)\s+(?:\S+\s+){0,2}?قيمة(?!\w)(?!\s+(?:إلى|في|جديدة|أخرى|افتراضية))
+  - (?<!\w)[وف]?(?:أعطى|أعطت|أعطوا|يعطي|تعطي|يعطون|نعطي)\s+(?:\S+\s+)?(?:صوته|صوتها|صوتهم|صوتي|صوتك|صوتنا|أصواتهم|وعدا)(?!\w)
+  note: Flags lead with life, take with consideration, a plane or a bath, play with an instrument, add with value, give with votes. «يلعب دورًا» is not flagged.
+examples:
+- bad: يقود حياة هادئة
+  good: يعيش عيشة هادئة
+- bad: يقود حياة صحية
+  good: يحيا حياة سليمة
+- bad: نأخذ ملاحظاتكم بعين الاعتبار
+  good: نراعي ملاحظاتكم
+- bad: يلعب البيانو منذ صغره
+  good: يعزف على البيانو منذ صغره
+- bad: أخذنا الطائرة إلى جدة
+  good: ركبنا الطائرة إلى جدة
+- bad: أخذ حمامًا ساخنًا
+  good: استحم بماء ساخن
+- bad: تضيف الخدمة قيمة كبيرة لعملائنا
+  good: تنفع الخدمة عملاءنا نفعًا كبيرًا
+- bad: أعطى الناخبون أصواتهم للمرشح
+  good: صوّت الناخبون للمرشح
+exceptions:
+- لا يُعدّ «يلعب دورًا» (بمعنى يقوم به) علامة ترجمة. الأسلوب مقبول لأن «دورًا» فيه مفعول مطلق.
+- الأخذ بمعناه العربي، باليد أو في الطريق («خذ الكتاب»، «خذ يمينك»)، وإضافة قيمة إلى حقل أو جدول في البرمجة («أضف قيمة إلى الحقل»).
+related: [LEX-004, LEX-055]
+evidence:
+- kind: academy
+  text: كما أن معناه اللهو وهو معنى غير مناسب هنا
+  source: معجم الصواب اللغوي، مدخل «لعب دورا»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/631
+  note:
+    ar: ينقل المعجم اعتراض من رفض «لعب دورًا» لأن اللعب لهو.
+    en: The dictionary reports the objection that «لعب» means play, which does not fit.
+acceptable_arabic:
+  ar: «لعب دورًا» (بمعنى أدّى دورًا) تعبير صحيح، لأن «دورًا» فيه مفعول مطلق.
+  en: '«لعب دورًا» for playing a part: «دورًا» is an absolute object, so the expression is sound.'
+  evidence:
+  - kind: academy
+    text: أجاز مجمع اللغة المصري التعبير المرفوض إما على أن «دورًا» مفعول مطلق
+    source: معجم الصواب اللغوي، مدخل «لعب دورا»
+    url: https://usul.ai/t/dictionary-of-linguistic-correctness/631
+    note:
+      ar: التعبير جائز على أن «دورًا» مفعول مطلق.
+      en: The expression is sound, taking «دورًا» as an absolute object.
+  - kind: academy
+    text: دلالة اللعب تطورت وأصبحت تعادل في الاستعمال معنى الممارسة والأداء.
+    source: معجم الصواب اللغوي (أحمد مختار عمر)، مدخل «لعب دورا»
+    url: https://usul.ai/t/dictionary-of-linguistic-correctness/631
+    note:
+      ar: دلالة «اللعب» توسعت حتى صارت تعادل «الممارسة» و«الأداء» في الاستعمال.
+      en: The sense of «اللعب» widened in usage until it matched «الممارسة» and «الأداء».
+added: '2026-12-18'

@@ -1,0 +1,48 @@
+id: LEX-018
+title:
+  ar: «ليس فقط… بل أيضًا»
+  en: «ليس فقط… بل أيضًا»
+category: LEX
+severity: style
+scope: [all]
+statement:
+  ar: لا تبنِ الاستدراك على «ليس فقط… بل أيضًا». قل «يجمع السرعة والرخص» أو «سريع، وهو مع ذلك رخيص». أما في النثر فيجوز «لم يكن سريعًا فحسب، بل كان رخيصًا».
+  en: Do not build the contrast on «ليس فقط… بل أيضًا»; write «يجمع السرعة والرخص» or «سريع، وهو مع ذلك رخيص». In prose «لم يكن سريعًا فحسب، بل كان رخيصًا» is allowed.
+rationale:
+  ar: القالب ترجمة حرفية لـ «not only… but also»، وفيه «ليس» تنفي اسمًا لا خبر له.
+  en: The frame translates not only… but also, and leaves «ليس» negating a word with no predicate.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)[وف]?ليس\s+فقط(?!\w)
+  - (?<!\w)بل\s+أيضا(?!\w)
+examples:
+- bad: التطبيق ليس فقط سريعًا بل أيضًا رخيص
+  good: يجمع التطبيق السرعة والرخص
+- bad: نخدم ليس فقط التجار، بل أيضًا الأفراد
+  good: نخدم التجار والأفراد جميعًا
+exceptions:
+- «ليس فقط… بل أيضًا»؛ تُحمل «ليس» فيه على أنها حرف نفي بمعنى «لا»، فالأسلوب جائز.
+evidence:
+- kind: academy
+  text: لعدم ورود هذا الأسلوب عن العرب ولعدم وجود اسم وخبر لـ «ليس»
+  source: معجم الصواب اللغوي، مدخل «ليس - بل»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/638
+  note:
+    ar: 'ينقل المعجم الاعتراض نفسه الذي تذكره القاعدة: «ليس» بلا اسم وخبر.'
+    en: 'The dictionary reports the rule''s own objection: «ليس» without subject and predicate.'
+- kind: academy
+  text: أَخَذت خمسة كتب فحسب [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «فحسب»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/567
+  note:
+    ar: «فحسب» فصيحة، وهي التي تجيزها القاعدة في النثر.
+    en: «فحسب» is eloquent, the form the rule allows in prose.
+- kind: academy
+  text: صَحَّح مجمع اللغة المصري الاستعمال المرفوض، وخرَّجه باعتبار «ليس» في مثل هذا الأسلوب حرف نفي بمعنى «لا»
+  source: معجم الصواب اللغوي، مدخل «ليس - بل»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/638
+  note:
+    ar: الأسلوب جائز بحمل «ليس» فيه على أنها حرف نفي بمعنى «لا». القاعدة إذن تفضيل لا خطأ.
+    en: «ليس» here reads as a negative particle like «لا», so the construction stands and the rule is a preference.
+added: '2026-11-06'

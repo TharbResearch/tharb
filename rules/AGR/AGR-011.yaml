@@ -1,0 +1,48 @@
+id: AGR-011
+title:
+  ar: جنس الأسماء التي يخفى تذكيرها وتأنيثها
+  en: Gender of nouns whose gender is not obvious
+category: AGR
+severity: error
+scope: [all]
+statement:
+  ar: 'يطابق اسم الإشارة والنعت والضمير والاسم الموصول جنسَ الاسم الذي يعود إليه، ومما يكثر فيه الخطأ: «المستشفى» و«الرأس» و«البلد» و«الرفات» مذكرة، و«الأذن» و«العين» و«اليد» و«السن» و«الحرب» و«الدار» مؤنثة.'
+  en: 'Demonstratives, adjectives, pronouns and relative pronouns agree with the gender of the noun they refer to. Common slips: «المستشفى», «الرأس», «البلد», «الرفات» are masculine; «الأذن», «العين», «اليد», «السن», «الحرب», «الدار» are feminine.'
+rationale:
+  ar: هذه أسماء لا علامة فيها تدل على جنسها، أو فيها ألف تُشبه ألف التأنيث.
+  en: These nouns carry no gender marker, or end in an alif that looks like the feminine ending.
+detect:
+  kind: judgment
+examples:
+- bad: هذه المستشفى الجديدة
+  good: هذا المستشفى الجديد
+- bad: أصيب في عينه الأيمن
+  good: أصيب في عينه اليمنى
+- bad: اللحظة الذي انتظرناها
+  good: اللحظة التي انتظرناها
+- bad: نُقلت رفات الجندي إلى بلده
+  good: نُقل رفات الجندي إلى بلده
+exceptions:
+- معاملة «الأذن» معاملة المذكر ليست خطأً لأنها استعمال يقبل معجم الصواب تصحيحه.
+evidence:
+- kind: dictionary
+  text: ذكرت المراجع المختلفة أنَّ كلمة «مُسْتَشْفًى» مذكَّرة لا غير
+  source: 'معجم الصواب اللغوي، مدخل 4600: مستشفى كبيرة'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/687
+  note:
+    ar: يعد المعجم «هذا مستشفى كبير» الفصيحة.
+    en: The dictionary ranks «هذا مستشفى كبير» as the eloquent form.
+- kind: quran
+  text: حَتَّىٰ تَضَعَ ٱلْحَرْبُ أَوْزَارَهَا
+  source: سورة محمد 4
+  note:
+    ar: الفعل والضمير مؤنثان لأنهما يعودان على «الحرب».
+    en: The verb and pronoun referring to «الحرب» are feminine.
+- kind: dictionary
+  text: ويمكن تصحيح الاستعمال المرفوض، الذي عوملت فيه الكلمة معاملة المذكر
+  source: 'معجم الصواب اللغوي، مدخل 203: أذن'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/41
+  note:
+    ar: ليس هذا الاستعمال خطأ لأن المعجم ينقل أنه يقبل التصحيح.
+    en: The dictionary allows the usage to be defended, so it is not counted an error.
+added: '2026-11-06'

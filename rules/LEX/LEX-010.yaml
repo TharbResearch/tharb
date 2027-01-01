@@ -1,0 +1,45 @@
+id: LEX-010
+title:
+  ar: «كما لو» بدل «كأنّ»
+  en: «كما لو» for "as if" instead of «كأنّ»
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: شبّه الحال بحال مفروضة بـ«كأنّ» («يتصرف كأنه المالك»)، ولا تكتب «كما لو كان» و«كما لو أن» لمعنى «as if».
+  en: Liken a state to a supposed one with «كأنّ» («يتصرف كأنه المالك»); do not use «كما لو كان» or «كما لو أن» for "as if".
+rationale:
+  ar: «كما لو» نقل حرفي لـ «as if»، و«كأنّ» أداة التشبيه العربية لهذا المعنى، وهي أوجز.
+  en: «كما لو» is a word-for-word rendering of as if; «كأنّ» is the Arabic particle for this sense, and shorter.
+detect:
+  kind: judgment
+  note: «كما لو» is a lexical cue, but it is also correct when it compares a ruling with a supposed case (as it would be if), so a judge decides.
+examples:
+- bad: يتصرف كما لو كان المالك
+  good: يتصرف كأنه المالك
+- bad: بدا الأمر كما لو أن شيئًا لم يحدث
+  good: بدا الأمر كأن شيئًا لم يحدث
+exceptions:
+- «كما لو» في المقايسة بين حالين، أي كما يكون الحكم لو كان كذا («يضمن الثمن كما لو باعه بنفسه»).
+related: [SYN-007]
+evidence:
+- kind: quran
+  text: وَلَّىٰ مُسْتَكْبِرًا كَأَن لَّمْ يَسْمَعْهَا
+  source: سورة لقمان 7
+  note:
+    ar: شبّه الشاهد حاله بحال مفروضة بـ«كأن» التي تؤدي معنى «as if».
+    en: His state is likened to a supposed one with «كأن», the meaning of «as if».
+- kind: quran
+  text: وَيَوْمَ يَحْشُرُهُمْ كَأَن لَّمْ يَلْبَثُوٓا۟ إِلَّا سَاعَةً مِّنَ ٱلنَّهَارِ
+  source: سورة يونس 45
+  note:
+    ar: شاهد آخر على «كأن» للحال المفروضة دون «كما لو».
+    en: Another instance of «كأن» for a supposed state, without «كما لو».
+- kind: academy
+  text: بَدَا الحقُّ كأنه عَلَمٌ [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «بدا الحق وكأنه»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/187
+  note:
+    ar: يجعل المعجم «بدا... كأنه» هو الفصيح، وهو بناء مثال القاعدة.
+    en: The dictionary gives «بدا... كأنه» as eloquent, the same frame as the rule's example.
+added: '2026-11-06'

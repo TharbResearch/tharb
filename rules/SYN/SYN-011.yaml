@@ -1,0 +1,55 @@
+id: SYN-011
+title:
+  ar: «الأكثر» مع المصدر بدل اسم التفضيل
+  en: «الأكثر» plus a noun instead of the أفعل form
+category: SYN
+severity: style
+scope: [all]
+statement:
+  ar: إذا صيغ اسم التفضيل على «أفعل» من الفعل مباشرة («الأسرع») فاستعمله بدل «الأكثر» أو «الأقل» مع المصدر. وإذا كان المنعوت مؤنثًا أو مجموعًا فأضف اسم التفضيل إليه («أسهل طريقة») حتى يطابقه.
+  en: Where the أفعل form exists (الأسرع), use it rather than «الأكثر» or «الأقل» plus a verbal noun. When the noun described is feminine or plural, annex the superlative to it («أسهل طريقة») so that it agrees.
+rationale:
+  ar: «الأكثر سرعة» نقل لـ «more + adjective»، والعربية تصوغ التفضيل في الكلمة نفسها. وحيث لا يُصاغ «أفعل» من الفعل مباشرة وجب «أكثر» أو «أشد» مع المصدر.
+  en: «الأكثر سرعة» copies English more + adjective; Arabic builds the comparative into the word. Where أفعل cannot be formed (derived verbs, colours, passives), «أكثر» or «أشد» with the verbal noun is required, so «الأكثر استخدامًا» is correct grammar.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)(?:ال)?(?:أكثر|أقل)\s+(?:سرعة|كفاءة|سهولة|قوة|دقة|بساطة|جمال|حداثة|أهمية)
+  note: A closed list of nouns whose أفعل form is common; «الأكثر أمانًا» and «الأكثر استخدامًا» are not flagged.
+examples:
+- bad: الخيار الأكثر سرعة
+  good: الخيار الأسرع
+- bad: الطريقة الأكثر سهولة
+  good: أسهل طريقة
+  note: «الطريقة الأسهل» تخالف المطابقة (AGR-001)، فأضِف اسم التفضيل إلى المؤنث.
+- bad: الأداة الأكثر دقة
+  good: أدق أداة
+- bad: الخيار الأكثر كفاءة والأقل استهلاكًا
+  good: الخيار الأكفأ والأقل استهلاكًا
+  note: «الأقل استهلاكًا» صحيحة لأن الاستهلاك لا يُصاغ منه «أفعل» مباشر.
+exceptions:
+- المصادر التي لا يُصاغ منها «أفعل» مباشرة، والتي يتغير معناها بالصياغة («الأكثر استخدامًا، الأكثر أمانًا»).
+- «أكثر + المصدر» فصيح عند معجم الصواب («الأب أكثر كرمًا من ابنه»).
+related: [AGR-001]
+evidence:
+- kind: quran
+  text: إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ
+  source: سورة الحجرات 13
+  note:
+    ar: التنزيل يصوغ اسم التفضيل من الفعل مباشرة.
+    en: The Quran forms the comparative directly from the root.
+- kind: academy
+  text: أُفَضِّل أكثر التعابير استعمالًا [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «الأكثر»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/144
+  note:
+    ar: إضافة اسم التفضيل إلى المنعوت هي الأفصح كما توصي القاعدة.
+    en: Annexing the superlative to the noun is ranked most eloquent, as the rule advises.
+- kind: academy
+  text: الأب أكثر كرمًا من ابنه [فصيحة]-الأب أكرم من ابنه [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «التفضيل بالواسطة مع استيفاء الشروط»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/871
+  note:
+    ar: ومعجم الصواب يعد «أكثر كرمًا» فصيحة كما يعد «أكرم». فالقاعدة تفضيل لا خطأ.
+    en: The dictionary rates «أكثر كرمًا» as eloquent alongside «أكرم», so the rule is a preference.
+added: '2026-11-06'

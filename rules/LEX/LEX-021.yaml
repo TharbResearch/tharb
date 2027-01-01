@@ -1,0 +1,38 @@
+id: LEX-021
+title:
+  ar: «ككل» للإحاطة
+  en: «ككل» for as a whole
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: 'إذا أردت معنى الكل فاكتب «كلّه» أو «برمّته» أو «جميعًا»: «المنطقة كلها»، لا «المنطقة ككل».'
+  en: Express wholeness with «كلّه», «برمّته» or «جميعًا»; write «المنطقة كلها», not «المنطقة ككل».
+rationale:
+  ar: «ككل» ترجمة لـ «as a whole» بكاف التشبيه، والعربية تؤكد الإحاطة بلفظ «كل» مضافًا إلى ضمير المؤكَّد.
+  en: «ككل» renders as a whole with the simile kaf; Arabic stresses wholeness with «كل» plus a pronoun.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)ككل(?=\s*(?:$|[.،؛:!؟)]))
+  note: Only «ككل» closing a phrase is flagged; «ككل شعب» is a true simile.
+examples:
+- bad: تأثرت المنطقة ككل.
+  good: تأثرت المنطقة كلها.
+- bad: نراجع الخطة ككل، ثم التفاصيل
+  good: نراجع الخطة برمّتها، ثم التفاصيل
+related: [SYN-007]
+evidence:
+- kind: quran
+  text: فَسَجَدَ ٱلْمَلَٰٓئِكَةُ كُلُّهُمْ أَجْمَعُونَ
+  source: سورة الحجر 30
+  note:
+    ar: الإحاطة في الشاهد بـ«كل» مضافًا إلى ضمير المؤكَّد.
+    en: Totality is stressed with «كل» plus a pronoun for the noun.
+- kind: quran
+  text: وَإِلَيْهِ يُرْجَعُ ٱلْأَمْرُ كُلُّهُۥ
+  source: سورة هود 123
+  note:
+    ar: «الأمر كله» على الوجه الذي توصي به القاعدة، لا «الأمر ككل».
+    en: «الأمر كله» is the form the rule recommends, not «الأمر ككل».
+added: '2026-11-06'

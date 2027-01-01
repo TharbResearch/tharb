@@ -1,0 +1,46 @@
+id: SEM-008
+title:
+  ar: «اعتذر عن الحضور»
+  en: «اعتذر عن الحضور» for declined to attend
+category: SEM
+severity: style
+scope: [all]
+statement:
+  ar: اعتذر عن الغياب لا عن الحضور. اكتب «اعتذر عن عدم الحضور» أو «اعتذر فلم يحضر».
+  en: One apologises for absence, not for attending; write «اعتذر عن عدم الحضور» or «اعتذر فلم يحضر».
+rationale:
+  ar: الاعتذار عن تقصير. فإذا قلت «اعتذر عن الحضور» جعلت الحضور هو التقصير، خلافًا لما تريد.
+  en: An apology is for a fault, so «اعتذر عن الحضور» makes attending the fault, the opposite of what is meant.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?(?:اعتذر|اعتذرت|اعتذروا|يعتذر|تعتذر|يعتذرون|نعتذر|أعتذر)\s+(?:\S+\s+)?عن\s+(?:ال)?حضور
+examples:
+- bad: اعتذر الوزير عن حضور الحفل
+  good: اعتذر الوزير عن عدم حضور الحفل
+- bad: نعتذر عن الحضور لظرف طارئ
+  good: نعتذر عن عدم الحضور لظرف طارئ
+exceptions:
+- «اعتذر عن الحضور»؛ عدّها معجم الصواب مقبولة.
+evidence:
+- kind: academy
+  text: لأنّ عدم الحضور أو الغياب هو المعتذر عنه، لا الحضور.
+  source: معجم الصواب اللغوي، مدخل «اعتذر عن الحضور»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/134
+  note:
+    ar: 'المعجم يذكر السبب نفسه الذي تذكره القاعدة: الاعتذار عن الغياب لا عن الحضور.'
+    en: 'The dictionary gives the rule''s own reason: one apologizes for absence, not for attending.'
+- kind: quran
+  text: يَعْتَذِرُونَ إِلَيْكُمْ إِذَا رَجَعْتُمْ إِلَيْهِمْ
+  source: سورة التوبة 94
+  note:
+    ar: الاعتذار في الآية عن القعود لا عن الخروج، لأن المعتذرين هم المتخلفون.
+    en: Those apologizing in the verse stayed behind, so the apology is for absence.
+- kind: academy
+  text: اعْتَذَرَ فلان عن الحضور [مقبولة]
+  source: معجم الصواب اللغوي، مدخل «اعتذر عن الحضور»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/134
+  note:
+    ar: ومعجم الصواب يعد «اعتذر عن الحضور» مقبولة. فالقاعدة تفضيل لا خطأ.
+    en: The dictionary rates «اعتذر عن الحضور» as acceptable, so the rule is a preference.
+added: '2026-11-06'

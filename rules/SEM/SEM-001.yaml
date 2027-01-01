@@ -1,0 +1,42 @@
+id: SEM-001
+title:
+  ar: «لا يجب» للنهي
+  en: «لا يجب» for a prohibition
+category: SEM
+severity: error
+scope: [all]
+statement:
+  ar: لا تعبّر عن النهي بـ«لا يجب». اكتب النهي الجازم («لا تُغلق») أو «يجب ألا» أو لفظ الحظر («يُحظر»).
+  en: Do not express a prohibition with «لا يجب»; use the jussive negative imperative («لا تُغلق»), «يجب ألا», or «يُحظر».
+rationale:
+  ar: '«لا يجب» نفيٌ للزوم لا يؤدي معنى التحذير: لا يثبت نهيًا ولا يمنع الفعل.'
+  en: «لا يجب» denies an obligation; it neither states nor implies a prohibition, so it fails as a warning.
+detect:
+  kind: pattern
+  patterns:
+  - لا\s+يجب\s+(?:(?:عليك|عليكم|عليكما)\s+)?(?:إغلاق|مشاركة|حذف|تعديل|نشر|إرسال|استخدام|تشغيل|فتح|إيقاف|تحديث|تغيير|نسخ|إدخال|كتابة|الضغط|النقر)(?!\w)
+  note: Flags «لا يجب» only before the verbal noun of a user action, where a warning is meant. «لا يجب» as "is not obligatory", the usual sense in legal and scholarly prose, is correct and not flagged; the judge decides the rest.
+examples:
+- bad: لا يجب عليك إغلاق النافذة
+  good: لا تُغلق النافذة
+- bad: لا يجب إغلاق المتصفح أثناء التحديث
+  good: يُحظر إغلاق المتصفح أثناء التحديث
+- bad: لا يجب مشاركة كلمة المرور
+  good: يجب ألا تشارك كلمة المرور
+exceptions:
+- «لا يجب» بمعنى نفي اللزوم إذا أردته («لا يجب الدفع مقدمًا، أي يجوز التأجيل»).
+evidence:
+- kind: academy
+  text: لأنَّ تسليط النفي على الوجوب يستلزم الجواز
+  source: معجم الصواب اللغوي، مدخل «لا يجب»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/626
+  note:
+    ar: ينص المعجم على أن «لا يجب» تنفي اللزوم فتفيد الجواز لا النهي.
+    en: The dictionary states that «لا يجب» negates obligation and so implies permission, not prohibition.
+- kind: quran
+  text: وَلَا تَقْرَبُوا۟ ٱلزِّنَىٰٓ
+  source: سورة الإسراء 32
+  note:
+    ar: النهي في القرآن بـ«لا» الناهية الجازمة التي توصي بها القاعدة.
+    en: The Quran forbids with the prohibitive «لا», the form the rule recommends.
+added: '2026-11-06'

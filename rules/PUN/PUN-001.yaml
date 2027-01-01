@@ -1,0 +1,35 @@
+id: PUN-001
+title:
+  ar: علامات الترقيم العربية
+  en: Arabic punctuation glyphs
+category: PUN
+severity: error
+scope: [all]
+statement:
+  ar: استعمل في النص العربي الفاصلة «،» والفاصلة المنقوطة «؛» وعلامة الاستفهام «؟»، لا نظائرها اللاتينية.
+  en: Arabic text uses the Arabic comma «،», semicolon «؛» and question mark «؟», not their Latin forms.
+rationale:
+  ar: الفاصلة اللاتينية وعلامة الاستفهام اللاتينية تنقلبان في السياق العربي وتُظهران النص مترجمًا.
+  en: Latin comma and question mark look wrong in Arabic text and mark it as unlocalised.
+detect:
+  kind: pattern
+  patterns:
+  - '[ء-ي][,;?]'
+examples:
+- bad: حفظ, تعديل, حذف
+  good: حفظ، تعديل، حذف
+- bad: هل أنت متأكد?
+  good: هل أنت متأكد؟
+- bad: انتهت مدة الاشتراك; جدّدها
+  good: انتهت مدة الاشتراك؛ جدّدها
+exceptions:
+- فاصل الآلاف في الأرقام (1,000) والشيفرة البرمجية.
+evidence:
+- kind: academy
+  text: 'بعد تعديل وضعها، بحيث يمكن كتابتها بالقلم العربيّ: مراعاةً لحركة اليد في الكتابة من اليمين إلىٰ اليسار'
+  source: أحمد زكي باشا، «الترقيم في اللغة العربية» (1913)، الخلاصة التاريخية
+  url: https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85_%D9%81%D9%8A_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+  note:
+    ar: عدّل واضع الترقيم العربي العلامات الأوروبية لتناسب اتجاه الكتابة العربية، ومن ذلك الفاصلة وعلامة الاستفهام المقلوبتان.
+    en: Zaki Pasha adapted the European marks to the right-to-left hand, which gave the turned Arabic comma and question mark.
+added: '2026-11-06'

@@ -1,0 +1,42 @@
+id: STY-008
+title:
+  ar: الكشف بعد النقطتين
+  en: Colon reveals
+category: STY
+severity: style
+scope: [editorial, marketing, spoken]
+statement:
+  ar: 'لا تمهّد للفكرة بجملة تنتهي بنقطتين ثم تلقي الفكرة بعدها قصيرةً كأنها كشف («والنتيجة: كذا»، «وصار الدرس واضحًا: كذا»). قل الفكرة في جملتها.'
+  en: 'Do not set up a point with a clause ending in a colon and then drop the point after it, short, as a reveal («والنتيجة: كذا», «وصار الدرس واضحًا: كذا»); say the point in its own sentence.'
+rationale:
+  ar: النقطتان هنا لا تفصّلان مجملًا ولا تنقلان قولًا، وإنما تؤخّران الخبر ليبدو مفاجأة.
+  en: Here the colon neither details what came before nor introduces a quotation; it only delays the news so that it reads as a surprise.
+detect:
+  kind: judgment
+examples:
+- bad: 'وبعد شهر من التجربة صار الدرس واضحًا: البيانات أولًا.'
+  good: علّمنا شهر التجربة أن نرتّب البيانات قبل أي شيء آخر.
+- bad: 'والنتيجة: مبيعات أعلى بالجهد نفسه.'
+  good: ارتفعت المبيعات دون أن يزيد الجهد.
+- bad: 'سألني من أين يبدأ، فكان جوابي: من الجرد.'
+  good: سألني من أين يبدأ، فأشرت عليه أن يبدأ بالجرد.
+exceptions:
+- النقطتان قبل قائمة، أو تعريف، أو تفصيل لمجمل، أو قول منقول، أو مثال.
+- 'النقطتان في عناوين الواجهات والحقول («الحالة: مكتمل»).'
+related: [STY-003]
+evidence:
+- kind: academy
+  text: توضع هذه العلامة قبل الكلام المقول، أو المنقول ، أو المُقَسَّم ، أو المُجْمَل بعد تفصيل ، أو المُفَصّل بعد إجمال
+  source: أحمد زكي باشا، «الترقيم في اللغة العربية» (1913)، باب النقطتين
+  url: https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85_%D9%81%D9%8A_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+  note:
+    ar: يحصر واضع الترقيم العربي النقطتين في القول والتقسيم والتفصيل، وهي مستثنيات القاعدة، وليس منها الكشف.
+    en: The founder of Arabic punctuation limits the colon to quotation, division and detailing, which are the rule's exceptions; a reveal is not among them.
+- kind: grammar
+  text: النقطتان تستعملان في سياق التوضيح والتبيين
+  source: عبد العليم إبراهيم، «الإملاء والترقيم في الكتابة العربية»
+  url: https://usul.ai/t/alimlaa-waltrqym-fy-alktabh-alarbyh/96
+  note:
+    ar: وظيفة النقطتين التوضيح، لا تأخير الخبر ليبدو مفاجأة.
+    en: The colon serves to clarify, not to delay the news so it reads as a surprise.
+added: '2026-11-16'

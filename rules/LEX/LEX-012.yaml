@@ -1,0 +1,41 @@
+id: LEX-012
+title:
+  ar: «العديد من» للكثرة
+  en: «العديد من» for many
+category: LEX
+severity: style
+scope: [all]
+statement:
+  ar: عبِّر عن الكثرة بـ«كثير من» أو «عدد من» أو بالجمع منعوتًا («تجار كثيرون»)، لا بـ«العديد من».
+  en: Express many with «كثير من», «عدد من», or a plural with an adjective («تجار كثيرون»), not «العديد من».
+rationale:
+  ar: «العديد من» شائعة في الكتابة الحديثة بمعنى «كثير من» وليست خطأ؛ والترجيح هنا أسلوبي لأن «كثير من» أخفّ وأكثر أصالة. كذلك يأتي «العديد» في القديم بمعنى الكثرة («بأكثر في العديد من التراب»).
+  en: '«العديد من» is common modern Arabic for «كثير من» and not an error; the preference is stylistic: «كثير من» is lighter and more classical, and old «العديد» also means multitude («بأكثر في العديد من التراب»).'
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وفلب]?(?:ال)?عديد\s+من(?!\w)
+examples:
+- bad: اشترك العديد من التجار في التجربة
+  good: اشترك في التجربة تجار كثيرون
+- bad: تواجه الشركة العديد من العقبات
+  good: تواجه الشركة عقبات كثيرة
+- bad: حضر العديد من الطلاب
+  good: حضر عدد من الطلاب
+exceptions:
+- «عديد» بمعنى العدد («عديد الجيش»).
+evidence:
+- kind: dictionary
+  text: والاسم العدد والعديد
+  source: لسان العرب، مادة عدد
+  url: https://www.maajim.com/dictionary/%D8%B9%D8%AF%D9%8A%D8%AF
+  note:
+    ar: العديد في أصله اسم للعدد.
+    en: عديد is originally a noun meaning number.
+- kind: quran
+  text: وَإِنَّ كَثِيرًا مِّنَ ٱلنَّاسِ لَفَٰسِقُونَ
+  source: سورة المائدة 49
+  note:
+    ar: الكثرة في الشاهد بـ«كثير من» على ما توصي به القاعدة.
+    en: Plurality is expressed with «كثير من», the form the rule recommends.
+added: '2026-11-06'

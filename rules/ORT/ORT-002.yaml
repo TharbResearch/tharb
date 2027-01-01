@@ -1,0 +1,38 @@
+id: ORT-002
+title:
+  ar: ألف لا تُكتب في كلمات معروفة
+  en: An alif that is not written in common words
+category: ORT
+severity: error
+scope: [all]
+statement:
+  ar: اكتب «لكن» و«ذلك» و«هذا» و«هذه» و«هؤلاء» و«أولئك» بلا ألف المد التي تُنطق فيها.
+  en: «لكن», «ذلك», «هذا», «هذه», «هؤلاء», «أولئك» are written without the long alif that is pronounced in them.
+rationale:
+  ar: رسم هذه الكلمات ثابت في المصحف وكتب العربية، والألف فيها تُنطق ولا تُكتب.
+  en: Their spelling is fixed in the Mushaf and in all Arabic writing; the alif is spoken, not written.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)[وفل]?(?:لاكن|لاكنه|لاكنها|ذالك|ذالكم|هاذا|هاذه|هاؤلاء|هاذان|هاذين|أولائك|اولائك)(?!\w)
+examples:
+- bad: هاذا الخيار غير متاح لاكن يمكنك التواصل معنا
+  good: هذا الخيار غير متاح لكن يمكنك التواصل معنا
+- bad: بعد ذالك ستصلك رسالة
+  good: بعد ذلك ستصلك رسالة
+evidence:
+- kind: grammar
+  text: عدَّة كلماتٍ جرى استعمالُها بحذْفِ الألِفِ منها، فقاعدةُ الكتابةِ لها باقيةٌ بحذْفِ الألِف
+  source: المنهاج المختصر في علمي النحو والصرف، عبد الله الجديع، قواعد في الإملاء
+  url: https://usul.ai/ms/t/the-concise-methodology-in-the-sciences-of-grammar-and-morphology/180
+  note:
+    ar: يعد الكتاب «لكن» و«هذا» و«هذه» و«هؤلاء» و«ذلك» مما تُحذف ألفه كتابةً.
+    en: The book lists «لكن», «هذا», «هذه», «هؤلاء» and «ذلك» among words written without their alif.
+- kind: prose
+  text: هاذا الصحيح أن تُكتب (هذا)، وتحذف الألف من هاء التنبيه الداخلة على اسم الإشارة مثل هذا، هذه، هؤلاء.
+  source: موقع موضوع، مقالة «الأخطاء الشائعة في اللغة العربية»
+  url: https://mawdoo3.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1_%D8%A7%D9%84%D8%B4%D8%A7%D8%A6%D8%B9%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+  note:
+    ar: تعد المقالة «هاذا» و«لاكن» خطأين إملائيين.
+    en: The article lists «هاذا» and «لاكن» as spelling errors.
+added: '2026-11-06'

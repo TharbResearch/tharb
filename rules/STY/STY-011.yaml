@@ -1,0 +1,42 @@
+id: STY-011
+title:
+  ar: سطر لكل جملة
+  en: One sentence per line
+category: STY
+severity: style
+scope: [editorial, marketing]
+statement:
+  ar: لا تكتب النثر سطرًا لكل جملة ليبدو أخف أو أشد وقعًا. اجمع الجمل المتصلة في فقرة، وابدأ سطرًا جديدًا حين يبدأ معنى جديد.
+  en: Do not break prose into one line per sentence to make it look lighter or punchier; keep connected sentences in one paragraph and start a new line when a new idea starts.
+rationale:
+  ar: يبدو النص متصلًا وهو جمل متجاورة لا يجمعها رابط، لأن تقطيع الأسطر يقوم مقام الربط بينها.
+  en: The line breaks stand in for the links between sentences, so the text looks connected while it is a row of sentences with nothing joining them.
+detect:
+  kind: judgment
+examples:
+- bad: 'بدأنا صغارًا.
+
+    ثلاثة في غرفة واحدة.
+
+    واليوم نخدم ألف متجر.'
+  good: نخدم اليوم ألف متجر بعد أن بدأنا ثلاثةً في غرفة واحدة.
+- bad: 'لم يكن الطريق سهلًا.
+
+    خسرنا عميلين.
+
+    ثم تعلمنا.
+
+    وكبرنا.'
+  good: خسرنا في السنة الأولى عميلين، ثم كبرنا بما تعلمناه من خسارتهما.
+exceptions:
+- الشعر، والنص المكتوب للإلقاء، والقوائم، ونصوص الواجهات القصيرة.
+related: [STY-004, STY-010]
+evidence:
+- kind: academy
+  text: ثم يستمرُّ في الكتابة بعدها مباشرة بدون الرجوع إلى أوّل السطر
+  source: أحمد زكي باشا، «الترقيم في اللغة العربية» (1913)، باب الوقف التام
+  url: https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85_%D9%81%D9%8A_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+  note:
+    ar: بعد نقطة الجملة التامة يتصل الكلام في السطر نفسه حتى يبدأ قسم جديد.
+    en: After a sentence ends, writing continues on the same line; a new line is kept for a new section.
+added: '2026-11-16'

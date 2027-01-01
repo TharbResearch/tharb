@@ -1,0 +1,25 @@
+id: LEX-030
+title:
+  ar: «بكل معنى الكلمة»
+  en: «بكل معنى الكلمة»
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: أكّد الوصف بـ«حقًّا» أو «حقَّ» («كان قائدًا حقَّ القائد»)، لا بـ«بكل معنى الكلمة».
+  en: Stress a description with «حقًّا» or «حقَّ» («كان قائدًا حقَّ القائد»), not «بكل معنى الكلمة».
+rationale:
+  ar: العبارة نقل لـ «in every sense of the word».
+  en: The phrase copies «in every sense of the word».
+detect:
+  kind: pattern
+  patterns:
+  - (?:بكل|بكامل)\s+(?:معنى|معاني)\s+الكلمة
+  - بكل\s+ما\s+تحمله\s+الكلمة
+  note: Flags «بكل معنى الكلمة» and «بكل ما تحمله الكلمة».
+examples:
+- bad: كان قائدًا بكل معنى الكلمة
+  good: كان قائدًا حقًّا
+- bad: تجربة ممتعة بكل ما تحمله الكلمة من معنى
+  good: تجربة ممتعة حقًّا
+added: '2026-11-19'

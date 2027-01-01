@@ -1,0 +1,43 @@
+id: AGR-019
+title:
+  ar: فعل الأمر من الأجوف
+  en: The imperative of hollow verbs
+category: AGR
+severity: error
+scope: [all]
+statement:
+  ar: 'احذف حرف العلة الأوسط من فعل الأمر الأجوف إذا سكن آخره: «زُرْ»، «قُلْ»، «بِعْ»، لا «زور» و«قول» و«بيع».'
+  en: 'The middle weak letter drops in the imperative of a hollow verb: «زُرْ», «قُلْ», «بِعْ», not «زور», «قول», «بيع».'
+rationale:
+  ar: 'التقاء الساكنين يحذف حرف العلة، كما في ﴿قُمْ فَأَنذِرْ﴾ [المدثر: 2].'
+  en: Two quiescent letters meet, so the weak letter drops, as in ﴿قُمْ فَأَنذِرْ﴾ [Qur'an 74:2].
+detect:
+  kind: judgment
+examples:
+- bad: زور موقعنا واطلب عرضك
+  good: زُر موقعنا واطلب عرضك
+- bad: قول لصديقك عن التطبيق
+  good: قُل لصديقك عن التطبيق
+exceptions:
+- الأمر المسند إلى ضمير ساكن يبقى فيه حرف العلة («زوروا»، «قولي»).
+evidence:
+- kind: grammar
+  text: إذًا زالت علة حذف الواو التي هي عين الكلمة لأن قُلْ حذفنا الواو لأي سبب للتخلص من التقاء الساكنين
+  source: الشرح المختصر على نظم المقصود (الحازمي)
+  url: https://shamela.ws/book/36120/176
+  note:
+    ar: يحذف فعل الأمر من الأجوف عينه لالتقاء الساكنين. فالأمر من «قال» هو «قُلْ».
+    en: 'The imperative of a hollow verb drops its middle weak letter to keep two vowelless letters from meeting: «قُلْ».'
+- kind: quran
+  text: قُمْ فَأَنذِرْ
+  source: سورة المدثر 2
+  note:
+    ar: جاء الأمر الأجوف «قُمْ» مجردًا من حرف العلة الأوسط.
+    en: The hollow imperative «قُمْ» appears without its middle weak letter.
+- kind: quran
+  text: قُلْ هُوَ ٱللَّهُ أَحَدٌ
+  source: سورة الإخلاص 1
+  note:
+    ar: الأمر من «قال» جاء «قُلْ» بلا واو في وسطه.
+    en: The imperative of «قال» appears as «قُلْ» with the middle «و» dropped.
+added: '2026-11-19'

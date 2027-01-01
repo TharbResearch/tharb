@@ -1,0 +1,54 @@
+id: STY-022
+title:
+  ar: جملة الحال بدل «أثناء» مع فعل الشخص
+  en: A circumstantial clause for «أثناء» with a person's action
+category: STY
+severity: style
+scope: [all]
+statement:
+  ar: قل «اتصل بي وهو يقود السيارة»، واترك «أثناء قيادته».
+  en: Write «اتصل بي وهو يقود السيارة» rather than «أثناء قيادته».
+rationale:
+  ar: «أثناء» مع مصدر فعل الشخص نقل لـ «while driving»، وجملة الحال عربية أصيلة.
+  en: «أثناء» with the verbal noun of a person's action copies «while driving»; the circumstantial clause is native Arabic.
+detect:
+  kind: judgment
+examples:
+- bad: اتصل بي أثناء قيادته السيارة
+  good: اتصل بي وهو يقود السيارة
+- bad: سقط الهاتف منها أثناء ركضها
+  good: سقط الهاتف منها وهي تركض
+exceptions:
+- «أثناء» مع الحدث لا مع فعل الشخص («أثناء التحديث»).
+- «أثناء» مع مصدر الكلام («في أثناء حديثه»، «أثناء كلامه»).
+acceptable_arabic:
+  ar: «أثناء» مع مصدر الكلام («في أثناء كلامه»، «في أثناء حديثه») عربي أصيل.
+  en: «أثناء» with a noun of speech («في أثناء كلامه», «في أثناء حديثه») is classical.
+  evidence:
+  - kind: prose
+    text: كلا والله، وبلى والله في أثناء كلامه
+    source: زاد المعاد (ابن القيم)
+    note:
+      ar: «في أثناء كلامه» ظرفٌ زمني مع مصدر الكلام، واليمين تجري على اللسان من غير قصد في خلال الكلام.
+      en: «في أثناء كلامه» is a time adverb built on the verbal noun of speech, the oath being sworn mid-speech without intent.
+  - kind: prose
+    text: قلت في أثناء حديثه عن عمر في التمتع بالحج إلى العمرة
+    source: تهذيب التهذيب (ابن حجر)
+    note:
+      ar: «في أثناء حديثه» ظرف لزمن القول، و«حديث» مصدر الكلام.
+      en: «في أثناء حديثه» gives the time of the saying; «حديث» is the verbal noun of speech.
+evidence:
+- kind: quran
+  text: فَقَالَ لِصَٰحِبِهِۦ وَهُوَ يُحَاوِرُهُۥٓ أَنَا۠ أَكْثَرُ مِنكَ مَالًا
+  source: سورة الكهف 34
+  note:
+    ar: يجري في القرآن «وهو يحاوره» جملة حال على فعل إنسان.
+    en: The Qur'an carries «وهو يحاوره», a circumstantial clause on a person's action.
+- kind: academy
+  text: وهي في محل نصب حال من الفاعل قبلها، وجملة الحال لابد أن تكون مرتبطة مع صاحب الحال بضمير
+  source: 'معجم الصواب اللغوي، مدخل 1159: بَدَا الحقُّ وكأنه'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/187
+  note:
+    ar: يفصل المعجم في جملة الحال ويجعلها في محل نصب حال.
+    en: The dictionary explains the circumstantial clause and places it as حال.
+added: '2026-11-19'

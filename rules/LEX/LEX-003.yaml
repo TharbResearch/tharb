@@ -1,0 +1,31 @@
+id: LEX-003
+title:
+  ar: الافتتاحيات الفارغة
+  en: Empty openers
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: لا تفتتح الجملة بعبارات لا تحمل معنى («من الجدير بالذكر أن»، «تجدر الإشارة إلى أن»، «يرجى العلم بأن»). ادخل في المعنى مباشرة، أو استعمل «والحق أن» أو «والأصل أن» عند الحاجة إلى رابط.
+  en: Do not open with phrases that carry no meaning («من الجدير بالذكر أن», «تجدر الإشارة إلى أن», «يرجى العلم بأن»); state the point directly, or use «والحق أن» or «والأصل أن» when a link is needed.
+rationale:
+  ar: هذه العبارات حشو انتقالي في الكتابة الصحفية المترجمة، وحذفها لا يُنقص المعنى.
+  en: These are transitional padding from translated journalism; removing them loses nothing.
+detect:
+  kind: lexical
+  patterns:
+  - من\s+الجدير\s+بالذكر
+  - تجدر\s+الإشارة
+  - في\s+الحقيقة\s+والواقع
+  - يرجى\s+العلم
+examples:
+- bad: من الجدير بالذكر أن التقنية تتطور بسرعة
+  good: التقنية تتطور سريعًا
+- bad: تجدر الإشارة إلى أن الخدمة متوقفة
+  good: الخدمة متوقفة
+- bad: يرجى العلم بأن البناء قد تعذّر
+  good: تعذّر البناء
+exceptions:
+- «لا شكّ أن» توكيدًا لحكم يحتاج إلى توكيد («لا شكّ أن الصبر أنفع من الجزع»)، لأنها عربية أصيلة.
+related: [STY-001]
+added: '2026-11-06'

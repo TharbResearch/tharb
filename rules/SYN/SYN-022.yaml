@@ -1,0 +1,29 @@
+id: SYN-022
+title:
+  ar: «أو» للتفسير
+  en: Explanatory «أو» (that is)
+category: SYN
+severity: calque
+scope: [all]
+statement:
+  ar: فسّر الاسم بـ«أي» أو بالبدل، لا بـ«أو»؛ فهي للتخيير والتقسيم والشك.
+  en: Explain a term with «أي» or an appositive, not with «أو», which offers a choice, divides or doubts.
+rationale:
+  ar: «أو» للتفسير نقل لـ «or» في «X, or Y» يُفهِم القارئ العربي أنهما شيئان.
+  en: Explanatory «أو» copies English or as in X, or Y; an Arabic reader takes them as two things.
+detect:
+  kind: judgment
+examples:
+- bad: الاستضافة السحابية أو الخوادم البعيدة تقلل التكلفة
+  good: الاستضافة السحابية، أي الخوادم البعيدة، تقلل التكلفة
+- bad: نحسب العائد على الاستثمار أو الربح منسوبًا إلى رأس المال
+  good: نحسب العائد على الاستثمار، أي الربح منسوبًا إلى رأس المال
+evidence:
+- kind: dictionary
+  text: 'حرف تفسير: عندي عسجد أي ذهب'
+  source: المعجم الوسيط، مادة أي
+  url: https://www.maajim.com/dictionary/%D8%A3%D9%8A
+  note:
+    ar: «أي» هي حرف التفسير في المعجم، لا «أو».
+    en: The dictionary names «أي», not «أو», as the particle of explanation.
+added: '2026-11-06'

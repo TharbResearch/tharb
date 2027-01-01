@@ -1,0 +1,24 @@
+id: STY-010
+title:
+  ar: قالب الحكاية الجاهز في المنشورات
+  en: The stock post story
+category: STY
+severity: style
+scope: [editorial, marketing]
+statement:
+  ar: 'لا تبنِ المنشور على القالب الجاهز للحكاية: لقاء مع شخص، ثم جواب يخالف المتوقع، ثم دهشة المحاور، ثم تشخيص، ثم تصوّر لما يمكن أن يكون، ثم درس تختم به، مع انفعال تذكره في أوله ويعود في آخره. احكِ الحكاية بتفاصيلها التي لا يعرفها غير صاحبها، واترك الدرس للقارئ أو قله مرة واحدة.'
+  en: Do not build a post on the stock story template; a meeting with someone, then a counterintuitive answer, then the other person's surprise, then a diagnosis, then a vision of what could be, then a closing lesson, with an emotion named at the start that returns at the end. Tell the story through the details only its teller knows, and leave the lesson to the reader or state it once.
+rationale:
+  ar: لا يدل القالب على تجربة بعينها لأنه يصلح لكل موضوع. أما القارئ الذي رآه مرارًا فيعرف خاتمته من أول سطر.
+  en: The template fits any subject, so it shows no particular experience, and a reader who has seen it often knows the ending from the first line.
+detect:
+  kind: judgment
+examples:
+- bad: قابلت مدير مستودع الأسبوع الماضي، وكان متحمسًا لشراء نظام جديد. طلبت منه أن ينتظر، فتفاجأ. ثم تبيّن أن الجرد يُكتب بثلاث طرق. تخيلنا لو توحّد كل شيء، فزاد حماسه، وصارت الخطوة الأولى واضحة.
+  good: كان مدير المستودع يريد نظامًا جديدًا، فلما فتحنا دفاتر الجرد وجدنا كل وردية تعدّ الصناديق بطريقتها، فاتفقنا على أن نوحّد العدّ أولًا ثم نختار النظام.
+- bad: حضرت أمس عشاءً مع صاحب مطعم، وكان قلقًا من تراجع الزبائن. نصحته ألا يخفض الأسعار، فاستغرب. ثم ظهر أن الطلبات تضيع بين الهاتف والتطبيق. تصوّرنا لو اجتمعت في شاشة واحدة، فعاد إليه الأمل، وعرفنا من أين نبدأ.
+  good: كان صاحب المطعم يفكر في خفض الأسعار، فلما راجعنا طلبات الأسبوع وجدنا ربعها ضاع بين الهاتف والتطبيق، فجمعناها في شاشة واحدة قبل أن نمسّ الأسعار.
+exceptions:
+- الحكاية الحقيقية التي تسوق وقائع محددة وإن جاء ترتيبها قريبًا من القالب.
+related: [STY-005, STY-007, STY-008]
+added: '2026-11-16'

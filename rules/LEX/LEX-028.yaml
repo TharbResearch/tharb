@@ -1,0 +1,48 @@
+id: LEX-028
+title:
+  ar: «يدين له بـ» بمعنى الفضل
+  en: «يدين له بـ» for owing thanks
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب «لعملائنا الفضل في نجاحنا»، لا «ندين لعملائنا بنجاحنا».
+  en: Write «لعملائنا الفضل في نجاحنا», not «ندين لعملائنا بنجاحنا».
+rationale:
+  ar: «دان له» في العربية خضع له، و«دانه» أقرضه، و«ندين لهم بنجاحنا» نقل لـ «we owe our success to».
+  en: In Arabic «دان له» means he submitted to him, and «دانه» he lent to him; «ندين لهم بنجاحنا» copies «we owe our success to».
+detect:
+  kind: judgment
+  note: Flags «يدين له بـ» in the sense of owing credit to («يدين له بفضل النجاح»). «يدين لـ» for submitting («كلمة تدين لهم بها العرب») and «يدين بـ» for holding a belief («يدين بالإسلام») are classical and are not flagged.
+examples:
+- bad: ندين لعملائنا بنجاحنا
+  good: لعملائنا الفضل في نجاحنا
+- bad: أدين لأستاذي بكل ما تعلمته
+  good: لأستاذي الفضل في كل ما تعلمته
+exceptions:
+- «دان بـ» بمعنى الدين والعقيدة («يدين بالإسلام»، «يدين بالاتحاد لا بالتوحيد») و«أدان» بمعنى الاستنكار («يدين الهجوم»).
+- «يدين لـ» بمعنى الخضوع («كلمة تدين لهم بها العرب»). والحكم في «يدين له بـ» بمعنى الفضل.
+acceptable_arabic:
+  ar: «يدين لـ» و«تدين لـ» بمعنى الخضوع («كلمة تدين لهم بها العرب»)، و«يدين بـ» بمعنى الاعتقاد («يدين بالاتحاد لا بالتوحيد»)، عربي أصيل. والقاعدة في «يدين له بـ» بمعنى الفضل.
+  en: «يدين لـ» and «تدين لـ» for submitting («كلمة تدين لهم بها العرب»), and «يدين بـ» for holding a belief («يدين بالاتحاد لا بالتوحيد»), are classical; the rule is about «يدين له بـ» in the sense of owing credit.
+  evidence:
+  - kind: prose
+    text: كلمة تدين لهم بها العرب
+    source: الروضة الندية
+    note:
+      ar: 'قول النبي لعمه أبي طالب في قريش: «كلمة تدين لهم بها العرب»، أي تخضع لهم بها؛ فالفعل هنا بمعنى الخضوع.'
+      en: 'The Prophet''s words to Abu Talib about Quraysh: «كلمة تدين لهم بها العرب», that is, the Arabs submit to them by it: the verb here means to submit.'
+  - kind: verse
+    text: أو ملحد بالاتحاد يدين لا بالتوحي
+    source: النونية (ابن القيم)
+    note:
+      ar: 'ابن القيم في النونية: «ملحد بالاتحاد يدين لا بالتوحيد»، أي يعتقد القول بالاتحاد لا التوحيد. والفعل «يدين بـ» بمعنى الاعتقاد. و«لا» فيه نافية. والشطر ينتهي في المصدر عند «بالتوحي». وتمام الكلمة «بالتوحيد».'
+      en: 'In Ibn al-Qayyim''s Nooniyya, «ملحد بالاتحاد يدين لا بالتوحيد»: a heretic who professes the doctrine of union, not the oneness of God. The verb is «يدين بـ», holding a belief, and «لا» negates. The source breaks the line at «بالتوحي»; the word is «بالتوحيد».'
+evidence:
+- kind: dictionary
+  text: 'ـِ دِيناً، ودِيانَةً: خضع وذلّ. و ـ أَطاع. ويُقال: دان له.'
+  source: المعجم الوسيط، مادة دان
+  note:
+    ar: المعجم الوسيط يجعل «دان له» بمعنى الخضوع والطاعة. لا يذكر فيه معنى الفضل.
+    en: Al-Wasit gives «دان له» the sense of submission and obedience; no sense of owing credit appears in it.
+added: '2026-11-19'

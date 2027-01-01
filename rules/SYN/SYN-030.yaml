@@ -1,0 +1,48 @@
+id: SYN-030
+title:
+  ar: همزة «إنّ» بعد القول
+  en: «إنّ» after قال
+category: SYN
+severity: style
+scope: [all]
+statement:
+  ar: 'اكسر همزة «إنّ» بعد القول وما تصرّف منه: «قال إنّه» و«تقول إنّها»، لا «قال أنّه».'
+  en: The hamza of «إنّ» takes kasra after قال and its forms; write «قال إنّه», not «قال أنّه».
+rationale:
+  ar: 'ما بعد القول محكيّ، والمحكيّ جملة مستأنفة تبدأ بـ«إنّ» المكسورة، كقوله تعالى ﴿قَالَ إِنِّى عَبْدُ ٱللَّهِ﴾ [مريم: 30].'
+  en: What follows قال is reported speech, a fresh sentence that opens with «إنّ», as in ﴿قَالَ إِنِّى عَبْدُ ٱللَّهِ﴾ [Qur'an 19:30].
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?(?:قال|قالت|قالوا|يقول|تقول|يقولون|نقول|أقول|قلت|قلنا)\s+(?:(?!الذ|الت|الل)ال[ء-ي]+\s+)?أن(?:ه|ها|هم|نا|ني|ك|كم|هن)(?!\w)
+  note: Only «أن» with an attached pronoun is flagged, since bare «أنْ» after قال can be the infinitive particle.
+examples:
+- bad: قال المدير أنه سيراجع الطلب
+  good: قال المدير إنه سيراجع الطلب
+- bad: تقول الشركة أنها أصلحت العطل
+  good: تقول الشركة إنها أصلحت العطل
+exceptions:
+- القول بمعنى الظن في الاستفهام («أتقول أنّه منطلق؟»).
+- فتح همزة «إنّ» بعد القول؛ الكسر والفتح جائزان.
+evidence:
+- kind: academy
+  text: يقول العلماء إِنَّ الحياة موجودة في المريخ [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «فتح همزة «إن» بعد القول»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/944
+  note:
+    ar: معجم الصواب يجعل الكسر بعد القول هو الأفصح.
+    en: Ranks «إن» with kasra after verbs of saying as most eloquent.
+- kind: quran
+  text: قَالَ إِنِّى عَبْدُ ٱللَّهِ
+  source: سورة مريم 30
+  note:
+    ar: «إنّ» مكسورة بعد القول في التنزيل.
+    en: In the Quran «إن» after «قال» takes kasra.
+- kind: academy
+  text: وقد أجاز مجمع اللغة المصري - في الدورة السابعة والستين- الكسر والفتح لهمزة «إنّ» التي تقع بعد لفظ القول ومعناه
+  source: معجم الصواب اللغوي، مدخل «فتح همزة «إن» بعد القول»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/944
+  note:
+    ar: القاعدة تفضيل لا خطأ لجواز الكسر والفتح معًا.
+    en: Both kasra and fatha are accepted, so the rule is a preference.
+added: '2026-11-06'

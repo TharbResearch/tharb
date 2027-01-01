@@ -1,0 +1,27 @@
+id: STY-009
+title:
+  ar: الوجوه التعبيرية في النثر
+  en: Emoji in prose
+category: STY
+severity: style
+scope: [editorial, marketing]
+statement:
+  ar: لا تستعمل الوجه التعبيري في النثر والإعلان علامةً على النبرة أو تعليقًا على الجملة. أدِّ النبرة بالكلام نفسه.
+  en: Do not use an emoji in prose or advertising to mark tone or comment on a sentence; carry the tone in the words.
+rationale:
+  ar: الوجه التعبيري بعد الجملة من علامات النص المصنوع على قالب المنشورات، إذ يشرح للقارئ كيف يشعر بها.
+  en: An emoji after a sentence tells the reader how to feel about it, and is a mark of text made on the template of social posts.
+detect:
+  kind: pattern
+  patterns:
+  - '[🌀-🫿]'
+examples:
+- bad: نسينا أن نحفظ النسخة قبل التحديث 😅
+  good: نسينا، ونعترف بذلك، أن نحفظ النسخة قبل التحديث.
+- bad: أطلقنا الميزة أخيرًا 🚀
+  good: صارت الميزة متاحة لكل المشتركين منذ اليوم.
+exceptions:
+- واجهات المحادثة التي فيها الوجه التعبيري ردٌّ أو تفاعل.
+- النص الذي يذكر الوجه التعبيري نفسه موضوعًا للحديث، كشرح أيقونة.
+related: [STY-003]
+added: '2026-11-16'

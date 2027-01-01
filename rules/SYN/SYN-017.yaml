@@ -1,0 +1,53 @@
+id: SYN-017
+title:
+  ar: «أولئك الذين» للموصول
+  en: «أولئك الذين» for "those who"
+category: SYN
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب الاسم الموصول وحده («الذين»، «مَن») ولا تسبقه باسم إشارة مقحم.
+  en: Use the relative pronoun alone («الذين», «مَن»); do not put a demonstrative before it.
+rationale:
+  ar: «أولئك الذين» نقل حرفي لـ «those who».
+  en: «أولئك الذين» is a literal rendering of those who.
+detect:
+  kind: judgment
+  note: Flags «أولئك الذين» only where no group has been named yet in the preceding text («نشكر أولئك الذين دعمونا»). «أولئك الذين» pointing back to people already described («من أولئك الذين صحبتهم») and as a subject («أولئك الذين آمنوا») are correct.
+examples:
+- bad: صممنا الميزة لأولئك الذين يستخدمون المنصة كل يوم
+  good: صممنا الميزة لمن يستخدم المنصة كل يوم
+- bad: نشكر أولئك الذين اشتركوا مبكرًا
+  good: نشكر الذين اشتركوا مبكرًا
+exceptions:
+- «أولئك» مبتدأ يشير إلى جماعة سبق وصفها، وخبره اسم موصول («مَن يقرأ كل يوم ويدوّن ما قرأ، أولئك الذين ينتفعون بالقراءة»).
+evidence:
+- kind: quran
+  text: لِّلَّذِينَ أَحْسَنُوا۟ ٱلْحُسْنَىٰ
+  source: سورة يونس 26
+  note:
+    ar: الموصول يأتي وحده بلا اسم إشارة قبله.
+    en: The relative pronoun stands alone, with no demonstrative before it.
+- kind: quran
+  text: أُو۟لَٰٓئِكَ ٱلَّذِينَ ٱشْتَرَوُا۟ ٱلضَّلَٰلَةَ بِٱلْهُدَىٰ
+  source: سورة البقرة 16
+  note:
+    ar: «أولئك» هنا مبتدأ يشير إلى قوم وُصفوا قبله وخبره موصول. هذه الحالة مستثناة من القاعدة.
+    en: Here «أولئك» is a subject pointing back to a described group with a relative as predicate, the case the rule exempts.
+acceptable_arabic:
+  ar: «أولئك الذين» عائدًا على جماعة سبق وصفها («من أولئك الذين صحبتهم») عربي أصيل.
+  en: «أولئك الذين» pointing back to people already described («من أولئك الذين صحبتهم») is classical.
+  evidence:
+  - kind: prose
+    text: فوقع في نفسي من أولئك الذين صحبتهم
+    source: البداية والنهاية (ابن كثير)
+    note:
+      ar: '«من أولئك الذين صحبتهم»: تعود «أولئك» المجرورة بـ«من» على جماعة سبق ذكرها، ثم تقيّدها الصلة بعدها.'
+      en: After the preposition «من», «أولئك الذين» points back to a group already described.
+  - kind: prose
+    text: تشبه بأولئك الذين لا خلاق لهم ولا دين
+    source: كف الرعاع عن محرمات اللهو والسماع (ابن حجر الهيتمي)
+    note:
+      ar: '«بأولئك الذين» بعد حرف الجر: «أولئك» لجماعة سبق وصفها، والصلة بعدها تقيّدها.'
+      en: Here «أولئك الذين» follows a preposition and points to a group already described, with its restrictive clause.
+added: '2026-11-06'

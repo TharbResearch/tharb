@@ -1,0 +1,37 @@
+id: SYN-038
+title:
+  ar: «كن» مع الصفة بدل الفعل
+  en: «كن» plus an adjective instead of a verb
+ar: الأمر «كن» مع الصفة («كونوا قوامين»، «فكن مستعدًا»، «كونوا منصفين») قرآني أصيل، ويفيد استمرار الصفة.
+en: The imperative «كن» with an adjective («كونوا قوامين», «فكن مستعدًا») is Quranic and classical; it gives the quality continuance.
+evidence:
+- kind: quran
+  text: ثُمَّ يَقُولَ لِلنَّاسِ كُونُوا۟ عِبَادًا لِّى مِن دُونِ ٱللَّهِ وَلَٰكِن كُونُوا۟ رَبَّٰنِيِّـۧنَ
+  source: سورة آل عمران 79
+  note:
+    ar: «كونوا ربانيين» أمر «كان» وخبره منصوب، فيطلب ثبات الصفة في المخاطبين.
+    en: «كونوا ربانيين» is the imperative of «كان» with an accusative predicate, asking that the quality remain with the addressees.
+- kind: quran
+  text: يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ بِٱلْقِسْطِ شُهَدَآءَ لِلَّهِ وَلَوْ عَلَىٰٓ أَنفُسِكُمْ أَوِ ٱلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ
+  source: سورة النساء 135
+  note:
+    ar: «كونوا قوامين» أمر «كان» وخبره منصوب يصف المخاطبين، والمعنى اثبتوا على القسط.
+    en: «كونوا قوامين» commands with «كان» and an accusative adjective, meaning be steadfast in justice.
+- kind: quran
+  text: يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ لِلَّهِ شُهَدَآءَ بِٱلْقِسْطِ
+  source: سورة المائدة 8
+  note:
+    ar: هنا أيضًا «كونوا قوامين» أمر «كان» بخبر منصوب، فيصف المخاطبين بصفة دائمة.
+    en: 'The same command recurs in «كونوا قوامين»: «كان» with an accusative adjective, ascribing a lasting quality.'
+- kind: verse
+  text: فكن مستعدا لداعي الفنا
+  source: أخبار النحويين البصريين، المقدمة
+  note:
+    ar: «فكن مستعدا لداعي الفنا» أمر «كن» بخبر منصوب، والمعنى استعداد دائم لا لحظي.
+    en: «فكن مستعدا» commands with «كن» and an accusative adjective for lasting readiness, not a momentary state.
+- kind: verse
+  text: وكونوا منصفين لكل دان
+  source: «وصايا الملوك»، وصية يعرب بن قحطان
+  note:
+    ar: «وكونوا منصفين لكل دان» في وصية قديمة، أمر «كان» بخبر منصوب بمعنى العدل الثابت.
+    en: In an old testament verse, «كونوا منصفين» is «كان» with an accusative adjective, meaning abiding fairness.

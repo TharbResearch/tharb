@@ -1,0 +1,31 @@
+id: LEX-038
+title:
+  ar: «أفهم من أين تأتي»
+  en: «أفهم من أين تأتي»
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب «أفهم ما يدعوك إلى هذا»، لا «أفهم من أين تأتي».
+  en: Write «أفهم ما يدعوك إلى هذا», not «أفهم من أين تأتي».
+rationale:
+  ar: العبارة نقل لـ «I see where you're coming from» مع أنها لا تدل في العربية إلا على المكان.
+  en: The phrase copies «I see where you're coming from»; in Arabic it can only mean a place.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)(?:أفهم|نفهم|أدرك|ندرك|أعرف|نعرف)\s+من\s+أين\s+(?:تأتي|يأتي|تأتين|تأتون|يأتون)(?!\w)
+  note: Flags a verb of understanding followed by «من أين تأتي»; the plain question «من أين تأتي؟» is not flagged.
+examples:
+- bad: أفهم من أين تأتي، لكن الميزانية لا تسمح
+  good: أفهم ما يدعوك إلى هذا، لكن الميزانية لا تسمح
+- bad: ندرك من أين يأتي العميل في شكواه
+  good: ندرك ما دعا العميل إلى شكواه
+evidence:
+- kind: hadith
+  text: قد فهمت ما ذكرت مما قتلت وغنمت
+  source: مجمع الزوائد/كتاب الجهاد
+  note:
+    ar: يأخذ «فهم» مفعولًا بـ«ما» في الحديث.
+    en: The hadith takes فهم with ما for the matter understood.
+added: '2026-11-19'

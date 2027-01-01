@@ -1,0 +1,39 @@
+id: TER-001
+title:
+  ar: المصطلح الإنجليزي داخل الجملة العربية
+  en: English terms inside an Arabic sentence
+category: TER
+severity: calque
+scope: [all]
+statement:
+  ar: لا تقحم المصطلح الإنجليزي («الـ logs»، «عمل deploy») في الجملة العربية إذا وجد له مقابل عربي واضح («السجلات»، «النشر»).
+  en: Do not drop English terms («الـ logs», «عمل deploy») into an Arabic sentence when a clear Arabic term exists («السجلات», «النشر»).
+rationale:
+  ar: الخلط يُبقي القارئ بين لغتين ويضطرب معه اتجاه السطر.
+  en: Mixing leaves the reader between two languages and breaks the line direction.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)ال\s?[A-Za-z]
+  - '[ء-ي](?<!معامل)(?<!معاملات)(?<!حقل)(?<!حقول)(?<!متغير)(?<!دالة)(?<!أمر)(?<!خيار)(?<!مفتاح)(?<!وسيط)(?<!حزمة)(?<!مكتبة)(?<!ملف)(?<!جدول)(?<!عمود)(?<!قيمة)\s+(?!(?:api|webhook|webhooks|endpoint|endpoints|token|tokens|sdk|json|https|http|url|oauth|cli|css|html)(?![a-z]))[a-z]{2,}(?![\w(/_=:@-]|\.\w)'
+  note: Flags «الـ» (seen as «ال» once tatweel is stripped) before Latin, or a lowercase Latin word after an Arabic word; capitalised names, units and tokens that look like code or file names (a dot, bracket, slash, underscore or equals sign attached) are not flagged, and neither is a lowercase word right after a noun that names a piece of code (المعامل limit، الحقل email، الأمر npm), which is the exception for identifiers.
+examples:
+- bad: جاري عمل deploy للتطبيق
+  good: جارٍ النشر
+- bad: اضغط هنا من أجل مشاهدة الـ logs
+  good: عرض السجلات
+- bad: يرجى العلم بأن الـ build قد تعذّر
+  good: تعذّر البناء
+exceptions:
+- أسماء العلامات والمنتجات (Excel، Linux، Android)، والوحدات (GB)، ومعرّفات الشيفرة.
+- المصطلح الإنجليزي بين قوسين بعد مقابله العربي، شرحًا له («واجهة برمجية (API)»).
+- المصطلح التقني الذي لا مقابل عربي مستقرًا له ويكتبه المطورون العرب بحروفه (API، webhook، endpoint، token، SDK، JSON، OAuth).
+evidence:
+- kind: academy
+  text: لا يصح فتح باب الاقتراض لكلمة أجنبية مع وجود بديل عربي لها، والبديل الفصيح للاستعمال المرفوض موجود، كما ذكرنا.
+  source: 'معجم الصواب اللغوي، مدخل 4327: مَانْشِيت'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/646
+  note:
+    ar: يمنع المعجم الاقتراض من الأجنبية مع وجود بديل عربي. والبديل في المدخل «العنوان».
+    en: The dictionary forbids borrowing a foreign word when an Arabic replacement exists. The replacement in this entry is «العنوان».
+added: '2026-11-06'

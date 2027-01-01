@@ -1,0 +1,40 @@
+id: SYN-032
+title:
+  ar: «لم ولن» على فعل واحد
+  en: «لم ولن» sharing one verb
+category: SYN
+severity: style
+scope: [all]
+statement:
+  ar: لا يشترك حرفان مختلفا العمل في فعل واحد؛ اكتب «لم نتنازل ولن نتنازل»، لا «لم ولن نتنازل».
+  en: Two particles that govern different moods cannot share one verb; write «لم نتنازل ولن نتنازل», not «لم ولن نتنازل».
+rationale:
+  ar: لا يصلح فعل واحد لـ«لم» و«لن»، لأن الأولى تجزم المضارع وتقلبه ماضيًا والثانية تنصبه وتجعله مستقبلًا. التركيب منقول عن «did not and will not».
+  en: «لم» puts the verb in the jussive and the past, «لن» in the subjunctive and the future; one verb cannot serve both. The shape copies did not and will not.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)(?:لم\s+ولن|لن\s+ولم)(?!\w)
+examples:
+- bad: لم ولن نتنازل عن حقنا
+  good: لم نتنازل عن حقنا ولن نتنازل
+- bad: لن ولم يقبل العرض
+  good: لم يقبل العرض ولن يقبله
+exceptions:
+- «لم ولن» على فعل واحد جائز، يُحمل على تنازع العاملين معمولًا واحدًا.
+evidence:
+- kind: academy
+  text: إِنَّه لمْ يُغيِّر قَرارَهُ ولنْ يغيره [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «لم ولن»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/635
+  note:
+    ar: معجم الصواب يجعل إفراد كل حرف بفعله هو الأفصح.
+    en: Ranks giving each particle its own verb as most eloquent.
+- kind: academy
+  text: أجاز مجمع اللغة المصري الاستعمال المرفوض على أنه من باب تنازع العاملين معمولًا واحدًا
+  source: معجم الصواب اللغوي، مدخل «لم ولن»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/635
+  note:
+    ar: «لم ولن» على فعل واحد جائز، يُحمل على تنازع العاملين. فالقاعدة تفضيل لا خطأ.
+    en: «لم ولن» over one verb stands, as two operators sharing one object, so the rule is a preference.
+added: '2026-11-06'

@@ -1,0 +1,31 @@
+id: SYN-010
+title:
+  ar: جملة الصلة بدل النعت السببي
+  en: A relative clause instead of the causal adjective
+ar: جملة الصلة التي يربطها بموصولها اسم اتصل به ضمير يعود عليه («الذي بيده الملك») أصيلة في القرآن والحديث وليست نقلًا عن الإنجليزية.
+en: A relative clause tied to its head by a noun carrying a pronoun that refers back to it («الذي بيده الملك») is Quranic and in the hadith, not an English calque.
+evidence:
+- kind: quran
+  text: تَبَٰرَكَ ٱلَّذِى بِيَدِهِ ٱلْمُلْكُ وَهُوَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ
+  source: سورة الملك 1
+  note:
+    ar: 'صلة «الذي» جملة اسمية: «بيده» خبر مقدم، و«الملك» مبتدأ مؤخر، والضمير في «يد» يعود على الموصول.'
+    en: 'The relative clause is a nominal sentence: «بيده» is the fronted predicate, «الملك» its subject, and the pronoun in «يد» points back to «الذي».'
+- kind: quran
+  text: أَوْ يَعْفُوَا۟ ٱلَّذِى بِيَدِهِۦ عُقْدَةُ ٱلنِّكَاحِ
+  source: سورة البقرة 237
+  note:
+    ar: 'التركيب نفسه: «بيده» خبر مقدم، و«عقدة النكاح» مبتدأ مؤخر، والضمير يعود على «الذي».'
+    en: 'The same frame: «بيده» is the fronted predicate, «عقدة النكاح» the subject, and the pronoun points back to «الذي».'
+- kind: quran
+  text: فَسُبْحَٰنَ ٱلَّذِى بِيَدِهِۦ مَلَكُوتُ كُلِّ شَىْءٍ وَإِلَيْهِ تُرْجَعُونَ
+  source: سورة يس 83
+  note:
+    ar: 'المثل الثالث: «بيده» خبر مقدم، و«ملكوت» مبتدأ مؤخر مضاف، والضمير يعود على «الذي».'
+    en: A third verse, «بيده» the fronted predicate and the annexed «ملكوت» the subject; the pronoun points back to «الذي».
+- kind: hadith
+  text: فوالذي نفسي بيده لا يؤمن أحدكم حتى أكون أحب إليه من والده وولده
+  source: صحيح البخاري، كتاب الإيمان
+  note:
+    ar: '«والذي نفسي بيده» قسم: صلة «الذي» جملة اسمية مبتدؤها «نفسي»، وفيها ضمير يعود على «الذي».'
+    en: 'The hadith oath «والذي نفسي بيده» builds the same clause: «نفسي» is its subject, and the pronoun in «بيده» points back to «الذي».'

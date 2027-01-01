@@ -1,0 +1,28 @@
+# Tharb (ذرب)
+
+> An open research project on Arabic writing by language models. The guide documents editorial decisions, the skill applies them, and the benchmark measures how often models break the rules.
+
+## Arabic
+
+- [محرّر ذرب]({url})
+- [دليل الكتابة العربية]({url}rules/)
+- [عربية مقبولة]({url}rules/log)
+- [مهارة ذرب]({url}skill/)
+- [مقياس ذرب]({url}bench/)
+- [لماذا أسّسنا ذرب؟]({url}story/)
+
+## English
+
+- [Editor]({url}en/)
+- [Writing guide]({url}rules/en/)
+- [Accepted usage]({url}rules/en/log)
+- [Install the skill]({url}skill/en/)
+- [Benchmark and methodology]({url}bench/en/)
+- [Why we started Tharb]({url}story/en/)
+
+## Resources
+
+- [Agent guide]({url}agents.md)
+- [Benchmark results in CSV]({url}bench/{csv})
+- [Source code and licenses]({repo})
+- [All public pages]({url}sitemap.xml)

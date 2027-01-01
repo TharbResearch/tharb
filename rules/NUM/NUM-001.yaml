@@ -1,0 +1,40 @@
+id: NUM-001
+title:
+  ar: المعدود من 3 إلى 10 جمعٌ مجرور
+  en: Nouns counted 3 to 10 are genitive plural
+category: NUM
+severity: error
+scope: [all]
+statement:
+  ar: اجعل المعدود بعد الأعداد من 3 إلى 10 جمعًا مجرورًا («5 دقائق»، «3 ملفات»)، واحكم بالرقمين الأخيرين في الأعداد الكبيرة («103 ملفات»).
+  en: After 3 to 10 the counted noun is a genitive plural («5 دقائق», «3 ملفات»); in larger numbers the last two digits decide («103 ملفات»).
+rationale:
+  ar: يخطئ العدّ لأن نصوص الواجهات تكتب مفردًا بعد كل رقم.
+  en: Interface strings put a singular after every number, which is wrong here.
+detect:
+  kind: judgment
+  note: Requires knowing whether the counted noun is plural.
+examples:
+- bad: 5 دقيقة متبقية
+  good: 5 دقائق متبقية
+- bad: 3 ملف
+  good: 3 ملفات
+- bad: 7 يوم
+  good: 7 أيام
+- bad: 103 ملف
+  good: 103 ملفات
+related: [NUM-002, NUM-003, NUM-005]
+evidence:
+- kind: quran
+  text: ثَلَٰثَةَ قُرُوٓءٍ
+  source: سورة البقرة 228
+  note:
+    ar: «قروء» جمع مجرور بعد «ثلاثة».
+    en: «قروء» is a genitive plural after «three».
+- kind: quran
+  text: فَصِيَامُ ثَلَٰثَةِ أَيَّامٍ
+  source: سورة البقرة 196
+  note:
+    ar: '«أيام» كذلك: جمع مجرور بعد «ثلاثة».'
+    en: '«أيام» likewise: a genitive plural after «three».'
+added: '2026-11-06'

@@ -1,0 +1,67 @@
+id: SYN-009
+title:
+  ar: «مع بعضهم البعض» بعد صيغة التشارك
+  en: «مع بعضهم البعض» after a reciprocal verb
+category: SYN
+severity: style
+scope: [all]
+statement:
+  ar: لا تكرر المعنى بزيادة «مع بعضهم البعض» على صيغة «تفاعل» التي تدل على المشاركة بنفسها. و«بعضهم البعض» وحدها صحيحة.
+  en: The تفاعل form carries reciprocity by itself, so «مع بعضهم البعض» after it repeats the meaning; «بعضهم البعض» on its own is correct.
+rationale:
+  ar: 'الحشو نقل لـ «with each other»، والوزن الصرفي يتضمنه. وإذا احتيج إلى التبادل قيل «بعضهم بعضًا» (﴿بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ﴾ [البقرة: 36]).'
+  en: The padding translates with each other, which the verb pattern already contains. Where the reciprocal is needed, «بعضهم بعضًا» says it (﴿بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ﴾ [Qur'an 2:36]).
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?[يتن]?ت[ء-ي]ا[ء-ي]{2}(?:وا|ون|ان|ا)?(?:\s+\S+){0,2}?\s+مع\s+بعض(?:هم|هما|نا|كم|هن)
+  - (?<!\w)[وف]?[يتن]?ت[ء-ي]ا[ء-ي]{2}(?:وا|ون|ان|ا)?(?:\s+\S+){0,2}?\s+بعض(?:هم|هما|نا|كم|هن)\s+البعض
+  note: Flags «مع بعضهم» or «بعضهم البعض» only within two words after a تفاعل verb. «بعضهم البعض» on its own is correct («يكلمون بعضُهم البعض»), and «بعضهم مع بعض» for two groups set against each other is not flagged.
+examples:
+- bad: تحالفوا مع بعضهم البعض
+  good: تحالفوا
+- bad: يتعاون الفريقان مع بعضهما
+  good: يتعاون الفريقان
+- bad: يتشاور الزملاء مع بعضهم البعض
+  good: يتشاور الزملاء
+exceptions:
+- إسناد صيغة «تفاعل» إلى «مع» جائز.
+evidence:
+- kind: academy
+  text: تعاون الرجل وصديقه [فصيحة]-تعاون الرجل مع صديقه [صحيحة]
+  source: معجم الصواب اللغوي، مدخل «تعاون مع»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/250
+  note:
+    ar: معجم الصواب يجعل «تفاعل» بلا «مع» أعلى رتبة.
+    en: Ranks the reciprocal verb without «مع» higher.
+- kind: quran
+  text: وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ
+  source: سورة المائدة 2
+  note:
+    ar: صيغة التشارك في التنزيل بلا «مع» ولا «بعضهم البعض».
+    en: The Quranic reciprocal verb stands without «مع» or «بعضهم البعض».
+- kind: academy
+  text: ولذا فقد أجاز مجمع اللغة المصري إسناد «تفاعل» الدالة على الاشتراك إلى معموليها باستعمال «مع»
+  source: معجم الصواب اللغوي، مدخل «تعاون مع»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/250
+  note:
+    ar: القاعدة تفضيل لا خطأ، لأن استعمال «تفاعل» مع «مع» جائز.
+    en: The reciprocal verb with «مع» stands, so the rule is a preference.
+- kind: academy
+  text: يكلمون بعضُهم البعض [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «بعضهم البعض»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/198
+  note:
+    ar: ومعجم الصواب يعد «يكلمون بعضهم البعض» فصيحة.
+    en: The dictionary also rates «يكلمون بعضهم البعض» as eloquent.
+acceptable_arabic:
+  ar: «بعضهم البعض» بلا تنوين («آخذ بعضهم البعض») عربي أصيل.
+  en: «بعضهم البعض» without tanween («آخذ بعضهم البعض») is classical.
+  evidence:
+  - kind: hadith
+    text: سماطين آخذ بعضهم البعض حتى يدخل أولهم وآخرهم الجنة
+    source: الجمع بين الصحيحين للحميدي
+    note:
+      ar: '«آخذ بعضهم البعض»: «البعض» الثاني معرفة بلا تنوين، والمعنى بعضهم بعضًا.'
+      en: The narration reads «آخذ بعضهم البعض», the reciprocal compound with definite «بعض» and no tanween, in the sense of «بعضهم بعضًا».
+added: '2026-11-06'

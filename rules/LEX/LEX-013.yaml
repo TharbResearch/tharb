@@ -1,0 +1,40 @@
+id: LEX-013
+title:
+  ar: «فوريًا» ظرفًا
+  en: «فوريًا» as an adverb
+category: LEX
+severity: style
+scope: [all]
+statement:
+  ar: عبِّر عن الفور بـ«فورًا» أو «على الفور» أو «في الحال». أما «فوري» فيبقى نعتًا («تحويل فوري»).
+  en: Say immediately with «فورًا», «على الفور» or «في الحال»; keep «فوري» as an adjective («تحويل فوري»).
+rationale:
+  ar: «فوريًا» نسبة صيغت نعتًا ثم حُملت على معنى الظرف، والعربية تنصب المصدر نفسه «فورًا».
+  en: «فوريًا» is a nisba adjective pressed into adverb use; Arabic uses the bare accusative «فورًا».
+detect:
+  kind: pattern
+  patterns:
+  - (?<![اء]\s)(?<!\w)[وف]?فوريا(?!\w)
+  note: Not flagged after a word ending in alif or hamza, where «فوريًا» is the adjective of an indefinite accusative noun («تحويلًا فوريًا»).
+exceptions:
+- «فوريًا» نعتًا لنكرة منصوبة («نوفّر تحويلًا فوريًا»).
+examples:
+- bad: يصلك الإشعار فوريًا
+  good: يصلك الإشعار فورًا
+- bad: نُفّذ الطلب فوريًا
+  good: نُفّذ الطلب في الحال
+evidence:
+- kind: quran
+  text: وَيَأْتُوكُم مِّن فَوْرِهِمْ هَٰذَا
+  source: سورة آل عمران 125
+  note:
+    ar: الفور في الشاهد بالمصدر نفسه «من فورهم»، لا بالنسبة «فوريًا».
+    en: Immediacy is expressed with the noun itself, «من فورهم», not the adjective فوري.
+- kind: academy
+  text: حضروا على الفور [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «فورا»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/585
+  note:
+    ar: «على الفور» من البدائل الفصيحة التي توصي بها القاعدة.
+    en: «على الفور», one of the rule's alternatives, is rated eloquent.
+added: '2026-11-06'

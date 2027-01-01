@@ -1,0 +1,66 @@
+id: MIC-002
+title:
+  ar: فعل الأمر للتلميحات دون «يرجى» و«قم بـ»
+  en: Imperatives for hints, no «يرجى» or «قم بـ»
+category: MIC
+severity: style
+report: house
+scope: [ui]
+statement:
+  ar: اكتب تلميحات الحقول والإرشادات بفعل الأمر المباشر («أدخل»، «اختر») لأنه أقصر من «يرجى» و«الرجاء».
+  en: Field placeholders and instructions read shortest with the direct imperative («أدخل», «اختر») rather than «يرجى» or «الرجاء».
+rationale:
+  ar: «يرجى» صيغة طلب صحيحة، لكنها أطول من فعل الأمر في مساحة التلميح الضيقة. أما «قم بـ» فتركيب عربي أصيل («قم بهذا الأمر») لا يُعدّ خطأ.
+  en: «يرجى» is a correct request form but longer than the imperative in a short hint; «قم بـ» is classical («قم بهذا الأمر») and not a fault.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?(?:يرجى|الرجاء)\s+(?:ال)?(?:إدخال|اختيار|إعادة|تأكد|انتظار|محاولة|تحقق|ضغط|نقر|قيام|ملء|كتابة|تحديث|مراجعة|تواصل|اتصال|علم|تسجيل|إرفاق|رفع|تنزيل|إغلاق|فتح|نسخ|حذف|تعبئة|موافقة)
+  note: Flags «يرجى» and «الرجاء» only before the verbal noun of an instruction, so «يرجى» meaning it is hoped, and «الرجاء» meaning hope, are not flagged.
+examples:
+- bad: يرجى إدخال البريد الإلكتروني
+  good: أدخل بريدك الإلكتروني
+- bad: الرجاء اختيار الخطة
+  good: اختر الخطة
+- bad: يرجى القيام باختيار أحد الخيارات
+  good: اختر ما يناسبك
+related: [SYN-002, MIC-001]
+evidence:
+- kind: dictionary
+  text: 'قام بدفع المبلغ. الرأي: مرفوضة. السبب: للحشو في بناء الجملة'
+  source: معجم الصواب اللغوي، مدخل «قام بدفع»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/592
+  note:
+    ar: يعدّ المعجم «قام بـ» حشوًا ويقدّم الفعل المباشر عليه مع أنه أجازه في رتبة أدنى.
+    en: The dictionary treats «قام بـ» as padding and ranks the direct verb above it, while still allowing it at a lower rank.
+- kind: dictionary
+  text: الرَّجَاءُ من الأَمَلِ نَقِيضُ اليَأْسِ
+  source: لسان العرب، مادة رجا
+  url: https://www.maajim.com/dictionary/%D8%B1%D8%AC%D8%A7
+  note:
+    ar: «الرجاء» في «لسان العرب» نقيض اليأس، أي الأمل.
+    en: Lisan al-Arab defines «الرجاء» as the opposite of despair, that is, hope.
+- kind: academy
+  text: يمكن تخريج العبارة المرفوضة على تضمين الفعل «رجا» معنى الفعل «سأل» فيتعدى تعديته.
+  source: معجم الصواب اللغوي (أحمد مختار عمر)، مدخل «أرجوك المساعدة»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/44
+  note:
+    ar: يجيز معجم الصواب «أرجوك المساعدة» بتخريجها على تضمين «رجا» معنى «سأل». فالقاعدة تفضيل لا خطأ.
+    en: The dictionary defends «أرجوك المساعدة», reading «رجا» as implying «سأل», so the rule is a preference.
+acceptable_arabic:
+  ar: الأمر «قم بـ» مع المصدر لتكليف عمل («قم بهذا الأمر»، «قم بإنزالهم») عربي أصيل.
+  en: The imperative «قم بـ» with a verbal noun to instruct an action («قم بهذا الأمر», «قم بإنزالهم») is classical.
+  evidence:
+  - kind: prose
+    text: قم بإنزالهم ولا تأن في إلطافهم
+    source: العقد الفريد (ابن عبد ربه)
+    note:
+      ar: 'يقال للرجل المرسَل: «قم بإنزالهم ولا تأن في إلطافهم»، والأمر «قم» يتعدى بالباء إلى المصدر «إنزال».'
+      en: A trusted man is sent off with the order «قم بإنزالهم ولا تأن في إلطافهم», the imperative taking the verbal noun after the preposition.
+  - kind: prose
+    text: قم بهذا الأمر
+    source: الفتنة ووقعة الجمل
+    note:
+      ar: 'يقال لابن عمر: «قم بهذا الأمر»: أمر «يقوم» يتعدى بحرف الجر «الباء».'
+      en: 'Ibn Umar is urged with «قم بهذا الأمر»: the imperative «قم» governs «هذا الأمر» through the preposition «ب».'
+added: '2026-11-06'

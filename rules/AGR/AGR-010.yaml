@@ -1,0 +1,39 @@
+id: AGR-010
+title:
+  ar: حذف نون الأفعال الخمسة بلا ناصب ولا جازم
+  en: Dropping the final ن of the five verbs without a governing particle
+category: AGR
+severity: error
+scope: [all]
+statement:
+  ar: المضارع المسند إلى ياء المخاطبة أو واو الجماعة أو ألف الاثنين مرفوع بثبوت النون ما لم يدخل عليه ناصب أو جازم يحذفها. اكتب «هل تسمحين» و«أنتم تستحقون».
+  en: An imperfect verb with the feminine-you, plural or dual ending keeps its final ن in the indicative and loses it only after a subjunctive or jussive particle («هل تسمحين», «أنتم تستحقون»).
+rationale:
+  ar: حذف النون في الرفع من اللهجات. وقوعه في نص فصيح خلط بين المستويين وخطأ في الإعراب.
+  en: Dropping the ن in the indicative comes from the dialects; in fusha text it is both a case error and a register mix.
+detect:
+  kind: judgment
+  note: A pattern cannot tell «تسمحي» after «لن» or «أن» from a bare indicative.
+examples:
+- bad: هل تسمحي لي بسؤال؟
+  good: هل تسمحين لي بسؤال؟
+- bad: أنتم تستحقوا الأفضل
+  good: أنتم تستحقون الأفضل
+- bad: كيف تقنعي العميل؟
+  good: كيف تقنعين العميل؟
+related: [REG-001]
+evidence:
+- kind: grammar
+  text: الأفعال الخمسة لا تحذف نونها في حالة الرفع؛ لأنها تكون مرفوعة بثبوتها
+  source: 'معجم الصواب اللغوي، مدخل 1536: تسمحي'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/241
+  note:
+    ar: يعد المعجم «هل تسمحين» الفصيحة.
+    en: The dictionary ranks «هل تسمحين» as the eloquent form.
+- kind: quran
+  text: قَالُوٓا۟ أَتَعْجَبِينَ مِنْ أَمْرِ ٱللَّهِ
+  source: سورة هود 73
+  note:
+    ar: ثبتت النون في المضارع المسند إلى ياء المخاطبة حين لم يسبقه ناصب ولا جازم.
+    en: The ن stays on the feminine-you imperfect when no particle governs it.
+added: '2026-11-06'

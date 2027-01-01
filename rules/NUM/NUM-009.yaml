@@ -1,0 +1,68 @@
+id: NUM-009
+title:
+  ar: العدد المركب من أحد عشر إلى تسعة عشر
+  en: Compound numbers eleven to nineteen
+category: NUM
+severity: style
+scope: [all]
+statement:
+  ar: يطابق جزآ «أحد عشر» و«اثنا عشر» المعدود. أما من «ثلاثة عشر» إلى «تسعة عشر» فالجزء الأول يخالفه والثاني يطابقه («ثلاثة عشر ملفًا»، «ثلاث عشرة صفحة»). الجزآن مبنيان على الفتح إلا صدر «اثنا عشر» الذي يُعرب إعراب المثنى («اثني عشر» نصبًا وجرًّا).
+  en: Both parts of «أحد عشر» and «اثنا عشر» agree with the counted noun; from thirteen to nineteen the first part takes the opposite gender and the second agrees («ثلاثة عشر ملفًا», «ثلاث عشرة صفحة»). Both parts are fixed, except the first part of twelve, which declines like a dual («اثني عشر» in the accusative and genitive).
+rationale:
+  ar: يكثر الخطأ في العدد المركب لاجتماع حكمين متعاكسين فيه.
+  en: The compound mixes two opposite agreement rules, so it is easy to get wrong.
+detect:
+  kind: judgment
+examples:
+- bad: يضم المجلد ثلاث عشرة ملفًا
+  good: يضم المجلد ثلاثة عشر ملفًا
+- bad: انتظرنا خمسة عشرة دقيقة
+  good: انتظرنا خمس عشرة دقيقة
+- bad: وظّفت الشركة اثنا عشر مهندسًا
+  good: وظّفت الشركة اثني عشر مهندسًا
+exceptions:
+- مطابقة الجزء الأول («خمسة عشر سنة»، «ثلاثة عشر ركعة») وردت في كتب قديمة مستقلة، والمختار المخالفة.
+related: [NUM-002]
+evidence:
+- kind: quran
+  text: ٱثْنَتَا عَشْرَةَ عَيْنًا
+  source: سورة البقرة 60
+  note:
+    ar: طابق جزآ «اثنتا عشرة» المعدود المؤنث.
+    en: Both parts of «اثنتا عشرة» agree with the feminine noun.
+- kind: quran
+  text: إِنَّ عِدَّةَ ٱلشُّهُورِ عِندَ ٱللَّهِ ٱثْنَا عَشَرَ شَهْرًا
+  source: سورة التوبة 36
+  note:
+    ar: طابق جزآ «اثنا عشر» المعدود المذكر.
+    en: Both parts of «اثنا عشر» agree with the masculine noun.
+- kind: grammar
+  text: الأعداد المركبة من (١٣ - ١٩) يخالف صدرها المعدود في التذكير والتأنيث، أما عجزها فيجب أن يطابق المعدود في التذكير والتأنيث.
+  source: 'معجم الصواب اللغوي، مدخل 1824: ثلاث عشر كتابا'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/287
+  note:
+    ar: يعد المعجم «ثلاثة عشر كتابًا» الفصيحة.
+    en: The dictionary ranks «ثلاثة عشر كتابًا» as the eloquent form.
+acceptable_arabic:
+  ar: مطابقة الجزء الأول من «ثلاثة عشر» إلى «تسعة عشر» لمعدوده («خمسة عشر سنة»، «ثلاثة عشر ركعة») وردت في كتب قديمة مستقلة، والمشهور المخالفة.
+  en: The first part of 13–19 agreeing with its counted noun («خمسة عشر سنة») occurs in independent classical books; the common form disagrees.
+  evidence:
+  - kind: hadith
+    text: في رمضان وفي غيره ثلاثة عشر ركعة
+    source: مصنف الصنعاني، كتاب الصيام
+    note:
+      ar: 'في مصنف الصنعاني: «في رمضان وفي غيره ثلاثة عشر ركعة»، وأول العدد «ثلاثة» بتاء التأنيث مثل «ركعة».'
+      en: 'The Musannaf reads «ثلاثة عشر ركعة»: the first part «ثلاثة» takes the ة, the form of its feminine noun «ركعة».'
+  - kind: prose
+    text: خديجة خدمت رسول الله قبل البعثة خمسة عشر سنة
+    source: البداية والنهاية (ابن كثير)
+    note:
+      ar: 'ابن كثير يكتب: «خديجة خدمت رسول الله قبل البعثة خمسة عشر سنة»، وأول العدد «خمسة» بتاء التأنيث مثل «سنة».'
+      en: 'Ibn Kathir writes «خمسة عشر سنة»: the first part «خمسة» takes the ة, the form of its feminine noun «سنة».'
+  - kind: prose
+    text: ولد بعد مولد النبي بأكثر من خمسة عشر سنة
+    source: السيرة الحلبية (الحلبي)
+    note:
+      ar: 'وفي السيرة الحلبية: «بأكثر من خمسة عشر سنة»، وأول العدد بتاء التأنيث مثل معدوده.'
+      en: 'The same in al-Sira al-Halabiyya: «خمسة عشر سنة», the first part in the form of its noun.'
+added: '2026-11-06'

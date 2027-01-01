@@ -1,0 +1,44 @@
+id: SYN-023
+title:
+  ar: «كم هو» للتعجب
+  en: «كم هو» for an exclamation
+category: SYN
+severity: calque
+scope: [all]
+statement:
+  ar: عجِبْ بصيغتي «ما أفعله» و«أفعِلْ به» («ما أجمل التصميم!»)، لا بـ«كم هو جميل»؛ وتبقى «كم» الخبرية للكثرة.
+  en: Exclaim with «ما أفعله» or «أفعل به» («ما أجمل التصميم!»), not «كم هو جميل»; «كم» stays for quantity.
+rationale:
+  ar: «كم هو جميل» ترجمة لـ «how beautiful it is»، والعربية تصوغ التعجب من الصفة نفسها.
+  en: «كم هو جميل» translates how beautiful it is; Arabic forms the exclamation from the adjective itself.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?كم\s+(?:هو|هي)\s+(?:ال)?[ء-ي]{3,}
+examples:
+- bad: كم هو جميل هذا التصميم!
+  good: ما أجمل هذا التصميم!
+- bad: كم هي رائعة هذه الفكرة!
+  good: ما أروع هذه الفكرة!
+exceptions:
+- '«كم» الخبرية للكثرة (﴿كَم مِّن فِئَةٍ قَلِيلَةٍ﴾ [البقرة: 249])، و«كم» الاستفهامية عن العدد.'
+evidence:
+- kind: quran
+  text: قُتِلَ ٱلْإِنسَٰنُ مَآ أَكْفَرَهُۥ
+  source: سورة عبس 17
+  note:
+    ar: التعجب بصيغة «ما أفعله» قرآني.
+    en: Exclamation with «ما أفعله» is Quranic.
+- kind: quran
+  text: أَسْمِعْ بِهِمْ وَأَبْصِرْ
+  source: سورة مريم 38
+  note:
+    ar: التعجب بصيغة «أفعِل به» قرآني.
+    en: Exclamation with «أفعل به» is Quranic.
+- kind: quran
+  text: كَم مِّن فِئَةٍ قَلِيلَةٍ
+  source: سورة البقرة 249
+  note:
+    ar: تستثني القاعدة «كم» الخبرية التي للكثرة.
+    en: Quantitative «كم» for "how many", the use the rule keeps.
+added: '2026-11-06'

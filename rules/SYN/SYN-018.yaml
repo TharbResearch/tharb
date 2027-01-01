@@ -1,0 +1,42 @@
+id: SYN-018
+title:
+  ar: تكرار «كلما» في الشرط وجوابه
+  en: «كلما» repeated in the condition and its answer
+category: SYN
+severity: calque
+scope: [all]
+statement:
+  ar: تدخل «كلما» على الشرط وحده. أما جوابها ففعل بلا «كلما» ثانية («كلما اجتهدت نجحت»).
+  en: «كلما» heads the condition only; its answer is a plain verb with no second «كلما» («كلما اجتهدت نجحت»).
+rationale:
+  ar: «كلما ... كلما» نقل لـ «the more ... the more»، و«كلما» العربية ظرف شرط يكفيه ورود واحد.
+  en: «كلما ... كلما» copies English the more ... the more; Arabic «كلما» is a conditional adverb that needs to appear once.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)كلما\s+[^.،؛؟!\n]{1,40}،?\s+كلما\s+(?:زاد|زادت|قل|قلت|ارتفع|ارتفعت|انخفض|انخفضت|كثر|كثرت|كان|كانت|تحسن|تحسنت|أصبح|أصبحت|ازداد|ازدادت|نجح|نجحت|ضعف|ضعفت)(?!\w)
+  note: Flags a second «كلما» within the same clause before a verb of change or being. Two separate «كلما» sentences, each with its own answer, and «كَلِمًا» (words), are not flagged.
+examples:
+- bad: كلما اجتهدت كلما نجحت
+  good: كلما اجتهدت نجحت
+- bad: كلما زاد عدد الفروع، كلما زادت التكاليف
+  good: كلما زاد عدد الفروع زادت التكاليف
+- bad: كلما كان التقرير أقصر كلما كان أوضح
+  good: كلما قصر التقرير كان أوضح
+exceptions:
+- جملتان مستقلتان بـ«كلما»، لكل منهما جوابها («أحنّ إليكم كلما هبّت الريح، وأذكركم كلما غاب النجم»).
+evidence:
+- kind: academy
+  text: كُلَّما ارتقت الأمة ازدهرت فنونها [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «كلما ... كلما»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/616
+  note:
+    ar: معجم الصواب يرفض تكرار «كلما» ويجعل الجواب بلا «كلما» هو الفصيح.
+    en: Rejects repeated «كلما» and ranks the answer without it as correct.
+- kind: quran
+  text: كُلَّمَآ أَضَآءَ لَهُم مَّشَوْا۟ فِيهِ
+  source: سورة البقرة 20
+  note:
+    ar: «كلما» في التنزيل تدخل على الشرط وحده.
+    en: In the Quran «كلما» introduces the condition only.
+added: '2026-11-06'

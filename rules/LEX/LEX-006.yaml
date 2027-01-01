@@ -1,0 +1,46 @@
+id: LEX-006
+title:
+  ar: عبارات المجاملة المترجمة
+  en: Translated courtesy formulas
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: استعمل صيغ التحية والشكر والوداع العربية، ولا تترجم الصيغ الإنجليزية حرفيًا.
+  en: Use Arabic greeting, thanking and farewell formulas instead of literal translations of English ones.
+rationale:
+  ar: «يرسل تحياته» و«سعيد بلقائك» نقل لـ «sends his regards» و«nice to meet you»، وللعربية صيغها.
+  en: «يرسل تحياته» and «سعيد بلقائك» translate sends his regards and nice to meet you; Arabic has its own formulas.
+detect:
+  kind: lexical
+  patterns:
+  - يرسل\s+تحياته
+  - سعيد\s+ب(?:لقائك|معرفتك)
+  - أراك\s+لاحق
+  - (?<!\w)آسف\s+(?:لك|لكم|لأجلك|لأجلكم)(?!\w)
+  note: The religious formulas are one native option; plain «شكرًا لك» is equally native.
+examples:
+- bad: فلان يرسل تحياته
+  good: فلان يُقرئك السلام
+- bad: سعيد بلقائك
+  good: حيّاك الله
+- bad: أراك لاحقًا
+  good: في حفظ الله
+- bad: أنا آسف لك على ما حدث
+  good: يؤسفني ما أصابك
+evidence:
+- kind: academy
+  text: أَقرِئ محمدًا السلامَ [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «أقرئ ... السلام»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/74
+  note:
+    ar: «أقرئه السلام» صيغة عربية فصيحة لإبلاغ التحية.
+    en: «أقرئه السلام» is an eloquent Arabic way to pass on greetings.
+- kind: prose
+  text: إن أبي يقرئك السلام
+  source: معجم الصواب اللغوي، مدخل «أقرئ ... السلام»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/74
+  note:
+    ar: شاهد قديم على الصيغة التي توصي بها القاعدة بدل «يرسل تحياته».
+    en: An old attestation of the form the rule recommends instead of «يرسل تحياته».
+added: '2026-11-06'

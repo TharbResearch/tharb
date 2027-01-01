@@ -1,0 +1,45 @@
+id: PUN-002
+title:
+  ar: المسافات حول علامات الترقيم
+  en: Spacing around punctuation
+category: PUN
+severity: error
+scope: [all]
+statement:
+  ar: ألصق «،» و«؛» و«؟» والنقطتين بالكلمة التي قبلها دون فراغ، ثم اترك فراغًا واحدًا بعد العلامة.
+  en: «،», «؛», «؟» and the colon attach to the preceding word with no space, followed by one space.
+rationale:
+  ar: الفراغ قبل العلامة يفصلها عن كلمتها وقد يُنزلها إلى أول السطر.
+  en: A space before the mark detaches it from its word and can push it to the start of the next line.
+detect:
+  kind: pattern
+  patterns:
+  - \s[،؛؟:]
+  - '[،؛](?=[^\s»])'
+examples:
+- bad: حفظ ، تعديل
+  good: حفظ، تعديل
+- bad: هل أنت متأكد ؟
+  good: هل أنت متأكد؟
+- bad: الملفات،المجلدات
+  good: الملفات، المجلدات
+- bad: 'الخطوة الأولى : الربط'
+  good: 'الخطوة الأولى: الربط'
+exceptions:
+- النقطتان في الوقت والنسب (09:00، 3:1).
+evidence:
+- kind: academy
+  text: منها ما لا يجوز وضعه مطلقا في أوّل السطر ولا في أول الكلام
+  source: أحمد زكي باشا، «الترقيم في اللغة العربية» (1913)، تنبيهات أساسية
+  url: https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85_%D9%81%D9%8A_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+  note:
+    ar: العلامة لا تقع في أول السطر، والفراغ قبلها قد يدفعها إليه.
+    en: A mark must never start a line, and a space before it can push it there.
+- kind: grammar
+  text: 'لا يجوز وضع علامة من علامات الترقيم في أول السطر: إلا علامة التنصيص والقوسين'
+  source: عبد العليم إبراهيم، «الإملاء والترقيم في الكتابة العربية»
+  url: https://usul.ai/t/alimlaa-waltrqym-fy-alktabh-alarbyh/102
+  note:
+    ar: يمنع كتاب الإملاء أن تبدأ علامة الترقيم سطرًا. التصاقها بما قبلها يحمي من ذلك.
+    en: The spelling manual forbids a punctuation mark at the start of a line, which the rule protects.
+added: '2026-11-06'

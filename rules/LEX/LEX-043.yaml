@@ -1,0 +1,23 @@
+id: LEX-043
+title:
+  ar: «اقتصادي» لمال الفرد
+  en: «اقتصادي» for one's own money
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: صِف مال الفرد بـ«ضيق ذات اليد» و«الحال المالية»، لا بـ«أسباب اقتصادية» و«وضعه الاقتصادي».
+  en: Describe a person's money with «ضيق ذات اليد» or «الحال المالية», not «أسباب اقتصادية» or «وضعه الاقتصادي».
+rationale:
+  ar: «الاقتصاد» تدبير المعاش في الدولة والسوق، ونسبة مال الفرد إليه نقل لـ «economic reasons».
+  en: «اقتصاد» is about the state and the market; attaching a person's money to it copies «economic reasons».
+detect:
+  kind: judgment
+examples:
+- bad: ترك الدراسة لأسباب اقتصادية
+  good: ترك الدراسة لضيق ذات يده
+- bad: ساء وضعه الاقتصادي بعد الطلاق
+  good: ساءت حاله المالية بعد الطلاق
+exceptions:
+- اقتصاد البلد والسوق («أسباب اقتصادية لتراجع الصادرات»).
+added: '2026-11-19'

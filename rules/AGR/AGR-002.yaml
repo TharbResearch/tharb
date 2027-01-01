@@ -1,0 +1,40 @@
+id: AGR-002
+title:
+  ar: إعراب المثنى بموقعه
+  en: Case of the dual by position
+category: AGR
+severity: error
+scope: [all]
+statement:
+  ar: اكتب المثنى مرفوعًا بالألف («ملفان») مبتدأً وفاعلًا وخبرًا، ومنصوبًا ومجرورًا بالياء («ملفين») مفعولًا وبعد حرف الجر.
+  en: The dual takes «ـان» as subject or predicate («ملفان») and «ـين» as object or after a preposition («ملفين»).
+rationale:
+  ar: تثبيت نصوص الواجهات صيغةً واحدة للمثنى في كل المواضع يوقعها في الخطأ في نصفها.
+  en: Interface strings often freeze one dual form for every position, so half the uses are wrong.
+detect:
+  kind: judgment
+  note: Requires the grammatical position of the dual.
+examples:
+- bad: حذفنا تطبيقان
+  good: حذفنا تطبيقين
+- bad: قبل دقيقتان
+  good: قبل دقيقتين
+- bad: بقي ملفين
+  good: بقي ملفان
+- bad: يعمل خادمين
+  good: يعمل خادمان
+related: [NUM-004, NUM-005]
+evidence:
+- kind: quran
+  text: قَالَ رَجُلَانِ
+  source: سورة المائدة 23
+  note:
+    ar: جاء المثنى فاعلًا مرفوعًا بالألف.
+    en: The dual as subject takes «ـان».
+- kind: quran
+  text: وَٱضْرِبْ لَهُم مَّثَلًا رَّجُلَيْنِ جَعَلْنَا لِأَحَدِهِمَا جَنَّتَيْنِ
+  source: سورة الكهف 32
+  note:
+    ar: جاء المثنى منصوبًا بالياء مفعولًا في «رجلين» و«جنتين».
+    en: The dual as object takes «ـين» in «رجلين» and «جنتين».
+added: '2026-11-06'

@@ -1,0 +1,37 @@
+id: MIC-001
+title:
+  ar: المصدر للأزرار وعناوين الإجراءات
+  en: Verbal nouns for buttons and action titles
+category: MIC
+severity: style
+report: house
+scope: [ui]
+statement:
+  ar: اكتب الأزرار وعناوين الإجراءات في واجهات البرامج بالمصدر («حفظ»، «تعديل»، «تسجيل الدخول»)، لا بفعل الأمر.
+  en: Buttons and action titles in software interfaces use the verbal noun («حفظ», «تعديل», «تسجيل الدخول»), not the imperative.
+rationale:
+  ar: في عُرف الواجهات العربية يسمّي الزر الإجراء بمصدره ولا يأمر المستخدم به.
+  en: The verbal noun names the action instead of ordering the user; it is the Arabic interface convention.
+detect:
+  kind: judgment
+  note: Needs to know the string is a button or title.
+examples:
+- bad: احفظ
+  good: حفظ
+- bad: عدّل الملف
+  good: تعديل الملف
+- bad: سجّل دخولك إلى حسابك
+  good: تسجيل الدخول إلى حسابك
+exceptions:
+- أزرار الدعوة في الإعلانات والرسائل («اشترك الآن»، «اقرأ المزيد»).
+- التلميحات والإرشادات داخل الحقول، لأنها بفعل الأمر (MIC-002).
+related: [MIC-002]
+evidence:
+- kind: grammar
+  text: '"المصدر: اسم ما سوى الزمان من مدلولي الفعل" أي: اسم الحدث؛ لأن الفعل يدل على الحدث والزمان؛ فما سوى الزمان من المدلولين هو الحدث'
+  source: شرح الأشموني لألفية ابن مالك، باب المفعول المطلق
+  url: https://shamela.ws/book/11742/458
+  note:
+    ar: يعرّف الأشمونيُّ المصدرَ بأنه اسمُ الحدث لا اسمُ الزمان. فالمصدر يسمّي الإجراءَ نفسَه كما ينبغي لاسم الزر.
+    en: Al-Ashmuni defines the masdar as the name of the event, stripped of time; a button label wants exactly that name for the action.
+added: '2026-11-06'

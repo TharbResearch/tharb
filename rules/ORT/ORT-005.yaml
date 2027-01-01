@@ -1,0 +1,44 @@
+id: ORT-005
+title:
+  ar: همزة القطع
+  en: The hamza of a cut alif
+category: ORT
+severity: error
+scope: [all]
+statement:
+  ar: اكتب همزة القطع على الألف أو تحتها («أسلوب»، «الأخطاء»، «إلى»، «إن» و«أن»)، ولا تكتبها في ألف الوصل («اسم»، «استخدام»، «الاستعلام»).
+  en: Write the hamza of a cut alif above or below it («أسلوب», «الأخطاء», «إلى», «إن», «أن»), and never on a connecting alif («اسم», «استخدام», «الاستعلام»).
+rationale:
+  ar: الهمزة تفرّق بين الكلمات («إن» الشرطية و«أن» المصدرية) وتدل على النطق الصحيح.
+  en: The hamza separates words («إن» against «أن») and shows the right pronunciation.
+detect:
+  kind: judgment
+  note: Many edited texts drop or normalise hamzas, so this is left to the judge.
+examples:
+- bad: نعتذر عن الاخطاء في اسلوب العرض
+  good: نعتذر عن الأخطاء في أسلوب العرض
+- bad: إستخدم إسمك الكامل
+  good: استخدم اسمك الكامل
+evidence:
+- kind: grammar
+  text: الهمزة في كلمات «اثنان»، «ابن»، «امرأة»، «اثنين»، «اسم» همزة وصل تسقط في الرسم وفي النطق إذا لم يُبتدأ بها.
+  source: 'معجم الصواب اللغوي، مدخل 662: كتابة همزة الوصل همزة قطع في بعض الكلمات'
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/961
+  note:
+    ar: يرفض المعجم كتابة «الإسم» بهمزة قطع.
+    en: The dictionary rejects writing «الإسم» with a cut hamza.
+- kind: grammar
+  text: 'أن تقعَ أوَّلَ الكلمةِ، نحو: (أَكْتُبُ، أَحمد، أَفْضَل، أَرحام)، فتُكتَبُ دائمًا على ألفٍ.'
+  source: المنهاج المختصر في علمي النحو والصرف، عبد الله الجديع، قواعد في الإملاء
+  url: https://usul.ai/ms/t/the-concise-methodology-in-the-sciences-of-grammar-and-morphology/175
+  note:
+    ar: يقرر الكتاب كتابة همزة القطع في أول الكلمة على الألف.
+    en: The book rules that a word-initial cut hamza is always written on the alif.
+- kind: prose
+  text: الصحيح كتابة كلمة (اختبار) بهمزة وصل؛ لأنها من الفعل الخماسي اختَبَرَ.
+  source: موقع موضوع، مقالة «الأخطاء الشائعة في اللغة العربية»
+  url: https://mawdoo3.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1_%D8%A7%D9%84%D8%B4%D8%A7%D8%A6%D8%B9%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9
+  note:
+    ar: تعد المقالة «إختبار» خطأ وتعلل ذلك بأنه من الفعل الخماسي فهمزته همزة وصل.
+    en: The article marks «إختبار» as an error because it comes from a five-letter verb, so its hamza is a connecting one.
+added: '2026-11-06'

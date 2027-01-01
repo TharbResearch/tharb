@@ -1,0 +1,37 @@
+id: LEX-040
+title:
+  ar: «بعيدًا» بعد أفعال الإعراض
+  en: «بعيدًا» after verbs of turning away
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: 'اكتب «عن» بعد فعل الإعراض: «صرف وجهه عنها» دون «بعيدًا».'
+  en: 'Turn-away verbs take «عن»: «صرف وجهه عنها», without adding «بعيدًا».'
+rationale:
+  ar: «أدار وجهه بعيدًا» نقل لـ «turned his face away».
+  en: «أدار وجهه بعيدًا» copies «turned his face away».
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)(?:أدار|أدارت|يدير|تدير|أشاح|أشاحت|حول|حولت)\s+(?:وجهه|وجهها|نظره|نظرها|بصره|بصرها|عينيه|عينيها)\s+بعيدا(?!\w)
+  note: Flags a turning verb, a face or gaze, and «بعيدًا».
+examples:
+- bad: أدار وجهه بعيدًا عنها
+  good: صرف وجهه عنها
+- bad: حوّلت نظرها بعيدًا عن الشاشة
+  good: صرفت نظرها عن الشاشة
+evidence:
+- kind: prose
+  text: وإن أخرج شيئا من فيه صرف وجهه عن الطعام وأخذه بيساره
+  source: إحياء علوم الدين/كتاب آداب الأكل/الباب الثاني
+  note:
+    ar: يجيء «صرف وجهه عن» في الكتاب بغير زيادة.
+    en: The book has صرف وجهه عن with no addition after it.
+- kind: quran
+  text: وَأَعْرِضْ عَنِ ٱلْجَٰهِلِينَ
+  source: سورة الأعراف 199
+  note:
+    ar: يجيء «أعرض» مع «عن» في التنزيل.
+    en: The mushaf joins أعرض with عن.
+added: '2026-11-19'

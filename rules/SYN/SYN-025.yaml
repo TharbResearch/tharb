@@ -1,0 +1,45 @@
+id: SYN-025
+title:
+  ar: الواو قبل جملة الصلة النعتية
+  en: «و» before a relative clause that describes the noun
+category: SYN
+severity: calque
+scope: [all]
+statement:
+  ar: الاسم الموصول الذي يصف ما قبله لا تسبقه الواو؛ اكتب «التحديث الجديد الذي يدعم التصدير» لا «والذي يدعم».
+  en: A relative clause that describes the noun before it takes no «و»; write «التحديث الجديد الذي يدعم التصدير», not «والذي يدعم».
+rationale:
+  ar: الواو هنا نقل لفاصلة «, which» الإنجليزية يوهم أن الصلة معطوفة على شيء قبلها.
+  en: The «و» copies the comma of English ", which" and makes the clause look coordinated with something before it.
+detect:
+  kind: judgment
+  note: «والذين» after a definite noun often starts a new coordinated subject («الله والذين آمنوا»), so only the judge can tell a describing clause from a coordinated one.
+examples:
+- bad: أطلقنا التحديث الجديد والذي يدعم التصدير
+  good: أطلقنا التحديث الجديد الذي يدعم التصدير
+- bad: زرنا المعرض الدولي والذي افتُتح أمس
+  good: زرنا المعرض الدولي الذي افتُتح أمس
+exceptions:
+- عطف صلة على صلة سابقة لموصوف واحد («الذي خلق فسوّى والذي قدّر فهدى»).
+evidence:
+- kind: academy
+  text: أحد إنجازاتك القديمة التي تمتد لعدة أجيال [فصيحة]
+  source: معجم الصواب اللغوي، مدخل «زيادة الواو قبل الاسم الموصول»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/931
+  note:
+    ar: معجم الصواب يجعل الموصول بلا واو هو الأفصح.
+    en: Ranks the relative clause without «و» as most eloquent.
+- kind: academy
+  text: الاسم الموصول «الذي» وصف لسوق القاهرة الدولي، والصفة لا تعطف على الموصوف
+  source: معجم الصواب اللغوي، مدخل «منع زيادة الواو قبل الاسم الموصول»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/973
+  note:
+    ar: معجم الصواب ينص على أن الصفة لا تعطف على موصوفها.
+    en: States that an adjective is not conjoined to the noun it describes.
+- kind: quran
+  text: وَٱلَّذِى قَدَّرَ فَهَدَىٰ
+  source: سورة الأعلى 3
+  note:
+    ar: عطف صلة على صلة لموصوف واحد أسلوب قرآني تستثنيه القاعدة.
+    en: Conjoining one relative clause to another for the same referent is Quranic, as the exception says.
+added: '2026-11-06'

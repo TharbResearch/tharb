@@ -1,0 +1,39 @@
+id: ORT-004
+title:
+  ar: التاء المربوطة والهاء والألف المقصورة والياء
+  en: Ta marbuta against ha, alif maqsura against ya
+category: ORT
+severity: error
+scope: [all]
+statement:
+  ar: اكتب التاء المربوطة بنقطتين في آخر الاسم المؤنث («فاطمة»، «مدرسة»)، والهاء في الضمير («منه»، «فيه»)، والألف المقصورة بلا نقطتين («على»، «مستشفى»)، والياء بنقطتين («في»، «الذي»).
+  en: Write ta marbuta with its dots on feminine nouns («فاطمة», «مدرسة») and ha on the pronoun («منه», «فيه»); write alif maqsura without dots («على», «مستشفى») and ya with them («في», «الذي»).
+rationale:
+  ar: تشيع في الكتابة السريعة وبعض لوحات المفاتيح عادة الخلط بين هذه الحروف، مع أنه يغيّر الكلمة أحيانًا («على» و«علي»).
+  en: Mixing these is a habit of fast typing and some keyboards, and sometimes changes the word («على» against the name «علي»).
+detect:
+  kind: judgment
+  note: A pattern cannot tell the preposition «على» from the name «علي», or a pronoun from a feminine ending, without reading the sentence.
+examples:
+- bad: أرسلت الملف الي المدرسه
+  good: أرسلت الملف إلى المدرسة
+- bad: لم أجد فية شيئًا
+  good: لم أجد فيه شيئًا
+- bad: اضغط علي الزر
+  good: اضغط على الزر
+evidence:
+- kind: grammar
+  text: 'إذا كانت مسبوقةً بثلاثةِ أحرُفٍ فأكثَر كُتِبَت مقصورةً، نحو: (حُبْلى، جُمادَى، مُسْتَشْفى)'
+  source: المنهاج المختصر في علمي النحو والصرف، عبد الله الجديع، قواعد في الإملاء
+  url: https://usul.ai/ms/t/the-concise-methodology-in-the-sciences-of-grammar-and-morphology/178
+  note:
+    ar: يقرر الكتاب كتابة الألف المتطرفة بعد ثلاثة أحرف ياءً غير منقوطة كما في «مستشفى».
+    en: The book rules that a final alif after three or more letters is written as alif maqsura, as in «مستشفى».
+- kind: grammar
+  text: 'وقد اسْتُثْنِيَت الكلماتُ التَّالية: إِلى، عَلى، بَلى، حتَّى، أَنَّى، مَتَى.'
+  source: المنهاج المختصر في علمي النحو والصرف، عبد الله الجديع، قواعد في الإملاء
+  url: https://usul.ai/ms/t/the-concise-methodology-in-the-sciences-of-grammar-and-morphology/179
+  note:
+    ar: يستثني الكتاب «إلى» و«على» فتُكتبان بالألف المقصورة.
+    en: The book names «إلى» and «على» as exceptions written with alif maqsura.
+added: '2026-11-06'

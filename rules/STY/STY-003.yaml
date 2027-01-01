@@ -1,0 +1,29 @@
+id: STY-003
+title:
+  ar: الكشف المثير
+  en: Hype reveals
+category: STY
+severity: style
+scope: [marketing, spoken, ui]
+statement:
+  ar: لا تبنِ النص على سؤال يعقبه كشف بعلامة تعجب («والأجمل؟ ...!»، «تقارير بطيئة؟ انسَها!»). قل المعنى بجملة خبرية هادئة.
+  en: Do not build copy on a question followed by an exclaimed reveal («والأجمل؟ ...!», «تقارير بطيئة؟ انسَها!»); state the point plainly.
+rationale:
+  ar: السؤال المصطنع ثم التعجب يستعجل انفعال القارئ قبل أن يعطيه خبرًا.
+  en: The staged question and exclamation push for a reaction before giving the reader any news.
+detect:
+  kind: pattern
+  patterns:
+  - ؟\s*[^؟\n]*!
+  - (?<!\w)و?(?:الأجمل|الأفضل|المفاجأة)\s*؟
+examples:
+- bad: والأجمل؟ الدخول مجاني!
+  good: الدخول مجاني
+- bad: طوابير طويلة؟ انسَها!
+  good: تُحجز التذكرة مسبقًا فلا انتظار عند الباب
+- bad: تبحث عن الراحة؟ احجز الآن!
+  good: الحجز مفتوح حتى نهاية الشهر
+exceptions:
+- العنوان الذي يأتي سؤالًا ولا يعقبه كشف بعلامة تعجب.
+- السؤال يعقبه تعجب في النثر والشعر إذا جاء التعجب من المعنى نفسه لا من كشف ترويجي.
+added: '2026-11-06'

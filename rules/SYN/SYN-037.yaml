@@ -1,0 +1,30 @@
+id: SYN-037
+title:
+  ar: تقديم ظرف فيه ضمير يعود على متأخر
+  en: A fronted phrase whose pronoun points ahead
+category: SYN
+severity: calque
+scope: [editorial, marketing]
+statement:
+  ar: 'قدّم الفاعل ثم يأتي الظرف: «أشاد المدير بموظفيه في كلمته»، لا «في كلمة له، أشاد المدير بموظفيه».'
+  en: Put the subject first and the phrase after it; write «أشاد المدير بموظفيه في كلمته», not «في كلمة له، أشاد المدير بموظفيه».
+rationale:
+  ar: الضمير يعود على مذكور قبله. وتقديم الظرف بضمير لم يُذكر صاحبه بعد قالب منقول من صدر الخبر الإنجليزي.
+  en: A pronoun refers back to something already named; fronting a phrase whose pronoun has no antecedent yet copies the English news lead.
+detect:
+  kind: judgment
+  note: Needs to know whether the pronoun's referent comes later in the sentence.
+examples:
+- bad: في كلمة له أمام الموظفين، أشاد المدير بجهودهم
+  good: أشاد المدير بجهود الموظفين في كلمته أمامهم
+- bad: في تصريح لها أمس، أكدت الوزارة الموعد
+  good: أكدت الوزارة الموعد في تصريحها أمس
+evidence:
+- kind: grammar
+  text: والظاهر أن الضمير في {لَهُمْ} عائد على أقرب مذكور وهو {أَشْقَـٰهَا}
+  source: تفسير البحر المحيط (أبو حيان)، سورة الشمس
+  url: https://ar.wikisource.org/wiki/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A3%D8%A8%D9%8A_%D8%AD%D9%8A%D8%A7%D9%86_%D8%A7%D9%84%D8%BA%D8%B1%D9%86%D8%A7%D8%B7%D9%8A/%D8%B3%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B4%D9%85%D8%B3
+  note:
+    ar: يجعل أبو حيان الضمير عائدًا على أقرب مذكور قبله. فالضمير يرجع إلى مذكور لا إلى متأخّر عنه.
+    en: Abu Hayyan takes the pronoun to refer back to the nearest noun mentioned before it.
+added: '2026-11-06'

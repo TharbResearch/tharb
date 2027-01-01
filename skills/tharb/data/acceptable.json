@@ -1,0 +1,1378 @@
+[
+ {
+  "id": "AGR-003",
+  "title": {
+   "ar": "مطابقة النعت السببي",
+   "en": "Agreement of the causal adjective"
+  },
+  "ar": "النعت السببي المنسوب جمعًا سالمًا («بقوم قرشيين آباؤهم») جوّزه الخليل، ونقله سيبويه.",
+  "en": "A nisba adjective used as a causal adjective in the sound plural («بقوم قرشيين آباؤهم») was allowed by al-Khalil, as Sibawayh reports.",
+  "evidence": [
+   {
+    "kind": "grammar",
+    "text": "مررت برجل حسنين أبواه ومررت بقوم قرشيين آباؤهم",
+    "source": "الكتاب (سيبويه)",
+    "note": {
+     "ar": "نعت منسوب على جمع سالم: «قرشيين آباؤهم»، ونقل سيبويه الكلام عن الخليل.",
+     "en": "Sibawayh transmits from al-Khalil: «مررت بقوم قرشيين آباؤهم», the nisba adjective standing in the sound plural with its noun."
+    }
+   }
+  ]
+ },
+ {
+  "id": "AGR-005",
+  "title": {
+   "ar": "«قطّ» مع المستقبل",
+   "en": "«قط» with the future"
+  },
+  "ar": "لا يقتصر «قطّ» على الماضي. استعماله مع المستقبل المنفي («لن تيأس من شيء قط») قديم في «العقد الفريد» وفي الشعر.",
+  "en": "«قطّ» with a negated future («لن تيأس من شيء قط») is classical, in «العقد الفريد» and in verse; it is not confined to the past.",
+  "evidence": [
+   {
+    "kind": "prose",
+    "text": "فإنك لن تيأس من شيء قط إلا أغناك الله عنه",
+    "source": "العقد الفريد (ابن عبد ربه)",
+    "note": {
+     "ar": "مجيء «قط» هنا مع الفعل المستقبل المنفي «لن تيأس» دليل على أنها لا تختص بالماضي.",
+     "en": "Here «قط» follows the negated future «لن تيأس», so it is not confined to the past."
+    }
+   },
+   {
+    "kind": "verse",
+    "text": "لغير حبيب قط لن أتذللا",
+    "source": "شعر قديم، مطلع القصيدة «دعوتك لما أن بدت لي حاجة»",
+    "note": {
+     "ar": "بيت قديم يقول: «لغير حبيب قط لن أتذللا»، و«قط» مع المستقبل المنفي كما في النثر.",
+     "en": "An old line joins «قط» to the negated future «لن أتذللا», the same classical use."
+    }
+   }
+  ]
+ },
+ {
+  "id": "AGR-006",
+  "title": {
+   "ar": "«أحد» و«إحدى» مع الجمع بالألف والتاء",
+   "en": "«أحد» and «إحدى» before a plural in -ات"
+  },
+  "ar": "«إحدى الحسنيين» قرآنية وجارية على القاعدة. «الحسنيين» مثنى «الحسنى» وهي مؤنثة. لا تُصحَّح إلى «أحد الحسنيين».",
+  "en": "«إحدى الحسنيين» is Quranic and follows the rule. «الحسنيين» is the dual of the feminine «الحسنى», so it is not corrected to «أحد الحسنيين».",
+  "evidence": [
+   {
+    "kind": "quran",
+    "text": "قُلْ هَلْ تَرَبَّصُونَ بِنَآ إِلَّآ إِحْدَى ٱلْحُسْنَيَيْنِ",
+    "source": "سورة التوبة 52",
+    "note": {
+     "ar": "جاءت «إِحْدَى» قبل «ٱلْحُسْنَيَيْنِ»، ومفردها «الحسنى» مؤنث.",
+     "en": "The Quran reads «إِحْدَى» before «ٱلْحُسْنَيَيْنِ», whose singular «الحسنى» is feminine."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "والقائم به من الشخص والأمة بين إحدى الحسنيين دائما إما النصر والظفر وإما الشهادة والجنة",
+    "source": "السياسة الشرعية في إصلاح الراعي والرعية (ابن تيمية)",
+    "note": {
+     "ar": "ابن تيمية يكتب «إحدى الحسنيين» كما في الآية، ومفردها «الحسنى» مؤنث.",
+     "en": "Ibn Taymiyya writes «إحدى الحسنيين» in his own prose: the Quranic usage, with the feminine singular «الحسنى»."
+    }
+   }
+  ]
+ },
+ {
+  "id": "AGR-008",
+  "title": {
+   "ar": "«لا زال» في الإخبار",
+   "en": "«لا زال» in a statement"
+  },
+  "ar": "يرد «لا زال» في الإخبار في الشعر القديم («ولا زلنا كما كنا نكون»). أجاز بعض العلماء كذلك دخول «لا» على الماضي.",
+  "en": "«لا زال» to state a continuing state («ولا زلنا كما كنا نكون») is in old verse, and some scholars allowed «لا» with the past verb.",
+  "evidence": [
+   {
+    "kind": "verse",
+    "text": "ولا زلنا كما كنا نكون",
+    "source": "شعر قديم، مطلع القصيدة «ألا أبلغ أبا قيس رسولا»",
+    "note": {
+     "ar": "شعر قديم: «ولا زلنا كما كنا نكون»، إخبار عن بقاء الحال بـ«لا» والفعل الماضي «زال».",
+     "en": "An old line reports an unbroken state: «ولا زلنا كما كنا نكون», with «لا» and the past verb «زال»."
+    }
+   }
+  ]
+ },
+ {
+  "id": "AGR-012",
+  "title": {
+   "ar": "الفعل المعتل بعد الجازم",
+   "en": "A weak verb after a jussive particle"
+  },
+  "ar": "إثبات حرف العلة بعد «لم» في المثنى وجمع المذكر («لم يكونا»، «لم يكونوا») هو الصواب القرآني، والقاعدة في المفرد («لم يكن»).",
+  "en": "Keeping the weak letter after «لم» in the dual and the masculine plural («لم يكونا», «لم يكونوا») is the Quranic norm; the rule is about the singular («لم يكن»).",
+  "evidence": [
+   {
+    "kind": "quran",
+    "text": "فَإِن لَّمْ يَكُونَا رَجُلَيْنِ فَرَجُلٌ وَٱمْرَأَتَانِ",
+    "source": "سورة البقرة 282",
+    "note": {
+     "ar": "في آية الدَّين: حرف العلة ثابت في «لَّمْ يَكُونَا» على المثنى لأن الأجوف المجزوم متصل بألف الاثنين.",
+     "en": "In the verse of debt the jussive hollow verb takes the dual ending and keeps its weak letter: «لَّمْ يَكُونَا»."
+    }
+   },
+   {
+    "kind": "quran",
+    "text": "أَفَلَمْ يَكُونُوا۟ يَرَوْنَهَا",
+    "source": "سورة الفرقان 40",
+    "note": {
+     "ar": "جمع المذكر كذلك في آية الفرقان: حرف العلة ثابت في «أَفَلَمْ يَكُونُوا۟» لأن واو الجماعة ملحقة بالأجوف.",
+     "en": "The masculine plural does the same in al-Furqan: «أَفَلَمْ يَكُونُوا۟» keeps the weak letter after the jussive."
+    }
+   },
+   {
+    "kind": "quran",
+    "text": "وَبَدَا لَهُم مِّنَ ٱللَّهِ مَا لَمْ يَكُونُوا۟ يَحْتَسِبُونَ",
+    "source": "سورة الزمر 47",
+    "note": {
+     "ar": "وشاهد ثالث في آية الزمر: حرف العلة ثابت بعد الجزم في «لَمْ يَكُونُوا۟» على جمع المذكر.",
+     "en": "A third instance in al-Zumar: «لَمْ يَكُونُوا۟» likewise keeps the weak letter after «لم»."
+    }
+   }
+  ]
+ },
+ {
+  "id": "AGR-013",
+  "title": {
+   "ar": "اسم المفعول بلا حرف الجر الذي يتعدى به فعله",
+   "en": "A passive participle without its verb's preposition"
+  },
+  "ar": "«موثوق» بلا به مصطلح قديم في الجرح والتعديل («رجال إسناده موثوقون»).",
+  "en": "Bare «موثوق» is the classical term of hadith criticism («رجال إسناده موثوقون»).",
+  "evidence": [
+   {
+    "kind": "dictionary",
+    "text": "وهي موثوق بها وهم موثوق",
+    "source": "لسان العرب، مادة وثق",
+    "note": {
+     "ar": "في مادة «وثق»: «وهي موثوق بها وهم موثوق»، والجمع «موثوق» بلا «به».",
+     "en": "In the entry of «وثق» the forms run «وهي موثوق بها وهم موثوق»: the plural «موثوق» with no «به»."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "ورجال إسناده موثوقون وصححه بن حبان والحاكم",
+    "source": "تعجيل المنفعة بزوائد رجال الأئمة الأربعة",
+    "note": {
+     "ar": "مصطلح الرجال: «ورجال إسناده موثوقون»، جمع «موثوق» خبرًا بلا «به» في الكلام القديم.",
+     "en": "In the old scholars' formula «رجال إسناده موثوقون», the bare plural participle serves as predicate, with no به."
+    }
+   }
+  ]
+ },
+ {
+  "id": "AGR-014",
+  "title": {
+   "ar": "صيغ مشتقة من أفعال غير مستعملة",
+   "en": "Forms derived from verbs that are not used"
+  },
+  "ar": "«مصان» بمعنى اللئيم و«مباع» من «باع» كلمتان قديمتان، والقاعدة في «مصانة» و«مباعة» بمعنى المصون والمبيع.",
+  "en": "«مصان» meaning a mean man and «مباع» from «باع» are old words; the rule is about «مصانة» and «مباعة» for «مصون» and «مبيع».",
+  "evidence": [
+   {
+    "kind": "grammar",
+    "text": "وفي مباع مبايع لأنه من البيع",
+    "source": "المقتضب (ابن جني)",
+    "note": {
+     "ar": "ابن جني يثبت الكلمة وجمعها: «وفي مباع مبايع لأنه من البيع».",
+     "en": "Ibn Jinni treats «مباع» as a living word with its plural «مبايع», derived from «البيع»."
+    }
+   },
+   {
+    "kind": "grammar",
+    "text": "وقشوان: القليل اللحم ومصان: اللئيم",
+    "source": "المزهر (السيوطي)",
+    "note": {
+     "ar": "«المزهر» يسرد صفات الرجال: «وقشوان: القليل اللحم ومصان: اللئيم»، و«مصان» وصف قديم بمعنى اللئيم.",
+     "en": "In a list of epithets: «مصان: اللئيم», so «مصان» is an old word in the sense of a mean man."
+    }
+   },
+   {
+    "kind": "dictionary",
+    "text": "ورجل مكان: مثل مصان وملجان",
+    "source": "لسان العرب، مادة مهق",
+    "note": {
+     "ar": "في اللسان: «ورجل مكان: مثل مصان وملجان»، فمصان لفظ قديم مستعمل في كلام العرب.",
+     "en": "Lisan al-Arab likens the name «مكان» to «مصان وملجان»: «مصان» an old word of the language."
+    }
+   }
+  ]
+ },
+ {
+  "id": "AGR-016",
+  "title": {
+   "ar": "صفات يستوي فيها المذكر والمؤنث",
+   "en": "Adjectives with one form for both genders"
+  },
+  "ar": "«عجوزة» في الحديث («العجوزة الكبيرة»)، و«صبورة» حكاها ثعلب.",
+  "en": "«عجوزة» is in the hadith («العجوزة الكبيرة») and «صبورة» is recorded by Tha'lab.",
+  "evidence": [
+   {
+    "kind": "hadith",
+    "text": "فيهم الشيخ العاصي والعجوزة الكبيرة والغلام",
+    "source": "مسند أحمد بن حنبل، مسند الأنصار",
+    "note": {
+     "ar": "في مسند أحمد: «فيهم الشيخ العاصي والعجوزة الكبيرة والغلام»، و«عجوزة» بتاء التأنيث.",
+     "en": "A hadith of the Musnad reads «العجوزة الكبيرة»: «عجوز» with the feminine ة."
+    }
+   },
+   {
+    "kind": "dictionary",
+    "text": "صبورة، بالهاء: مصبور للقتل؛ حكاه ثعلب",
+    "source": "لسان العرب، مادة صبر",
+    "note": {
+     "ar": "«لسان العرب» ينقل عن ثعلب «صبورة» بالهاء، أي المصبور للقتل.",
+     "en": "Lisan al-Arab transmits from Tha'lab the form «صبورة» with ة, meaning: one held to be killed."
+    }
+   }
+  ]
+ },
+ {
+  "id": "AGR-018",
+  "title": {
+   "ar": "«أيها» مع المنادى المؤنث",
+   "en": "«أيها» with a feminine addressee"
+  },
+  "ar": "«أيها» مع المؤنث وردت في كلام العرب («يا أيها المرأة»، «أيها الأمة») وأجازها بعض النحاة، والمشهور «أيتها».",
+  "en": "«أيها» with a feminine noun occurs in old Arabic («يا أيها المرأة», «أيها الأمة») and some grammarians allowed it; «أيتها» is the common form.",
+  "evidence": [
+   {
+    "kind": "dictionary",
+    "text": "فقد يكون على قولك يا أيها المرأة ويا أيها النسوة",
+    "source": "لسان العرب، مادة أيا",
+    "note": {
+     "ar": "مادة أيا في اللسان تجيز «أي» على صيغة المذكر في «يا أيها المرأة ويا أيها النسوة» مع أن المخاطب مؤنث.",
+     "en": "Lisan al-Arab allows the vocative «يا أيها المرأة» and «يا أيها النسوة», masculine أي before feminine addressees."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "رحمة لكم أيها الأمة",
+    "source": "مختصر سيرة الرسول",
+    "note": {
+     "ar": "يُروى عن الحسن البصري: «رحمة لكم أيها الأمة»، و«أيها» على صيغة المذكر والمخاطبة مؤنثة.",
+     "en": "Hasan al-Basri is quoted: «رحمة لكم أيها الأمة», masculine «أيها» before the feminine noun «أمة»."
+    }
+   }
+  ]
+ },
+ {
+  "id": "LEX-022",
+  "title": {
+   "ar": "«فقط» في ذيل الكلام للحصر",
+   "en": "Trailing «فقط» for \"only\""
+  },
+  "ar": "«فقط» في آخر الكلام للحصر («في هذا الحرف فقط»، «عن الأزواج فقط») استعمال قديم في النثر العلمي والفقه.",
+  "en": "«فقط» at the end of a clause for restriction («في هذا الحرف فقط») is classical usage in scholarly and legal prose.",
+  "evidence": [
+   {
+    "kind": "dictionary",
+    "text": "قال الأصمعي لم أسمع فعلى في مذكر إلا في هذا الحرف فقط",
+    "source": "لسان العرب، مادة صعق",
+    "note": {
+     "ar": "الأصمعي يقفل جملته بـ«فقط»: «إلا في هذا الحرف فقط»، حصر تام في آخر الكلام.",
+     "en": "Al-Asma'i closes his sentence with a trailing «فقط»: he heard the pattern «فعلى» for a masculine in this word only."
+    }
+   },
+   {
+    "kind": "dictionary",
+    "text": "ليست مما تطلع عليها الشمس في وقت شروقها فقط أو في وقت غروبها فقط",
+    "source": "لسان العرب، مادة شنظ",
+    "note": {
+     "ar": "جملتان يختم كل واحدة منهما بـ«فقط» للحصر، والثانية معطوفة على الأولى.",
+     "en": "Two clauses each end with a restrictive «فقط», the second joined to the first by «أو»."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "فكان ظاهر الآية أن تمسك المعتدة في العدة عن الأزواج فقط",
+    "source": "رسالة الشافعي",
+    "note": {
+     "ar": "الشافعي يضع «فقط» في آخر الجملة فيحصر ما تمسك عنه المعتدة في الأزواج وحدهم.",
+     "en": "Al-Shafi'i ends the sentence with «فقط», restricting what the woman in her waiting period abstains from to husbands alone."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "وأما عند إرادة المذكر فقط فالتذكير وإثبات الهاء هو الأصل",
+    "source": "كتاب الأم (الشافعي)",
+    "note": {
+     "ar": "«عند إرادة المذكر فقط» فـ«فقط» في ذيل الجملة المحدودة ثم يأتي جواب «وأما».",
+     "en": "In «عند إرادة المذكر فقط» the trailing «فقط» closes the restricted clause before the «فـ» clause answers it."
+    }
+   },
+   {
+    "kind": "verse",
+    "text": "وقل غريب ما روى راو فقط",
+    "source": "المنظومة البيقونية (البيقوني)",
+    "note": {
+     "ar": "«وقل غريب ما روى راو فقط» في منظومة تعليمية، و«فقط» للحصر في آخر البيت.",
+     "en": "In the didactic poem, «فقط» closes the line at rhyme, restricting the report to what a single narrator told."
+    }
+   }
+  ]
+ },
+ {
+  "id": "LEX-028",
+  "title": {
+   "ar": "«يدين له بـ» بمعنى الفضل",
+   "en": "«يدين له بـ» for owing thanks"
+  },
+  "ar": "«يدين لـ» و«تدين لـ» بمعنى الخضوع («كلمة تدين لهم بها العرب»)، و«يدين بـ» بمعنى الاعتقاد («يدين بالاتحاد لا بالتوحيد»)، عربي أصيل. والقاعدة في «يدين له بـ» بمعنى الفضل.",
+  "en": "«يدين لـ» and «تدين لـ» for submitting («كلمة تدين لهم بها العرب»), and «يدين بـ» for holding a belief («يدين بالاتحاد لا بالتوحيد»), are classical; the rule is about «يدين له بـ» in the sense of owing credit.",
+  "evidence": [
+   {
+    "kind": "prose",
+    "text": "كلمة تدين لهم بها العرب",
+    "source": "الروضة الندية",
+    "note": {
+     "ar": "قول النبي لعمه أبي طالب في قريش: «كلمة تدين لهم بها العرب»، أي تخضع لهم بها؛ فالفعل هنا بمعنى الخضوع.",
+     "en": "The Prophet's words to Abu Talib about Quraysh: «كلمة تدين لهم بها العرب», that is, the Arabs submit to them by it: the verb here means to submit."
+    }
+   },
+   {
+    "kind": "verse",
+    "text": "أو ملحد بالاتحاد يدين لا بالتوحي",
+    "source": "النونية (ابن القيم)",
+    "note": {
+     "ar": "ابن القيم في النونية: «ملحد بالاتحاد يدين لا بالتوحيد»، أي يعتقد القول بالاتحاد لا التوحيد. والفعل «يدين بـ» بمعنى الاعتقاد. و«لا» فيه نافية. والشطر ينتهي في المصدر عند «بالتوحي». وتمام الكلمة «بالتوحيد».",
+     "en": "In Ibn al-Qayyim's Nooniyya, «ملحد بالاتحاد يدين لا بالتوحيد»: a heretic who professes the doctrine of union, not the oneness of God. The verb is «يدين بـ», holding a belief, and «لا» negates. The source breaks the line at «بالتوحي»; the word is «بالتوحيد»."
+    }
+   }
+  ]
+ },
+ {
+  "id": "LEX-039",
+  "title": {
+   "ar": "«هذا الأخير» للإحالة",
+   "en": "«هذا الأخير» for the latter"
+  },
+  "ar": "«هذا الأخير» و«هذه الأخيرة» للإحالة إلى آخر المذكورين استعمال أهل اللغة أنفسهم، في «لسان العرب» و«تهذيب التهذيب» و«المزهر».",
+  "en": "«هذا الأخير» and «هذه الأخيرة» for the last-mentioned are the usage of the lexicographers themselves, in «لسان العرب», «تهذيب التهذيب» and «المزهر».",
+  "evidence": [
+   {
+    "kind": "grammar",
+    "text": "وأظن هذه الأخيرة تصحيفا",
+    "source": "المزهر (السيوطي)",
+    "note": {
+     "ar": "السيوطي يعود إلى آخر لفظة ذكرها بقوله «وأظن هذه الأخيرة تصحيفا»: «هذه الأخيرة» تعود على آخر المذكور.",
+     "en": "Al-Suyuti turns back to the last term he listed with «هذه الأخيرة» and passes his own judgment on it."
+    }
+   },
+   {
+    "kind": "dictionary",
+    "text": "وحب؛ هذه الأخيرة إما أن تكون من الجمع العزيز، وإما أن تكون اسما للجمع",
+    "source": "لسان العرب، مادة حبب",
+    "note": {
+     "ar": "«هذه الأخيرة» في «لسان العرب» تعود على آخر جمع ذكر، وهو «حُبّ».",
+     "en": "After the plurals of «الحب», the lexicon says «وحب؛ هذه الأخيرة»: the phrase points to the last plural listed."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "قلت الذي يغلب على ظني أن هذا الأخير علي بن المديني والله سبحانه أعلم",
+    "source": "تهذيب التهذيب (ابن حجر)",
+    "note": {
+     "ar": "ابن حجر يرجّح اسمًا من أسماء مرشحة بقوله «أن هذا الأخير علي بن المديني»: «هذا الأخير» يعود على آخر اسمين ذُكرا.",
+     "en": "Ibn Hajar, weighing the candidate names for a narrator, says «أن هذا الأخير علي بن المديني»: the phrase points to the last name mentioned."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "ولا يستمعون هذا الأخير إلا في الفرط",
+    "source": "كتاب الاعتصام (الشاطبي)",
+    "note": {
+     "ar": "الشاطبي يذكر «سماع المنظور» ثم يقول «ولا يستمعون هذا الأخير»، فالأخير يعود على آخر السماعات المذكورة.",
+     "en": "Al-Shatibi names «سماع المنظور» and then says «ولا يستمعون هذا الأخير»: the phrase points back to the last kind of listening mentioned."
+    }
+   },
+   {
+    "kind": "verse",
+    "text": "أب أخ حم كذاك وهن؛ والنقص في هذا الأخير أحسن",
+    "source": "ألفية ابن مالك، في شرح ابن عقيل",
+    "note": {
+     "ar": "بيت من الألفية يعدد «أب أخ حم كذاك وهن» ثم يحكم على «هذا الأخير» من الأسماء المعدودة.",
+     "en": "A line of the Alfiyya lists «أب أخ حم كذاك وهن» and then judges «هذا الأخير», the last of the counted nouns."
+    }
+   }
+  ]
+ },
+ {
+  "id": "LEX-052",
+  "title": {
+   "ar": "«يبدو لي أنّ» بدل «أرى»",
+   "en": "«يبدو لي أنّ» for I think"
+  },
+  "ar": "«يبدو لي» و«بدا لي أنّ» لتقرير الرأي عربي أصيل، في كلام عمر و«التمهيد» لابن عبد البر وفي الشعر القديم.",
+  "en": "«يبدو لي» and «بدا لي أنّ» for an opinion are classical, in the words attributed to Umar, in Ibn Abd al-Barr's «التمهيد» and in old verse.",
+  "evidence": [
+   {
+    "kind": "prose",
+    "text": "ثم يبدو لي أن أعطيهم",
+    "source": "زاد المعاد (ابن القيم)",
+    "note": {
+     "ar": "في خبر عمر: «ثم يبدو لي أن أعطيهم»، والفعل مضارع في معنى ظهور الرأي والتغيير.",
+     "en": "In Umar's reported words, «ثم يبدو لي أن أعطيهم»: the present «يبدو لي» for an opinion that emerges."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "أكره أن أقول فيه برأي ثم يبدو لي غيره فأطلبك",
+    "source": "التمهيد (ابن عبد البر)",
+    "note": {
+     "ar": "«أكره أن أقول فيه برأي ثم يبدو لي غيره»: «يبدو لي» مضارع بمعنى ظهور الرأي.",
+     "en": "«أكره أن أقول فيه برأي ثم يبدو لي غيره»: the present «يبدو لي» for an opinion that emerges."
+    }
+   },
+   {
+    "kind": "verse",
+    "text": "إلى أن بدا لي أن دمع الأسى جمر",
+    "source": "شعر قديم، مطلع القصيدة «أعاتب فيك الدهر لو أعتب الدهر»",
+    "note": {
+     "ar": "بيت قديم: «إلى أن بدا لي أن دمع الأسى جمر»، فـ«بدا لي أن» بمعنى تبين له الرأي.",
+     "en": "In an old verse, «بدا لي أن» means it became clear to him that the tear of sorrow was embers."
+    }
+   },
+   {
+    "kind": "verse",
+    "text": "ولما بدا لي أن ما كنت أرتجي؛ من الأمر ولى، بعدما قلت أقبلا",
+    "source": "شعر قديم، مطلع القصيدة «ولما بدا لي أن ما كنت أرتجي»",
+    "note": {
+     "ar": "«بدا لي أن» وخبرها مؤخر بعدها: «من الأمر ولى»، أي تبين له زوال ما رجاه.",
+     "en": "Here «بدا لي أن» has its predicate delayed after it, «من الأمر ولى»: it became clear to him that what he had hoped was gone."
+    }
+   }
+  ]
+ },
+ {
+  "id": "LEX-054",
+  "title": {
+   "ar": "الفعل الذي تقرنه الإنجليزية بالاسم",
+   "en": "The verb English pairs with a noun"
+  },
+  "ar": "«لعب دورًا» (بمعنى أدّى دورًا) تعبير صحيح، لأن «دورًا» فيه مفعول مطلق.",
+  "en": "«لعب دورًا» for playing a part: «دورًا» is an absolute object, so the expression is sound.",
+  "evidence": [
+   {
+    "kind": "academy",
+    "text": "أجاز مجمع اللغة المصري التعبير المرفوض إما على أن «دورًا» مفعول مطلق",
+    "source": "معجم الصواب اللغوي، مدخل «لعب دورا»",
+    "url": "https://usul.ai/t/dictionary-of-linguistic-correctness/631",
+    "note": {
+     "ar": "التعبير جائز على أن «دورًا» مفعول مطلق.",
+     "en": "The expression is sound, taking «دورًا» as an absolute object."
+    }
+   },
+   {
+    "kind": "academy",
+    "text": "دلالة اللعب تطورت وأصبحت تعادل في الاستعمال معنى الممارسة والأداء.",
+    "source": "معجم الصواب اللغوي (أحمد مختار عمر)، مدخل «لعب دورا»",
+    "url": "https://usul.ai/t/dictionary-of-linguistic-correctness/631",
+    "note": {
+     "ar": "دلالة «اللعب» توسعت حتى صارت تعادل «الممارسة» و«الأداء» في الاستعمال.",
+     "en": "The sense of «اللعب» widened in usage until it matched «الممارسة» and «الأداء»."
+    }
+   }
+  ]
+ },
+ {
+  "id": "MIC-002",
+  "title": {
+   "ar": "فعل الأمر للتلميحات دون «يرجى» و«قم بـ»",
+   "en": "Imperatives for hints, no «يرجى» or «قم بـ»"
+  },
+  "ar": "الأمر «قم بـ» مع المصدر لتكليف عمل («قم بهذا الأمر»، «قم بإنزالهم») عربي أصيل.",
+  "en": "The imperative «قم بـ» with a verbal noun to instruct an action («قم بهذا الأمر», «قم بإنزالهم») is classical.",
+  "evidence": [
+   {
+    "kind": "prose",
+    "text": "قم بإنزالهم ولا تأن في إلطافهم",
+    "source": "العقد الفريد (ابن عبد ربه)",
+    "note": {
+     "ar": "يقال للرجل المرسَل: «قم بإنزالهم ولا تأن في إلطافهم»، والأمر «قم» يتعدى بالباء إلى المصدر «إنزال».",
+     "en": "A trusted man is sent off with the order «قم بإنزالهم ولا تأن في إلطافهم», the imperative taking the verbal noun after the preposition."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "قم بهذا الأمر",
+    "source": "الفتنة ووقعة الجمل",
+    "note": {
+     "ar": "يقال لابن عمر: «قم بهذا الأمر»: أمر «يقوم» يتعدى بحرف الجر «الباء».",
+     "en": "Ibn Umar is urged with «قم بهذا الأمر»: the imperative «قم» governs «هذا الأمر» through the preposition «ب»."
+    }
+   }
+  ]
+ },
+ {
+  "id": "MIC-003",
+  "title": {
+   "ar": "رسائل النتيجة بالمبني للمجهول دون «بنجاح»",
+   "en": "Outcome messages in the passive, without «بنجاح»"
+  },
+  "ar": "«بنجاح» ظرف بمعنى الظفر («بنجاح الوعد») عربي أصيل. وفي رسائل النجاح حشو.",
+  "en": "«بنجاح» as an adverb of success («بنجاح الوعد») is classical; the rule is about appending it to a success message as padding.",
+  "evidence": [
+   {
+    "kind": "dictionary",
+    "text": "النجح والنجاح: من الظفر بالحوائج",
+    "source": "معجم العين، مادة النجح",
+    "note": {
+     "ar": "معنى التوفيق أصيل في اللفظ بدليل أن المعجم يُعرِّف «النجح والنجاح» بالظفر بالحوائج.",
+     "en": "The lexicon defines «النجح والنجاح» as attaining one's needs, so the sense of success is native to the word."
+    }
+   },
+   {
+    "kind": "verse",
+    "text": "فاصبر لها بنجاح الوعد إن الخلف ذم",
+    "source": "بيت ينقله ابن جني في الخصائص",
+    "note": {
+     "ar": "ينقل ابن جني هذا البيت، و«بنجاح» فيه متعلقة بـ«اصبر» بمعنى الظفر.",
+     "en": "Ibn Jinni transmits the line; «بنجاح» hangs on «اصبر» in the sense of success."
+    }
+   },
+   {
+    "kind": "verse",
+    "text": "قرنت عواقب سعيهم بنجاح",
+    "source": "شعر قديم، مطلع القصيدة «حي الرفاق وطف بكأس الراح»",
+    "note": {
+     "ar": "«قرنت» فعل مبني للمجهول، و«بنجاح» متعلق به، أي قُرنت عواقب سعيهم بالنجاح.",
+     "en": "The passive «قرنت» takes «بنجاح» as its complement: the outcome of their striving was joined to success."
+    }
+   }
+  ]
+ },
+ {
+  "id": "NUM-003",
+  "title": {
+   "ar": "المعدود بعد المئة والألف مفردٌ مجرور",
+   "en": "Nouns counted by hundreds and thousands are genitive singular"
+  },
+  "ar": "جمع المعدود بعد المئة («ثلاثمائة سنين») قرآني؛ والقاعدة في المفرد («مائة سنة»).",
+  "en": "A plural counted noun after a hundred («ثلاثمائة سنين») is Quranic; the rule is for the usual singular.",
+  "evidence": [
+   {
+    "kind": "quran",
+    "text": "ثَلَٰثَ مِا۟ئَةٍ سِنِينَ وَٱزْدَادُوا۟ تِسْعًا",
+    "source": "سورة الكهف 25",
+    "note": {
+     "ar": "في آية أصحاب الكهف المعدود جمع بعد المئة: «مِا۟ئَةٍ سِنِينَ»، واللفظ قرآني مأثور.",
+     "en": "In the verse of the People of the Cave the counted noun after «مائة» is plural: «مِا۟ئَةٍ سِنِينَ»."
+    }
+   }
+  ]
+ },
+ {
+  "id": "NUM-007",
+  "title": {
+   "ar": "جنس العدد من ثلاثة إلى عشرة",
+   "en": "Gender of the numbers three to ten"
+  },
+  "ar": "«ثلاث أيام» وردت في «البداية والنهاية» لابن كثير، والمشهور «ثلاثة أيام».",
+  "en": "«ثلاث أيام» occurs in Ibn Kathir's «البداية والنهاية»; the common form is «ثلاثة أيام».",
+  "evidence": [
+   {
+    "kind": "prose",
+    "text": "دعا أهل القصر الأبيض ثلاث أيام على لسان سلمان الفارسي",
+    "source": "البداية والنهاية (ابن كثير)",
+    "note": {
+     "ar": "ابن كثير يكتب: «دعا أهل القصر الأبيض ثلاث أيام على لسان سلمان الفارسي»، والعدد مجرد من التاء مع «أيام».",
+     "en": "Ibn Kathir writes «ثلاث أيام» in plain prose: the number without ة before the masculine «أيام»."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "وبعد ثلاث أيام بويع",
+    "source": "البداية والنهاية (ابن كثير)",
+    "note": {
+     "ar": "يتكرر في الكتاب نفسه تجريد «ثلاث» من التاء مع «أيام»: «وبعد ثلاث أيام بويع».",
+     "en": "The same book repeats it: «وبعد ثلاث أيام بويع», again without ة before «أيام»."
+    }
+   }
+  ]
+ },
+ {
+  "id": "NUM-009",
+  "title": {
+   "ar": "العدد المركب من أحد عشر إلى تسعة عشر",
+   "en": "Compound numbers eleven to nineteen"
+  },
+  "ar": "مطابقة الجزء الأول من «ثلاثة عشر» إلى «تسعة عشر» لمعدوده («خمسة عشر سنة»، «ثلاثة عشر ركعة») وردت في كتب قديمة مستقلة، والمشهور المخالفة.",
+  "en": "The first part of 13–19 agreeing with its counted noun («خمسة عشر سنة») occurs in independent classical books; the common form disagrees.",
+  "evidence": [
+   {
+    "kind": "hadith",
+    "text": "في رمضان وفي غيره ثلاثة عشر ركعة",
+    "source": "مصنف الصنعاني، كتاب الصيام",
+    "note": {
+     "ar": "في مصنف الصنعاني: «في رمضان وفي غيره ثلاثة عشر ركعة»، وأول العدد «ثلاثة» بتاء التأنيث مثل «ركعة».",
+     "en": "The Musannaf reads «ثلاثة عشر ركعة»: the first part «ثلاثة» takes the ة, the form of its feminine noun «ركعة»."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "خديجة خدمت رسول الله قبل البعثة خمسة عشر سنة",
+    "source": "البداية والنهاية (ابن كثير)",
+    "note": {
+     "ar": "ابن كثير يكتب: «خديجة خدمت رسول الله قبل البعثة خمسة عشر سنة»، وأول العدد «خمسة» بتاء التأنيث مثل «سنة».",
+     "en": "Ibn Kathir writes «خمسة عشر سنة»: the first part «خمسة» takes the ة, the form of its feminine noun «سنة»."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "ولد بعد مولد النبي بأكثر من خمسة عشر سنة",
+    "source": "السيرة الحلبية (الحلبي)",
+    "note": {
+     "ar": "وفي السيرة الحلبية: «بأكثر من خمسة عشر سنة»، وأول العدد بتاء التأنيث مثل معدوده.",
+     "en": "The same in al-Sira al-Halabiyya: «خمسة عشر سنة», the first part in the form of its noun."
+    }
+   }
+  ]
+ },
+ {
+  "id": "NUM-010",
+  "title": {
+   "ar": "ألفاظ العقود والعدد المعطوف",
+   "en": "Decades and compound numbers above twenty"
+  },
+  "ar": "مطابقة الجزء الأول من العدد المعطوف («خمسة وأربعين ليلة»، «تسع وأربعون رجلًا») في صحيح مسلم وكتب قديمة، والمشهور المخالفة.",
+  "en": "The first part of a compound number agreeing with its counted noun («خمسة وأربعين ليلة») is in Sahih Muslim and classical books; the common form disagrees.",
+  "evidence": [
+   {
+    "kind": "hadith",
+    "text": "بأربعين أو خمسة وأربعين ليلة",
+    "source": "صحيح مسلم، كتاب القدر",
+    "note": {
+     "ar": "في صحيح مسلم: «بأربعين أو خمسة وأربعين ليلة»، وأول العدد «خمسة» بتاء التأنيث مثل «ليلة».",
+     "en": "Sahih Muslim transmits «خمسة وأربعين ليلة»: the first part «خمسة» takes the ة, the form of its feminine noun «ليلة»."
+    }
+   },
+   {
+    "kind": "hadith",
+    "text": "الشهران تسع وخمسون يوما",
+    "source": "مجمع الزوائد، كتاب الصيام",
+    "note": {
+     "ar": "عن ابن مسعود: «الشهران تسع وخمسون يوما»، وأول العدد «تسع» بلا تاء مثل «يوم».",
+     "en": "From Ibn Mas'ud: «تسع وخمسون يوما», the first part without ة before the masculine «يوم»."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "وهم تسع وأربعون رجلا الذين أحصوا",
+    "source": "البداية والنهاية (ابن كثير)",
+    "note": {
+     "ar": "ابن كثير يكتب: «وهم تسع وأربعون رجلا»، وأول العدد بلا تاء مثل «رجل».",
+     "en": "Ibn Kathir writes: «تسع وأربعون رجلا», the first part without ة like the masculine «رجل»."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "زعم أهل العلم والنجوم أني أموت إلى ثلاث وثلاثين يوما",
+    "source": "كتاب المحتضرين",
+    "note": {
+     "ar": "في كتاب المحتضرين: «إلى ثلاث وثلاثين يوما»، وأول العدد بلا تاء مثل «يوم».",
+     "en": "An old book reads «ثلاث وثلاثين يوما»: the first part without ة, like the masculine «يوم»."
+    }
+   }
+  ]
+ },
+ {
+  "id": "SEM-006",
+  "title": {
+   "ar": "الإجماع مع لفظ التبعيض",
+   "en": "Unanimity with a partial quantifier"
+  },
+  "ar": "«إجماع أكثر أهل العلم» و«أجمع جمهور الفقهاء»: جمع الإجماع بألفاظ التبعيض استعمله الشافعي وابن عبد البر.",
+  "en": "Pairing «إجماع» with a partial quantifier («إجماع أكثر أهل العلم», «أجمع جمهور الفقهاء») is the usage of al-Shafi'i and Ibn Abd al-Barr.",
+  "evidence": [
+   {
+    "kind": "prose",
+    "text": "إجماع أكثر أهل العلم",
+    "source": "أحكام القرآن للشافعي",
+    "note": {
+     "ar": "الشافعي يذكر «إجماع أكثر أهل العلم» في استدلاله: لفظ الإجماع مع لفظ التبعيض.",
+     "en": "Al-Shafi'i pairs «إجماع» with the partial quantifier «أكثر أهل العلم», citing the Sunna and this agreement together."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "أجمع جمهور الفقهاء أيضا على أن لا يستلحق أحد غير الأب",
+    "source": "التمهيد لما في الموطأ من المعاني والأسانيد (ابن عبد البر)",
+    "note": {
+     "ar": "يقرن ابنُ عبد البر الاتفاقَ بالجمهور: «أجمع جمهور الفقهاء أيضا»، فلفظ الاتفاق مسند إلى الجمهور، وهم أكثر الفقهاء.",
+     "en": "Ibn Abd al-Barr writes «أجمع جمهور الفقهاء أيضا على أن لا يستلحق أحد غير الأب», joining «أجمع» to the majority of the jurists."
+    }
+   }
+  ]
+ },
+ {
+  "id": "STY-013",
+  "title": {
+   "ar": "«بسبب أنّ»",
+   "en": "«بسبب أنّ»"
+  },
+  "ar": "«بسبب أنّ» مع الجملة تعليل عربي أصيل عند ابن تيمية وابن كثير.",
+  "en": "«بسبب أنّ» with a clause is a classical way of giving a reason, in Ibn Taymiyya and Ibn Kathir.",
+  "evidence": [
+   {
+    "kind": "prose",
+    "text": "وقد اتفق المفسرون على أنها نزلت بسبب أن بعض المسلمين أراد إظهار مودة الكفار",
+    "source": "منهاج السنة النبوية (ابن تيمية)",
+    "note": {
+     "ar": "«نزلت بسبب أن بعض المسلمين أراد إظهار مودة الكفار»: جملة كاملة بعد «بسبب أن» تبيّن سبب النزول.",
+     "en": "The verse is said to have come down «بسبب أن بعض المسلمين أراد إظهار مودة الكفار», a full clause after «بسبب أن» giving the reason."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "وقد ظن بعض الفقهاء أن الوفاء إنما يحصل باستيفاء الدين بسبب أن الغريم إذا قبض الوفاء صار في ذمته للمدين",
+    "source": "مجموع الفتاوى (ابن تيمية)",
+    "note": {
+     "ar": "تعليل رأي بعض الفقهاء بجملة تامة بعد «بسبب أن»: «الغريم إذا قبض الوفاء صار في ذمته للمدين».",
+     "en": "The view of some jurists is reasoned out with «بسبب أن» and the whole clause «الغريم إذا قبض الوفاء صار في ذمته للمدين»."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "ثم سار إلى الأشرف بسبب أن جلال الدين الخوارزمي استحوذ على بلاد خلاط",
+    "source": "البداية والنهاية (ابن كثير)",
+    "note": {
+     "ar": "خبر تاريخي يعلّلون فيه السير بجملة تامة بعد «بسبب أن». وسبب السير أن جلال الدين الخوارزمي استحوذ على بلاد خلاط.",
+     "en": "A historical report: the advance is explained by a full clause after «بسبب أن», the seizure of Khlat being its stated cause."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "تسلط نساء مصر على رجالها بسبب أن نساء الأمراء والكبراء تزوجن بمن دونهن من العامة",
+    "source": "قصص الأنبياء (ابن كثير)",
+    "note": {
+     "ar": "حكايةٌ عن تاريخ مصر: «تسلط نساء مصر على رجالها بسبب أن نساء الأمراء والكبراء تزوجن بمن دونهن من العامة»، فالجملة بعد «بسبب أن» تعليل.",
+     "en": "A report on Egypt: the women's dominance over their men is explained with «بسبب أن» and the clause «نساء الأمراء والكبراء تزوجن بمن دونهن من العامة»."
+    }
+   }
+  ]
+ },
+ {
+  "id": "STY-022",
+  "title": {
+   "ar": "جملة الحال بدل «أثناء» مع فعل الشخص",
+   "en": "A circumstantial clause for «أثناء» with a person's action"
+  },
+  "ar": "«أثناء» مع مصدر الكلام («في أثناء كلامه»، «في أثناء حديثه») عربي أصيل.",
+  "en": "«أثناء» with a noun of speech («في أثناء كلامه», «في أثناء حديثه») is classical.",
+  "evidence": [
+   {
+    "kind": "prose",
+    "text": "كلا والله، وبلى والله في أثناء كلامه",
+    "source": "زاد المعاد (ابن القيم)",
+    "note": {
+     "ar": "«في أثناء كلامه» ظرفٌ زمني مع مصدر الكلام، واليمين تجري على اللسان من غير قصد في خلال الكلام.",
+     "en": "«في أثناء كلامه» is a time adverb built on the verbal noun of speech, the oath being sworn mid-speech without intent."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "قلت في أثناء حديثه عن عمر في التمتع بالحج إلى العمرة",
+    "source": "تهذيب التهذيب (ابن حجر)",
+    "note": {
+     "ar": "«في أثناء حديثه» ظرف لزمن القول، و«حديث» مصدر الكلام.",
+     "en": "«في أثناء حديثه» gives the time of the saying; «حديث» is the verbal noun of speech."
+    }
+   }
+  ]
+ },
+ {
+  "id": "SYN-001",
+  "title": {
+   "ar": "«تمّ» مع المصدر بدل الفعل",
+   "en": "«تم» plus a verbal noun instead of a verb"
+  },
+  "ar": "«تمّ» فعلًا تامًّا بمعنى كمُل، وفاعله المصدر («تم نسكه»، «لا تتم صلاة أحدكم») حديث أصيل. والقاعدة في «تمّ» الذي يحل محل الفعل المبني للمجهول.",
+  "en": "«تمّ» as a full verb meaning was completed, with the event noun as its subject («تم نسكه», «لا تتم صلاة أحدكم»), is classical; the rule is about «تمّ» in place of a passive verb.",
+  "evidence": [
+   {
+    "kind": "hadith",
+    "text": "من ذبح بعد الصلاة تم نسكه",
+    "source": "صحيح البخاري، كتاب الأضاحي",
+    "note": {
+     "ar": "«تم نسكه»: «تم» فعل تام بمعنى كمُل، وفاعله المصدر «نسكه» في حديث الأضاحي.",
+     "en": "In «تم نسكه» the verb «تم» is a full completion verb, and the event noun «نسكه» is its subject."
+    }
+   },
+   {
+    "kind": "hadith",
+    "text": "إنها لا تتم صلاة أحدكم حتى يسبغ الوضوء",
+    "source": "سنن أبي داود، كتاب الصلاة",
+    "note": {
+     "ar": "«لا تتم صلاة أحدكم»: «تتم» فعل كمال، وفاعله المصدر «صلاة» (أي: لا تكتمل).",
+     "en": "The negated «تتم» in «لا تتم صلاة أحدكم» is a completion verb with the event noun «صلاة» as its subject."
+    }
+   },
+   {
+    "kind": "hadith",
+    "text": "ولا يتم البيع إذا كان فيه شرط",
+    "source": "سنن الترمذي، كتاب البيوع",
+    "note": {
+     "ar": "«ولا يتم البيع إذا كان فيه شرط»: «تم» فعل كمال وفاعله المصدر «البيع»، في حكمٍ على شروط البيع.",
+     "en": "In this ruling «يتم البيع» is the completion verb, and the event noun «البيع» is its subject."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "ولما تمت البيعة، رجع عثمان",
+    "source": "زاد المعاد (ابن القيم)",
+    "note": {
+     "ar": "«لما تمت البيعة» في السرد التاريخي: «تمت» فعل كمال وفاعله المصدر «البيعة».",
+     "en": "Historical narrative runs «تمت البيعة», the completion verb with the event noun as subject."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "وتمت الموافقة بينه وبينه على تعجيل ألفي ألف درهم",
+    "source": "تجارب الأمم (مسكويه)",
+    "note": {
+     "ar": "«تمت الموافقة بينه وبينه»: «تمت» فعل كمال، وفاعلها المصدر «الموافقة».",
+     "en": "The chronicle reports the pact concluded with «تمت الموافقة», the completion verb whose subject is the event noun."
+    }
+   }
+  ]
+ },
+ {
+  "id": "SYN-006",
+  "title": {
+   "ar": "«هناك» أداةً للوجود في صدر الجملة",
+   "en": "«هناك» opening a sentence as \"there is\""
+  },
+  "ar": "«هل هناك + اسم» لسؤال الوجود («هل هناك شيء أعماها؟») ورد عند ابن القيم. والقاعدة في افتتاح الجملة الخبرية بـ«هناك».",
+  "en": "«هل هناك + noun» as an existence question («هل هناك شيء أعماها؟») occurs in Ibn al-Qayyim; the rule is about opening a declarative sentence with «هناك».",
+  "evidence": [
+   {
+    "kind": "prose",
+    "text": "هل هناك شيء أعماها سوى الجهل والهوى",
+    "source": "الصواعق المرسلة (ابن القيم)",
+    "note": {
+     "ar": "«هل هناك شيء» سؤالٌ عن وجود الشيء: فتح ابن القيم سؤاله بـ«هل هناك» ثم اسم نكرة.",
+     "en": "An existence question built on «هل هناك» plus an indefinite noun: Ibn al-Qayyim asks whether anything blinded them other than ignorance and caprice."
+    }
+   }
+  ]
+ },
+ {
+  "id": "SYN-009",
+  "title": {
+   "ar": "«مع بعضهم البعض» بعد صيغة التشارك",
+   "en": "«مع بعضهم البعض» after a reciprocal verb"
+  },
+  "ar": "«بعضهم البعض» بلا تنوين («آخذ بعضهم البعض») عربي أصيل.",
+  "en": "«بعضهم البعض» without tanween («آخذ بعضهم البعض») is classical.",
+  "evidence": [
+   {
+    "kind": "hadith",
+    "text": "سماطين آخذ بعضهم البعض حتى يدخل أولهم وآخرهم الجنة",
+    "source": "الجمع بين الصحيحين للحميدي",
+    "note": {
+     "ar": "«آخذ بعضهم البعض»: «البعض» الثاني معرفة بلا تنوين، والمعنى بعضهم بعضًا.",
+     "en": "The narration reads «آخذ بعضهم البعض», the reciprocal compound with definite «بعض» and no tanween, in the sense of «بعضهم بعضًا»."
+    }
+   }
+  ]
+ },
+ {
+  "id": "SYN-010",
+  "title": {
+   "ar": "جملة الصلة بدل النعت السببي",
+   "en": "A relative clause instead of the causal adjective"
+  },
+  "ar": "جملة الصلة التي يربطها بموصولها اسم اتصل به ضمير يعود عليه («الذي بيده الملك») أصيلة في القرآن والحديث وليست نقلًا عن الإنجليزية.",
+  "en": "A relative clause tied to its head by a noun carrying a pronoun that refers back to it («الذي بيده الملك») is Quranic and in the hadith, not an English calque.",
+  "evidence": [
+   {
+    "kind": "quran",
+    "text": "تَبَٰرَكَ ٱلَّذِى بِيَدِهِ ٱلْمُلْكُ وَهُوَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+    "source": "سورة الملك 1",
+    "note": {
+     "ar": "صلة «الذي» جملة اسمية: «بيده» خبر مقدم، و«الملك» مبتدأ مؤخر، والضمير في «يد» يعود على الموصول.",
+     "en": "The relative clause is a nominal sentence: «بيده» is the fronted predicate, «الملك» its subject, and the pronoun in «يد» points back to «الذي»."
+    }
+   },
+   {
+    "kind": "quran",
+    "text": "أَوْ يَعْفُوَا۟ ٱلَّذِى بِيَدِهِۦ عُقْدَةُ ٱلنِّكَاحِ",
+    "source": "سورة البقرة 237",
+    "note": {
+     "ar": "التركيب نفسه: «بيده» خبر مقدم، و«عقدة النكاح» مبتدأ مؤخر، والضمير يعود على «الذي».",
+     "en": "The same frame: «بيده» is the fronted predicate, «عقدة النكاح» the subject, and the pronoun points back to «الذي»."
+    }
+   },
+   {
+    "kind": "quran",
+    "text": "فَسُبْحَٰنَ ٱلَّذِى بِيَدِهِۦ مَلَكُوتُ كُلِّ شَىْءٍ وَإِلَيْهِ تُرْجَعُونَ",
+    "source": "سورة يس 83",
+    "note": {
+     "ar": "المثل الثالث: «بيده» خبر مقدم، و«ملكوت» مبتدأ مؤخر مضاف، والضمير يعود على «الذي».",
+     "en": "A third verse, «بيده» the fronted predicate and the annexed «ملكوت» the subject; the pronoun points back to «الذي»."
+    }
+   },
+   {
+    "kind": "hadith",
+    "text": "فوالذي نفسي بيده لا يؤمن أحدكم حتى أكون أحب إليه من والده وولده",
+    "source": "صحيح البخاري، كتاب الإيمان",
+    "note": {
+     "ar": "«والذي نفسي بيده» قسم: صلة «الذي» جملة اسمية مبتدؤها «نفسي»، وفيها ضمير يعود على «الذي».",
+     "en": "The hadith oath «والذي نفسي بيده» builds the same clause: «نفسي» is its subject, and the pronoun in «بيده» points back to «الذي»."
+    }
+   }
+  ]
+ },
+ {
+  "id": "SYN-012",
+  "title": {
+   "ar": "حرف جر مقحم على ظرف الزمان",
+   "en": "A preposition forced onto a time adverb"
+  },
+  "ar": "«لمدة» مع مدة غير معدودة («لمدة ما»، «لمدة تقيمها») عربية أصيلة. والقاعدة في المدة المعدودة.",
+  "en": "«لمدة» before an uncounted duration («لمدة ما», «لمدة تقيمها») is classical; the rule is about a counted duration.",
+  "evidence": [
+   {
+    "kind": "prose",
+    "text": "فالخلود مستعار لمدة ما",
+    "source": "الجامع لأحكام القرآن (القرطبي)",
+    "note": {
+     "ar": "«الخلود مستعار لمدة ما»: اللام في «لمدة» لزمن غير معدود (أي: مؤقت لا سرمدي).",
+     "en": "«لمدة ما» gives a duration that no number counts: a stay that is temporary, not everlasting."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "الإذن إنما كان لزيارة أو لمدة تقيمها",
+    "source": "كتاب الأم (الشافعي)",
+    "note": {
+     "ar": "«لمدة تقيمها» معطوفة على «لزيارة»: اللام قبل مدةٍ موصوفة بجملة، لا معدودة بعدد.",
+     "en": "«لمدة تقيمها» runs parallel to «لزيارة»: the lam precedes a described duration, not a counted one."
+    }
+   }
+  ]
+ },
+ {
+  "id": "SYN-013",
+  "title": {
+   "ar": "النسبة بدل الإضافة",
+   "en": "A relational adjective where annexation is native"
+  },
+  "ar": "ياء النسبة للجنس والأصل والمادة («الرئيس المصري»، «الأمير العراقي») عربية أصيلة، والقرآن نفسه ينسب.",
+  "en": "The nisba for origin, belonging and material («الرئيس المصري», «الأمير العراقي») is classical, and the Qur'an itself uses it.",
+  "evidence": [
+   {
+    "kind": "quran",
+    "text": "وَهَٰذَا لِسَانٌ عَرَبِىٌّ مُّبِينٌ",
+    "source": "سورة النحل 103",
+    "note": {
+     "ar": "«عربيّ» نسبةٌ إلى الجنس: هذا اللسان من لسان العرب، ونظيره في الآية «أعجميّ» قبله.",
+     "en": "The Quran itself uses the nisba: the tongue is «عربي», belonging to the Arabs, against «أعجمي» earlier in the verse."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "والامير العراقي منتظر لكشف هذا الإلباس عن الناس",
+    "source": "رحلة ابن جبير",
+    "note": {
+     "ar": "«الامير العراقي»: نسبة الأصل تعيّن صاحب المنصب، فأمير الحاج العراقي يُسمى بهذا الوصف.",
+     "en": "Ibn Jubayr names the commander of the Iraqi pilgrim caravan «الامير العراقي», a nisba of origin attached to the office-holder."
+    }
+   },
+   {
+    "kind": "verse",
+    "text": "قم فاسقني ذهبية",
+    "source": "شعر قديم، مطلع القصيدة «قم فاسقني ذهبية»",
+    "note": {
+     "ar": "«ذهبية» نسبة إلى الذهب: أي كأس من ذهب، فالنسبة تؤدي معنى الإضافة.",
+     "en": "In old verse the cup is «ذهبية», a material nisba that does the work of annexation («من ذهب»)."
+    }
+   }
+  ]
+ },
+ {
+  "id": "SYN-014",
+  "title": {
+   "ar": "«أي» و«شخص» للتنكير المنقول",
+   "en": "«أي» and «شخص» as calqued indefinites"
+  },
+  "ar": "«أي» للعموم في الإثبات («في أي وقت») عربية قرآنية، و«شخص» نكرةً بمعنى أحد عربي أصيل.",
+  "en": "«أي» for generality in an affirmative sentence («في أي وقت») is Quranic Arabic, and bare «شخص» for someone is classical.",
+  "evidence": [
+   {
+    "kind": "prose",
+    "text": "ولا يجب أن يكون في كل زمان شخص واحد هو أفضل الخلق عند الله مطلقا",
+    "source": "مجموعة الرسائل والمسائل",
+    "note": {
+     "ar": "«شخص واحد» نكرة بمعنى «أحد»: فرد من الناس غير معيَّن.",
+     "en": "«شخص واحد» is an indefinite meaning «أحد»: an unspecified person."
+    }
+   },
+   {
+    "kind": "verse",
+    "text": "شخص فقالوا الشرك في القرآن",
+    "source": "القصيدة النونية (ابن القيم)",
+    "note": {
+     "ar": "«شخص» نكرة بمعنى «أحد»: أحدٌ حاجَّهم بالكتاب.",
+     "en": "Bare «شخص» is an unnamed someone who argued with them from the Book."
+    }
+   },
+   {
+    "kind": "verse",
+    "text": "ما قال منهم قط شخص واحد",
+    "source": "النونية (ابن القيم)",
+    "note": {
+     "ar": "«شخص واحد» نكرة مطلقة في «ما قال منهم قط شخص واحد» التي تنفي كل فردٍ.",
+     "en": "The line denies that any single person ever said it, with «شخص واحد» as a bare indefinite."
+    }
+   }
+  ]
+ },
+ {
+  "id": "SYN-015",
+  "title": {
+   "ar": "حروف جر منقولة عن الإنجليزية",
+   "en": "Prepositions calqued from English"
+  },
+  "ar": "«فكر بـ» لموضوع الفكرة («ما كنت تفكر به») عربي أصيل.",
+  "en": "«فكر بـ» for the topic of thought («ما كنت تفكر به») is classical.",
+  "evidence": [
+   {
+    "kind": "prose",
+    "text": "أرأيت إن أخبرتك بما كنت تفكر به تعطيني حكمي",
+    "source": "البداية والنهاية (ابن كثير)",
+    "note": {
+     "ar": "«تفكر به»: الباء تتعلق بـ«تفكر»، والمجرور بها هو موضوع الفكر.",
+     "en": "In «ما كنت تفكر به» the preposition marks the topic of thought: what he had been pondering."
+    }
+   }
+  ]
+ },
+ {
+  "id": "SYN-017",
+  "title": {
+   "ar": "«أولئك الذين» للموصول",
+   "en": "«أولئك الذين» for \"those who\""
+  },
+  "ar": "«أولئك الذين» عائدًا على جماعة سبق وصفها («من أولئك الذين صحبتهم») عربي أصيل.",
+  "en": "«أولئك الذين» pointing back to people already described («من أولئك الذين صحبتهم») is classical.",
+  "evidence": [
+   {
+    "kind": "prose",
+    "text": "فوقع في نفسي من أولئك الذين صحبتهم",
+    "source": "البداية والنهاية (ابن كثير)",
+    "note": {
+     "ar": "«من أولئك الذين صحبتهم»: تعود «أولئك» المجرورة بـ«من» على جماعة سبق ذكرها، ثم تقيّدها الصلة بعدها.",
+     "en": "After the preposition «من», «أولئك الذين» points back to a group already described."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "تشبه بأولئك الذين لا خلاق لهم ولا دين",
+    "source": "كف الرعاع عن محرمات اللهو والسماع (ابن حجر الهيتمي)",
+    "note": {
+     "ar": "«بأولئك الذين» بعد حرف الجر: «أولئك» لجماعة سبق وصفها، والصلة بعدها تقيّدها.",
+     "en": "Here «أولئك الذين» follows a preposition and points to a group already described, with its restrictive clause."
+    }
+   }
+  ]
+ },
+ {
+  "id": "SYN-024",
+  "title": {
+   "ar": "التركيب بدل الصيغة المشتقة",
+   "en": "A periphrasis instead of a derived verb"
+  },
+  "ar": "«جعل + المفعول + المضارع» للسببية («جعلوه يلي ما ينصب ويرفع») تركيب سيبويه وأهل اللغة.",
+  "en": "«جعل + object + imperfect» for causation («جعلوه يلي ما ينصب ويرفع») is the construction of Sibawayh and the lexicographers.",
+  "evidence": [
+   {
+    "kind": "grammar",
+    "text": "ولكنهم جعلوه يلي ما ينصب ويرفع وما يجر",
+    "source": "الكتاب (سيبويه)",
+    "note": {
+     "ar": "«جعلوه يلي»: «جعل» بمعنى «صيَّر»، تنصب مفعولًا، ثم تأتي بعدها جملة.",
+     "en": "Sibawayh writes «جعلوه يلي», a causative «جعل» whose object is followed by an imperfect verb."
+    }
+   },
+   {
+    "kind": "dictionary",
+    "text": "ومن جعله جبانا جعله يفزع من كل شيء",
+    "source": "لسان العرب، مادة فطرش",
+    "note": {
+     "ar": "«من جعله جبانا جعله يفزع»: «جعل» الثانية سببية، ومضارعها «يفزع»، والمعنى أفزعه.",
+     "en": "The dictionary's saying uses causative «جعل» with the imperfect «يفزع»: it makes him panic at everything."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "لا بل إذا أراد الله ذهاب مال رجل جعله يرجو الخلف",
+    "source": "رسالة سهل بن هارون إلى بني عمه (في «البخلاء» للجاحظ)",
+    "note": {
+     "ar": "«جعله يرجو الخلف»: «جعل» بمعنى «صيَّر»، ومفعولها الضمير، ثم جملة الفعل المضارع.",
+     "en": "«جعله يرجو الخلف»: «جعل» takes the object «الهاء» and an imperfect verb after it, meaning: He made the man hope for a return."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "وجعلهم يقيمون الصلاة وألهمهم التقوى",
+    "source": "الفرقان بين أولياء الرحمن وأولياء الشيطان (ابن تيمية)",
+    "note": {
+     "ar": "«جعلهم يقيمون الصلاة»: «جعل» بمعنى «صيَّر»، ومفعولها «هم»، وبعدها فعل مضارع.",
+     "en": "«جعلهم يقيمون»: «جعل» takes the object «هم» and the imperfect verb after it."
+    }
+   }
+  ]
+ },
+ {
+  "id": "SYN-035",
+  "title": {
+   "ar": "«ينبغي على»",
+   "en": "«ينبغي» with «على»"
+  },
+  "ar": "تعدية «ينبغي» بـ«على» وردت عند ابن القيم والسيوطي، و«ينبغي لك» أكثرها.",
+  "en": "«ينبغي» governed with «على» occurs in Ibn al-Qayyim and al-Suyuti; «ينبغي لك» is the more common form.",
+  "evidence": [
+   {
+    "kind": "grammar",
+    "text": "وقدم واحدا وهو مفعول ينبغي عليه",
+    "source": "إعراب القرآن للسيوطي",
+    "note": {
+     "ar": "السيوطي يجعل الاسم المتقدم مفعول «ينبغي»، وتعدّيته بـ«على» كما في «ينبغي عليه».",
+     "en": "Al-Suyuti takes the fronted noun as the object of «ينبغي», the verb being made transitive by «على», as in «ينبغي عليه»."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "على قولين ينبغي عليهما",
+    "source": "زاد المعاد (ابن القيم)",
+    "note": {
+     "ar": "ابن القيم يقول «على قولين ينبغي عليهما»، أي يليق بكل واحد منهما، فالفعل يتعدى بـ«على».",
+     "en": "Ibn al-Qayyim writes «على قولين ينبغي عليهما», meaning both opinions are fitting: the verb takes whom it befits with «على»."
+    }
+   }
+  ]
+ },
+ {
+  "id": "SYN-038",
+  "title": {
+   "ar": "«كن» مع الصفة بدل الفعل",
+   "en": "«كن» plus an adjective instead of a verb"
+  },
+  "ar": "الأمر «كن» مع الصفة («كونوا قوامين»، «فكن مستعدًا»، «كونوا منصفين») قرآني أصيل، ويفيد استمرار الصفة.",
+  "en": "The imperative «كن» with an adjective («كونوا قوامين», «فكن مستعدًا») is Quranic and classical; it gives the quality continuance.",
+  "evidence": [
+   {
+    "kind": "quran",
+    "text": "ثُمَّ يَقُولَ لِلنَّاسِ كُونُوا۟ عِبَادًا لِّى مِن دُونِ ٱللَّهِ وَلَٰكِن كُونُوا۟ رَبَّٰنِيِّـۧنَ",
+    "source": "سورة آل عمران 79",
+    "note": {
+     "ar": "«كونوا ربانيين» أمر «كان» وخبره منصوب، فيطلب ثبات الصفة في المخاطبين.",
+     "en": "«كونوا ربانيين» is the imperative of «كان» with an accusative predicate, asking that the quality remain with the addressees."
+    }
+   },
+   {
+    "kind": "quran",
+    "text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ بِٱلْقِسْطِ شُهَدَآءَ لِلَّهِ وَلَوْ عَلَىٰٓ أَنفُسِكُمْ أَوِ ٱلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ",
+    "source": "سورة النساء 135",
+    "note": {
+     "ar": "«كونوا قوامين» أمر «كان» وخبره منصوب يصف المخاطبين، والمعنى اثبتوا على القسط.",
+     "en": "«كونوا قوامين» commands with «كان» and an accusative adjective, meaning be steadfast in justice."
+    }
+   },
+   {
+    "kind": "quran",
+    "text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ لِلَّهِ شُهَدَآءَ بِٱلْقِسْطِ",
+    "source": "سورة المائدة 8",
+    "note": {
+     "ar": "هنا أيضًا «كونوا قوامين» أمر «كان» بخبر منصوب، فيصف المخاطبين بصفة دائمة.",
+     "en": "The same command recurs in «كونوا قوامين»: «كان» with an accusative adjective, ascribing a lasting quality."
+    }
+   },
+   {
+    "kind": "verse",
+    "text": "فكن مستعدا لداعي الفنا",
+    "source": "أخبار النحويين البصريين، المقدمة",
+    "note": {
+     "ar": "«فكن مستعدا لداعي الفنا» أمر «كن» بخبر منصوب، والمعنى استعداد دائم لا لحظي.",
+     "en": "«فكن مستعدا» commands with «كن» and an accusative adjective for lasting readiness, not a momentary state."
+    }
+   },
+   {
+    "kind": "verse",
+    "text": "وكونوا منصفين لكل دان",
+    "source": "«وصايا الملوك»، وصية يعرب بن قحطان",
+    "note": {
+     "ar": "«وكونوا منصفين لكل دان» في وصية قديمة، أمر «كان» بخبر منصوب بمعنى العدل الثابت.",
+     "en": "In an old testament verse, «كونوا منصفين» is «كان» with an accusative adjective, meaning abiding fairness."
+    }
+   }
+  ]
+ },
+ {
+  "id": "SYN-039",
+  "title": {
+   "ar": "عطف المنفي بـ«أو»",
+   "en": "«أو» to coordinate under negation"
+  },
+  "ar": "جمع المنفيّين والمنهيّ عنهما بـ«أو» («لا تُطع ظالمًا أو كاذبًا») قرآني أصيل يعمّ فيه النفي المتعاطفين.",
+  "en": "Joining two negated or forbidden things with «أو» is Quranic, and the negation covers both.",
+  "evidence": [
+   {
+    "kind": "quran",
+    "text": "وَلَا تُطِعْ مِنْهُمْ ءَاثِمًا أَوْ كَفُورًا",
+    "source": "سورة الإنسان 24",
+    "note": {
+     "ar": "«آثمًا أو كفورًا» معطوفان بـ«أو» بعد النهي، والنهي عن طاعة كل منهما.",
+     "en": "«آثمًا أو كفورًا» are joined by «أو» after a prohibition, and obeying either one is forbidden."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "لا يرده أصل مقطوع به مقدم عليه من كتاب او سنة او إجماع",
+    "source": "المنخول (الغزالي)",
+    "note": {
+     "ar": "الغزالي ينفي ردّ الحكم بأصول معطوفة بـ«أو»: كتاب وسنة وإجماع، والنفي يشملها جميعًا.",
+     "en": "Al-Ghazali denies that it is rejected by sources coordinated with «أو»: a book, a sunna, a consensus, and the negation covers them all."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "لا يسمون كلا منهما الله او رب العالمين",
+    "source": "بيان تلبيس الجهمية (ابن تيمية)",
+    "note": {
+     "ar": "«لا يسمون» نفي يشمل اسمين معطوفين بـ«أو».",
+     "en": "The negation «لا يسمون» extends over two names coordinated with «أو», one negation for both."
+    }
+   }
+  ]
+ },
+ {
+  "id": "SYN-040",
+  "title": {
+   "ar": "النعت بدل الإضافة في التفضيل المطلق",
+   "en": "An adjective instead of annexation for the absolute superlative"
+  },
+  "ar": "اسم التفضيل المعرف نعتًا لمعرفة («الدرجة العليا»، «المرتبة العليا») عربي فصيح في التفضيل المطلق.",
+  "en": "A defined superlative agreeing with a defined noun («الدرجة العليا») is classical in the absolute superlative.",
+  "evidence": [
+   {
+    "kind": "prose",
+    "text": "وهو لا يقصد الثواب ولا خلا بنفسه لما أداها فهذه الدرجة العليا من الرياء",
+    "source": "إحياء علوم الدين (الغزالي)",
+    "note": {
+     "ar": "الغزالي يقول «فهذه الدرجة العليا من الرياء»، فالتفضيل المعرف نعت لمعرفة بمعنى مطلق.",
+     "en": "Al-Ghazali writes «فهذه الدرجة العليا من الرياء»: the definite superlative follows its definite noun, absolute in sense."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "وأهل السنة لا ينازعون في كمال علي وأنه في الدرجة العليا من الكمال",
+    "source": "منهاج السنة النبوية (ابن تيمية)",
+    "note": {
+     "ar": "ابن تيمية يقول «في الدرجة العليا من الكمال»: تفضيل معرف نعتٌ لاسم معرف.",
+     "en": "Ibn Taymiyya writes «في الدرجة العليا من الكمال»: the definite superlative follows its definite noun as an agreeing adjective."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "وينقي من جنود الجهل فعند ذلك يكون في الدرجة العليا مع الأنبياء والأوصياء",
+    "source": "الكافي (الكليني)، كتاب العقل والجهل",
+    "note": {
+     "ar": "«في الدرجة العليا»: تفضيل معرف نعتٌ لاسم معرف، والمعنى أعلى الدرجات مطلقًا.",
+     "en": "«في الدرجة العليا»: the definite superlative agrees with its definite noun and names the topmost degree outright."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "الرتبة الأولى وهي المرتبة العليا",
+    "source": "الوسيط في المذهب (الغزالي)",
+    "note": {
+     "ar": "«وهي المرتبة العليا»: اسم معرف يُنعت بتفضيل معرف، والمعنى أعلى الرتب مطلقًا.",
+     "en": "In «وهي المرتبة العليا» the definite noun takes a definite superlative as its adjective, meaning the topmost rank outright."
+    }
+   }
+  ]
+ },
+ {
+  "id": "SYN-041",
+  "title": {
+   "ar": "«كان» و«ليس» على خبر واحد",
+   "en": "«كان» and «ليس» on one predicate"
+  },
+  "ar": "اجتماع «كان» و«ليس» على خبر واحد لنفي الماضي («إن كان ليس لها ذنب»، «كانت ليست تختلف») تركيب عربي أصيل في الشعر القديم والنثر.",
+  "en": "«كان» and «ليس» sharing one predicate to negate the past («إن كان ليس لها ذنب») is classical Arabic, in old verse and prose.",
+  "evidence": [
+   {
+    "kind": "prose",
+    "text": "وإن كان ليس بالبين فيه جدا",
+    "source": "كتاب الأم (الشافعي)",
+    "note": {
+     "ar": "الشافعي يقول «وإن كان ليس بالبين فيه جدا»، فـ«كان» و«ليس» على خبر واحد لنفي الماضي.",
+     "en": "Al-Shafi'i writes «وإن كان ليس بالبين فيه جدا»: «كان» and «ليس» share one predicate to negate the past."
+    }
+   },
+   {
+    "kind": "prose",
+    "text": "فلما كانت ليست تختلف كل الاختلاف",
+    "source": "بداية المجتهد (ابن رشد)، كتاب البيوع",
+    "note": {
+     "ar": "ابن رشد يقول «فلما كانت ليست تختلف كل الاختلاف»: «كان» و«ليس» على خبر واحد.",
+     "en": "Ibn Rushd writes «فلما كانت ليست تختلف كل الاختلاف», with «كانت» and «ليست» over one predicate."
+    }
+   },
+   {
+    "kind": "verse",
+    "text": "إلا على من كان ليس بعابد",
+    "source": "النونية (ابن القيم)",
+    "note": {
+     "ar": "ابن القيم في النونية: «كان ليس بعابد»، فعلان ناقصان يجتمعان على نفي واحد.",
+     "en": "In Ibn al-Qayyim's Nooniyya, «كان ليس بعابد» joins two defective verbs, «كان» and «ليس», in one past negation."
+    }
+   },
+   {
+    "kind": "verse",
+    "text": "ولا ذنب لي إن كان ليس لها ذنب",
+    "source": "شعر قديم، مطلع القصيدة «فيا بعل ليلى كيف سلمها»",
+    "note": {
+     "ar": "بيت قديم: «إن كان ليس لها ذنب» شرط ينفي ماضي الذنب بفعلين ناقصين وخبر واحد.",
+     "en": "In an old verse, the condition «إن كان ليس لها ذنب» denies a past guilt with «كان» and «ليس» over one predicate."
+    }
+   },
+   {
+    "kind": "verse",
+    "text": "إلى أهله إن كان ليس بآيب",
+    "source": "بيت ينقله الطبري في تاريخه",
+    "note": {
+     "ar": "بيت ينقله الطبري: «إن كان ليس بآيب» (أي لم يكن عائدًا)، و«كان» و«ليس» على خبر واحد.",
+     "en": "Al-Tabari transmits the verse «إن كان ليس بآيب» (that is: he was not one to return), with «كان» and «ليس» over one predicate."
+    }
+   }
+  ]
+ },
+ {
+  "id": "SYN-044",
+  "title": {
+   "ar": "«كل من … سوف» للشرط العام",
+   "en": "«كل من … سوف» for a general condition"
+  },
+  "ar": "«كل من» شرطًا بلا «سوف» («كل من يجعل له شيء فملكه فقد جعل في يده») عربي أصيل.",
+  "en": "«كل من» as a condition without «سوف» («كل من يجعل له شيء فملكه فقد جعل في يده») is classical.",
+  "evidence": [
+   {
+    "kind": "dictionary",
+    "text": "وكل من يجعل له شيء فملكه فقد جعل في يده",
+    "source": "لسان العرب",
+    "note": {
+     "ar": "«كل من» شرط وجوابه «فقد جعل في يده» بالفاء، بلا «سوف».",
+     "en": "«كل من» heads a general condition and «فـ» answers it, with no «سوف»."
+    }
+   }
+  ]
+ }
+]

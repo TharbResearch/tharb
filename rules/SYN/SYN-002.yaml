@@ -1,0 +1,47 @@
+id: SYN-002
+title:
+  ar: «قام بـ» و«فعل» مع المصدر بدل الفعل
+  en: «قام بـ» or «فعل» plus a verbal noun instead of a verb
+category: SYN
+severity: calque
+scope: [all]
+statement:
+  ar: لا تستعمل «قام بـ» و«يقوم بـ» و«نقوم بـ» ومشتقاتها مع مصدر حدث عابر، ولا «فعل» مع مصدر نشاط («أفعل الجري»). استعمل الفعل نفسه.
+  en: Do not use «قام بـ», «يقوم بـ», «نقوم بـ» and their forms with the verbal noun of a one-off action, nor «فعل» with the noun of an activity («أفعل الجري»); use the verb itself.
+rationale:
+  ar: التركيب يحاكي «do/perform» في الإنجليزية، والفعل العربي يحمل الحدث بنفسه.
+  en: The construction mirrors English do/perform; the Arabic verb carries the action on its own.
+detect:
+  kind: judgment
+  patterns:
+  - (?<!\w)[وفسل]{0,2}(?:قام|قامت|قاموا|يقوم|تقوم|نقوم|أقوم|يقومون|قم|القيام)\s+(?:(?!الذ|الت|الل)ال[ء-ي]+\s+)?ب(?:ال)?(?:ت[ء-ي]{2}ي[ء-ي]|الت[ء-ي]ا?[ء-ي]{2}|إ[ء-ي]{1,2}ا[ء-ي]|ا[ء-ي]ت[ء-ي]ا[ء-ي]|ان[ء-ي]{2}ا[ء-ي]|است[ء-ي]{1,2}ا[ء-ي]|م[ء-ي]ا[ء-ي]{2}ة|(?:حفظ|حذف|دفع|رفض|قبول|نشر|نسخ|نقل|فتح|غلق|شحن|بيع|شراء|بحث|ربط|رفع|دمج|فحص|حجز|حظر|منع|سحب|عرض|بدء|صرف|خصم|زيارة|كتابة|قراءة|ضغط|نقر|عمل|عملية)(?![ء-ي]{2}))
+  - (?<!\w)[وفل]?(?:[أيتن])?فعل(?:ت|وا|نا|ون)?\s+(?:ال)?(?:جري|مشي|سباحة|تمارين|رياضة|تسوق|تزحلق|طبخ|رقص|قفز)(?!\w)
+  note: The judge decides and these patterns are only hints for it. Flags a form of «قام» plus «بـ» directly before a word shaped like a verbal noun, and «فعل» before a closed list of activity nouns. «قام بالأمر» for taking charge of a duty has the same surface and is matched too; see the exceptions.
+examples:
+- bad: الشركة قامت بإطلاق تحديث جديد للمنصة
+  good: أطلقت الشركة تحديثًا جديدًا للمنصة
+- bad: قام الفريق بإجراء دراسة شاملة للمشروع
+  good: درس الفريق المشروع دراسة شاملة
+- bad: سوف نقوم بإرسال الرمز
+  good: سنرسل الرمز
+  note: «سوف» ثقيلة في الواجهات، والسين تكفي للمستقبل القريب.
+- bad: قام بزيارة الموقع
+  good: زار الموقع
+- bad: يرجى القيام بالنقر لمشاهدة التفاصيل
+  good: اضغط لعرض التفاصيل
+- bad: يقوم بالتزحلق على الجليد
+  good: يتزحلق على الجليد
+exceptions:
+- «قام» بمعنى نهض أو وقف («قام من مقعده»)، و«يقوم على» بمعنى يرعى أو يتولى.
+- «قام بالأمر» بمعنى تولّاه ونهض به إذا دلّ المصدر على عمل دائم يُتعهَّد ويُرعى لا على حدث عابر («قام الوزير بتدبير الدولة»، «يقوم بشؤون أهله»).
+- «فعل» مع اسم العمل خيرًا أو شرًّا («فعل الخير»).
+related: [SYN-001, SYN-003, MIC-002]
+evidence:
+- kind: academy
+  text: دفع المبلغَ [فصيحة]-قام بدفع المبلغ [صحيحة]
+  source: معجم الصواب اللغوي، مدخل «قام بدفع»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/592
+  note:
+    ar: معجم الصواب يجعل الفعل المباشر أعلى رتبة من «قام بـ» مع المصدر.
+    en: Ranks the plain verb above «قام بـ» plus verbal noun.
+added: '2026-11-06'

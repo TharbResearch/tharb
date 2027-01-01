@@ -1,0 +1,44 @@
+id: SEM-009
+title:
+  ar: «شاركه» بمعنى أطلعه أو أرسل إليه
+  en: «شاركه» for tell or send
+category: SEM
+severity: calque
+scope: [all]
+statement:
+  ar: «شارك» أن تأخذ مع غيرك نصيبًا من الشيء نفسه. فإذا أردت أن ترسل أو تخبر أو تعرض فاكتب الفعل نفسه («سنرسل إليك التفاصيل»، «أخبرنا برأيك»، «نعرض عليكم النتائج»)، لا «سنشاركك» و«شاركنا» و«أشارككم».
+  en: «شارك» is to take part in the same thing with someone. To send, tell or show, write that verb («سنرسل إليك التفاصيل», «أخبرنا برأيك», «نعرض عليكم النتائج»), not «سنشاركك», «شاركنا» or «أشارككم».
+rationale:
+  ar: «شاركه الشيء» معناه أن له فيه نصيبًا معه («شاركه الطعام»). على هذا تكون «سنشاركك التفاصيل» وعدًا باقتسامها معك. والمراد نقل «share with» بمعنى الإطلاع والإرسال.
+  en: «شاركه الشيء» means to have a share in it with him («شاركه الطعام»), so «سنشاركك التفاصيل» says we will split the details with you; it copies English share with in the sense of tell or send.
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)[وف]?(?:س?[نتيأ])?شارك(?:ي|وا|ون)?(?:ك|كم|كما|نا|ني|ه|ها|هم)\s+(?:(?:أحدث|آخر|بعض|كل|أهم)\s+)?(?:ال)?(?:تفاصيل|رأي|آراء|ملاحظ|أفكار|تجرب|تجارب|قص[ةص]|صور|معلومات|رابط|ملف|اقتراح|خبر|أخبار|نتائج|تحديث|أسرار)[ء-ي]*(?!\w)
+  note: Flags a form of «شارك» with an object pronoun followed by something told or sent (details, an opinion, news, files); sharing in a thing itself («شاركه الطعام») is not on the list.
+examples:
+- bad: سنشاركك التفاصيل قريبًا
+  good: سنرسل إليك التفاصيل قريبًا
+- bad: شاركنا رأيك في الخدمة
+  good: أخبرنا برأيك في الخدمة
+- bad: نشارككم أحدث النتائج
+  good: نعرض عليكم أحدث النتائج
+exceptions:
+- المشاركة في الشيء نفسه («شاركه الطعام»، «شاركه السكن»).
+- النشر في الشبكات الاجتماعية («شارك المنشور»).
+related: [LEX-005]
+evidence:
+- kind: dictionary
+  text: الشِّرْكَةُ والشَّرِكة سواء مخالطة الشريكين
+  source: لسان العرب، مادة شرك
+  url: https://www.maajim.com/dictionary/%D8%B4%D8%A7%D8%B1%D9%83
+  note:
+    ar: المشاركة في أصلها أنّ لكل طرف نصيبًا في الشيء.
+    en: Sharing originally means each party has a part in the thing.
+- kind: quran
+  text: وَشَارِكْهُمْ فِى ٱلْأَمْوَٰلِ وَٱلْأَوْلَٰدِ
+  source: سورة الإسراء 64
+  note:
+    ar: «شاركه في كذا» معناه أن له نصيبًا فيه، لا أن تُطلعه عليه.
+    en: «شاركه في» means taking a share in something, not informing someone of it.
+added: '2026-11-17'

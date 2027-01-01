@@ -1,0 +1,23 @@
+id: STY-018
+title:
+  ar: «مصدر» المقحمة قبل المعنى
+  en: «مصدر» padded before a feeling
+category: STY
+severity: style
+scope: [all]
+statement:
+  ar: 'عبّر عن الأثر بفعله: «أقلق التأخرُ التجار»، لا «كان التأخر مصدر قلق للتجار».'
+  en: 'Express the effect with its verb: «أقلق التأخرُ التجار», not «كان التأخر مصدر قلق للتجار».'
+rationale:
+  ar: «مصدر قلق» نقل لـ «a source of concern»، والفعل يؤدي المعنى بلا واسطة.
+  en: «مصدر قلق» copies «a source of concern»; the verb says it directly.
+detect:
+  kind: judgment
+examples:
+- bad: كان تأخر الشحنات مصدر قلق للتجار
+  good: أقلق تأخرُ الشحنات التجار
+- bad: أصبحت النتائج مصدر إلهام للفريق
+  good: ألهمت النتائج الفريق
+exceptions:
+- المصدر حقيقةً («مصدر الخبر»، «مصادر الطاقة»).
+added: '2026-11-19'

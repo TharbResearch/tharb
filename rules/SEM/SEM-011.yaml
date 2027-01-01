@@ -1,0 +1,23 @@
+id: SEM-011
+title:
+  ar: «قناعة» بمعنى الاعتقاد
+  en: «قناعة» for conviction
+category: SEM
+severity: calque
+scope: [all]
+statement:
+  ar: اكتب «يقين» و«اعتقاد» و«اقتناع»، لا «قناعة تامة بأن».
+  en: Write «يقين», «اعتقاد» or «اقتناع», not «قناعة تامة بأن».
+rationale:
+  ar: «القناعة» في العربية الرضا بالقليل، وبمعنى الاعتقاد نقل لـ «conviction».
+  en: In Arabic «القناعة» is contentment with little; using it for belief copies «conviction».
+detect:
+  kind: judgment
+examples:
+- bad: لدينا قناعة تامة بأن المنتج سينجح
+  good: نحن على يقين أن المنتج سينجح
+- bad: تغيّرت قناعاته بعد الرحلة
+  good: تغيّر اعتقاده بعد الرحلة
+exceptions:
+- القناعة بمعنى الرضا («القناعة كنز»).
+added: '2026-11-19'

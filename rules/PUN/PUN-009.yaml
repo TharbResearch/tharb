@@ -1,0 +1,26 @@
+id: PUN-009
+title:
+  ar: الشرطة بين اسمين متقابلين
+  en: A hyphen between two paired nouns
+category: PUN
+severity: calque
+scope: [all]
+statement:
+  ar: لا توصل بين اسمين متقابلين بشرطة («المدينة-الريف»). اكتب «بين المدينة والريف».
+  en: Do not join two paired nouns with a hyphen («المدينة-الريف»); write «بين المدينة والريف».
+rationale:
+  ar: الشرطة الواصلة بين اسمين من طرائق الكتابة الإنجليزية («city-country»)، والعربية تجمعهما بالواو.
+  en: A hyphen joining two nouns is an English device («city-country»); Arabic joins them with و.
+detect:
+  kind: pattern
+  patterns:
+  - ال[ء-ي]+-[ء-ي]+|[ء-ي]+-ال[ء-ي]+
+  note: Flags a hyphen joining two Arabic words, at least one with the article; names such as «عمان-درايف» are not flagged.
+examples:
+- bad: علاقة المدينة-الريف
+  good: العلاقة بين المدينة والريف
+- bad: الحوار العربي-الأوروبي
+  good: الحوار بين العرب والأوروبيين
+exceptions:
+- أسماء المنتجات والمؤسسات المكتوبة بالشرطة.
+added: '2026-11-19'

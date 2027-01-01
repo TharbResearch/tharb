@@ -1,0 +1,51 @@
+id: AGR-003
+title:
+  ar: مطابقة النعت السببي
+  en: Agreement of the causal adjective
+category: AGR
+severity: error
+scope: [all]
+statement:
+  ar: يتبع النعت السببي منعوته في الإعراب والتعريف والتنكير. أما تذكيره وتأنيثه فبحسب الاسم المرفوع بعده. لا تجمع هذا النعت جمعًا سالمًا. ويجوز تكسيره («برجالٍ كرامٍ آباؤهم»). وإذا جاء بعده جمع تكسير لغير العاقل جاز تأنيثه («المدينة الواسعة شوارعها»).
+  en: The causal adjective follows its head noun in case and definiteness and agrees in gender with the noun after it, which it governs; it never takes a sound plural, may take a broken plural («برجالٍ كرامٍ آباؤهم»), and may be feminine before a non-human broken plural («المدينة الواسعة شوارعها»).
+rationale:
+  ar: 'يصف النعت السببي المنعوت بصفة شيء متعلق به. لذلك يأخذ موقعه في الجملة من المنعوت وجنسه من الاسم الذي بعده، كما في ﴿ٱلْقَرْيَةِ ٱلظَّالِمِ أَهْلُهَا﴾ [النساء: 75].'
+  en: The causal adjective describes the head through something related to it, so it takes its place in the sentence from the head and its gender from the noun after it, as in ﴿ٱلْقَرْيَةِ ٱلظَّالِمِ أَهْلُهَا﴾ [Qur'an 4:75].
+detect:
+  kind: judgment
+  note: Needs parsing; the judge checks definiteness against the head and gender against the following noun.
+examples:
+- bad: زرت المدينة الواسعة ميدانها
+  good: زرت المدينة الواسع ميدانها
+  note: النعت مذكر لأن «الميدان» مذكر مع أن المدينة مؤنثة.
+- bad: جاء الرجلُ المؤدبُ ابنتُه
+  good: جاء الرجلُ المؤدبةُ ابنتُه
+  note: النعت مؤنث لأن «الابنة» مؤنثة.
+- bad: هذا معلم كريمون طلابه
+  good: هذا معلم كريم طلابه
+exceptions:
+- النعت السببي المنسوب («بقومٍ قرشيين آباؤهم») يجوز جمعه جمعًا سالمًا. نقله سيبويه عن الخليل.
+evidence:
+- kind: quran
+  text: مِنْ هَٰذِهِ ٱلْقَرْيَةِ ٱلظَّالِمِ أَهْلُهَا
+  source: سورة النساء 75
+  note:
+    ar: تبع النعت «الظالم» منعوته المؤنث في الجر والتعريف، وذُكّر لأن ما بعده «أهلها» مذكر.
+    en: «الظالم» follows the feminine «القرية» in case and definiteness but is masculine because «أهلها» after it is masculine.
+- kind: quran
+  text: شَرَابٌ مُّخْتَلِفٌ أَلْوَٰنُهُۥ
+  source: سورة النحل 69
+  note:
+    ar: مجيء النعت السببي مفردًا مع أن ما بعده جمع دليل على أنه لا يُجمع جمعًا سالمًا.
+    en: The causal adjective stays singular before the plural «ألوانه», with no sound plural.
+acceptable_arabic:
+  ar: النعت السببي المنسوب جمعًا سالمًا («بقوم قرشيين آباؤهم») جوّزه الخليل، ونقله سيبويه.
+  en: A nisba adjective used as a causal adjective in the sound plural («بقوم قرشيين آباؤهم») was allowed by al-Khalil, as Sibawayh reports.
+  evidence:
+  - kind: grammar
+    text: مررت برجل حسنين أبواه ومررت بقوم قرشيين آباؤهم
+    source: الكتاب (سيبويه)
+    note:
+      ar: 'نعت منسوب على جمع سالم: «قرشيين آباؤهم»، ونقل سيبويه الكلام عن الخليل.'
+      en: 'Sibawayh transmits from al-Khalil: «مررت بقوم قرشيين آباؤهم», the nisba adjective standing in the sound plural with its noun.'
+added: '2026-11-06'

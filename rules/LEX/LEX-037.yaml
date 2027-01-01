@@ -1,0 +1,31 @@
+id: LEX-037
+title:
+  ar: «يأتي من خلفية»
+  en: «يأتي من خلفية»
+category: LEX
+severity: calque
+scope: [all]
+statement:
+  ar: اذكر أصل الإنسان بـ«نشأ في» أو بالصفة نفسها («مهندس في الأصل»)، لا بـ«يأتي من خلفية».
+  en: Name someone's background with «نشأ في» or the description itself («مهندس في الأصل»), not «يأتي من خلفية».
+rationale:
+  ar: العبارة نقل لـ «comes from a background».
+  en: The phrase copies «comes from a background».
+detect:
+  kind: pattern
+  patterns:
+  - (?<!\w)(?:يأتي|تأتي|أتى|أتت|جاء|جاءت|يأتون)\s+(?:\S+\s+){0,3}?من\s+خلفية(?!\w)
+  note: Flags a verb of coming with «من خلفية».
+examples:
+- bad: تأتي المديرة الجديدة من خلفية هندسية
+  good: المديرة الجديدة مهندسة في الأصل
+- bad: جاء من خلفية فقيرة
+  good: نشأ في أسرة فقيرة
+evidence:
+- kind: hadith
+  text: إمام عدل وشاب نشأ في عبادة الله
+  source: صحيح البخاري/كتاب الزكاة
+  note:
+    ar: الحديث يصف الشاب «نشأ في عبادة الله». النشأة في العربية بفعل «نشأ».
+    en: 'The hadith describes the young man as «نشأ في عبادة الله»: Arabic names a background with the verb نشأ.'
+added: '2026-11-19'

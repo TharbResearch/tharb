@@ -1,0 +1,41 @@
+id: SEM-007
+title:
+  ar: «عدا» للإضافة
+  en: «عدا» for in addition to
+category: SEM
+severity: calque
+scope: [all]
+statement:
+  ar: استعمل «عدا» للاستثناء وحده. وللإضافة اكتب «فضلًا عن» أو «إضافة إلى»، لا «عدا عن».
+  en: Use «عدا» only to exclude; to add, write «فضلًا عن» or «إضافة إلى», not «عدا عن».
+rationale:
+  ar: استعمال «عدا» للزيادة يقلب المعنى لأنها تُخرج ما بعدها من الحكم. وهو نقل لـ «apart from» بمعنى «besides».
+  en: «عدا» removes what follows from the claim, so using it to add reverses the meaning; it copies apart from in the sense of besides.
+detect:
+  kind: lexical
+  patterns:
+  - (?<!\w)(?:هذا|ذلك|وهذا|وذلك|و)\s*عدا\s+عن(?!\w)
+  note: Additive «عدا» without «عن» needs judgment.
+examples:
+- bad: هذا عدا عن تكلفة الشحن
+  good: هذا فضلًا عن تكلفة الشحن
+- bad: وعدا عن السعر، الخدمة بطيئة
+  good: والخدمة بطيئة، فضلًا عن سعرها
+exceptions:
+- الاستثناء («حضروا عدا زيدًا»).
+evidence:
+- kind: academy
+  text: تستعمل «عدا» للاستثناء، دون أن تليها «عن»
+  source: معجم الصواب اللغوي، مدخل «عدا عن»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/524
+  note:
+    ar: «عدا» للاستثناء ولا تليها «عن».
+    en: «عدا» is for exception and is not followed by «عن».
+- kind: grammar
+  text: ومعنى الاستثناء إخراج شيء من شيء، فهو عملية طرح لا جمع
+  source: معجم الصواب اللغوي، مدخل «الخطأ في استعمال «عدا»»
+  url: https://usul.ai/t/dictionary-of-linguistic-correctness/873
+  note:
+    ar: استعمال «عدا» للزيادة يقلب معنى الاستثناء.
+    en: Using «عدا» to add things reverses the meaning of exception.
+added: '2026-11-06'

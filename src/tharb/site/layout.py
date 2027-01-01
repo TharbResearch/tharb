@@ -1,11 +1,7 @@
 from hashlib import sha256
 
 from tharb.site.discovery import URL, metadata
-from tharb.site.text import ARTICLE, GO, GUIDE, LANDING, SITE, SKILL, STATIC, SVG_TITLE, esc, folder
-
-GITHUB = SVG_TITLE.sub("", (SITE / "icons" / "github.svg").read_text(encoding="utf-8")).replace(
-    'role="img"', 'aria-hidden="true"'
-)
+from tharb.site.text import ARTICLE, GO, GUIDE, LANDING, SKILL, STATIC, brand_icon, esc, folder
 
 
 def card_line(card: str, lang: str) -> str:
@@ -61,12 +57,19 @@ def _masthead(lang: str, up: str, filename: str) -> str:
     <strong>{esc(labels["lab"])}</strong>
   </a>
   <nav class="site-nav" aria-label="{esc(labels["lab"])}">
-    <a class="navlink" href="{up}rules/{here}index.html">{esc(words["nav_rules"])}</a>
-    <a href="{up}bench/{here}index.html">{esc(words["nav_bench"])}</a>
-    <a href="{up}skill/{here}index.html">{esc(words["nav_skill"])}</a>
-    <a href="{up}story/{here}index.html">{esc(words["nav_articles"])}</a>
-    <a class="github" href="{GUIDE["repo"]}" aria-label="GitHub" rel="noopener">{GITHUB}</a>
-    <a class="switch" href="{switch}{filename}" lang="{other}" hreflang="{other}">{esc(labels["switch"])}</a>
+    <div class="nav-pages">
+      <a class="navlink" href="{up}rules/{here}index.html">{esc(words["nav_rules"])}</a>
+      <a href="{up}bench/{here}index.html">{esc(words["nav_bench"])}</a>
+      <a href="{up}skill/{here}index.html">{esc(words["nav_skill"])}</a>
+      <a href="{up}story/{here}index.html">{esc(words["nav_articles"])}</a>
+    </div>
+    <div class="nav-tools">
+      <a class="nav-icon" href="{GUIDE["repo"]}" aria-label="GitHub" title="GitHub">{brand_icon("github")}</a>
+      <a class="nav-icon" href="{GUIDE["huggingface"]}" aria-label="Hugging Face" title="Hugging Face">
+        {brand_icon("huggingface")}
+      </a>
+      <a class="switch" href="{switch}{filename}" lang="{other}" hreflang="{other}">{esc(labels["switch"])}</a>
+    </div>
   </nav>
 </header>"""
 

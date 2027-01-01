@@ -4,14 +4,11 @@ from collections.abc import Callable
 
 from tharb.site.guide import stat_note
 from tharb.site.layout import page
-from tharb.site.text import BENCH, GO, GUIDE, LANDING, SITE, SVG_TITLE, count, esc, folder, model_label, model_name
+from tharb.site.text import BENCH, GO, GUIDE, LANDING, brand_icon, count, esc, folder, model_label, model_name
 
 BEST_SHOWN = 5
 CSV_NAME = "tharb-bench.csv"
 DATASET_URL = "https://huggingface.co/datasets/TharbResearch/TharbBench"
-HF_ICON = SVG_TITLE.sub("", (SITE / "icons" / "huggingface.svg").read_text(encoding="utf-8")).replace(
-    'role="img"', 'aria-hidden="true" fill="currentColor"'
-)
 Value = Callable[[dict], float]
 VIEWS: dict[str, Value] = {
     "all": lambda scores: scores["headline"],
@@ -137,7 +134,7 @@ def render(rules: list[dict], stats: dict, board: dict, lang: str) -> str:
       </div>
       <div class="bench-links">
         <a class="cta" href="{"" if lang == "ar" else "../"}{CSV_NAME}" download>{esc(words["csv"])}</a>
-        <a class="cta" href="{DATASET_URL}">{HF_ICON}<span>{esc(words["dataset"])}</span>{GO}</a>
+        <a class="cta" href="{DATASET_URL}">{brand_icon("huggingface")}<span>{esc(words["dataset"])}</span>{GO}</a>
       </div>
     </header>
     {comparison(models, words)}

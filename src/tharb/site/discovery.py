@@ -29,7 +29,7 @@ def metadata(lang: str, path: str, title: str, description: str, image: str) -> 
         "name": "ذرب",
         "alternateName": "Tharb",
         "url": URL,
-        "sameAs": [GUIDE["repo"]],
+        "sameAs": [GUIDE["repo"], GUIDE["huggingface"]],
     }
     site = {
         "@type": "WebSite",

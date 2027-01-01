@@ -48,6 +48,15 @@ def test_every_link_leads_somewhere(site):
             assert not anchor or anchor in ids[found], (page, target, anchor)
 
 
+def test_project_links_in_every_masthead(site):
+    for page in site.rglob("*.html"):
+        nav = html(page).split('<nav class="site-nav"', 1)[1].split("</nav>", 1)[0]
+        assert re.findall(r'href="(https://[^"]+)" aria-label="([^"]+)"', nav) == [
+            ("https://github.com/TharbResearch/tharb", "GitHub"),
+            ("https://huggingface.co/TharbResearch", "Hugging Face"),
+        ], page
+
+
 def test_share_images_match_section_and_language(site):
     for page in site.rglob("*.html"):
         parts = page.relative_to(site).parts

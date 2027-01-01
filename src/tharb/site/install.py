@@ -4,7 +4,7 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from tharb.rules import ROOT
-from tharb.site.text import SITE, SKILL, SVG_TITLE, esc
+from tharb.site.text import SKILL, brand_icon, esc
 
 ICONS = {
     "agent": '<path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/>',
@@ -17,8 +17,7 @@ ICONS = {
 
 def _icon(name: str) -> str:
     if name in ("openai", "claude", "github"):
-        svg = (SITE / "icons" / f"{name}.svg").read_text(encoding="utf-8")
-        return SVG_TITLE.sub("", svg).replace('role="img"', 'aria-hidden="true" fill="currentColor"')
+        return brand_icon(name)
     return (
         '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
         f'stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">{ICONS[name]}</svg>'

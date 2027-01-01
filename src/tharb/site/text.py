@@ -104,6 +104,12 @@ def model_name(model: str) -> tuple[str, str]:
 
 
 @cache
+def brand_icon(name: str) -> str:
+    svg = (SITE / "icons" / f"{name}.svg").read_text(encoding="utf-8")
+    return SVG_TITLE.sub("", svg).replace('role="img"', 'aria-hidden="true" fill="currentColor"', 1)
+
+
+@cache
 def model_label(model: str) -> str:
     slug = next((logo for prefix, logo in LOGOS.items() if model.startswith(prefix)), None)
     if slug:

@@ -8,6 +8,8 @@
   <a href="https://tharb.ai/skill/en/"><strong>Install the skill</strong></a>
   &emsp; / &emsp;
   <a href="https://tharb.ai/bench/en/"><strong>Compare models</strong></a>
+  &emsp; / &emsp;
+  <a href="https://huggingface.co/TharbResearch"><strong>Hugging Face</strong></a>
 </p>
 
 **Tharb** is an open research project on how language models write Arabic. We turn
@@ -70,7 +72,7 @@ writing in Arabic and translating into Arabic. The score averages the two tasksâ
 rule violations per 100 words. **Lower is better.** Style and house conventions have
 separate scores.
 
-[Full results](results/leaderboard.md) &nbsp; / &nbsp; [JSON](results/leaderboard.json) &nbsp; / &nbsp; [Model outputs and findings](results/outputs/)
+[Full results](results/leaderboard.md) &nbsp; / &nbsp; [JSON](results/leaderboard.json) &nbsp; / &nbsp; [Model outputs and findings](results/outputs/) &nbsp; / &nbsp; [Dataset on Hugging Face](https://huggingface.co/datasets/TharbResearch/TharbBench)
 
 <details>
 <summary><strong>View the leaderboard and scoring method</strong></summary>

@@ -134,6 +134,7 @@ chapters:
       intro: These expressions are often mistaken for errors. We show why they are valid with examples from Arab usage, language reference works and the rulings of Arabic language academies.
 url: https://tharb.ai/
 repo: https://github.com/TharbResearch/tharb
+huggingface: https://huggingface.co/TharbResearch
 labels:
   ar:
     lab: ذرب
